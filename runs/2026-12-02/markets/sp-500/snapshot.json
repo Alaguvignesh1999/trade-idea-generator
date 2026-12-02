@@ -1,45 +1,45 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "market": "S&P 500",
   "data_quality": {
-    "index_rows": 1254,
+    "index_rows": 1255,
     "index_empty": false,
     "constituent_rows": 78,
     "member_price_columns": 78,
     "member_coverage": 1.0,
-    "generated_at_epoch": 1796120875
+    "generated_at_epoch": 1796231827
   },
   "regime": {
     "bias": "Mixed tactical",
     "posture": "Trade selectively",
-    "composite": -0.783,
-    "trend_stack": "1/5",
+    "composite": 0.093,
+    "trend_stack": "3/5",
     "vol_bucket": "High volatility",
     "tape": "Pullback",
     "participation": "Mixed participation",
-    "bull_probability": 45.1,
-    "bear_probability": 54.9
+    "bull_probability": 50.6,
+    "bear_probability": 49.4
   },
   "signal_scores": [
     {
       "key": "trend_stack",
-      "raw": "1/5",
-      "score": -0.5,
-      "label": "BEARISH",
+      "raw": "3/5",
+      "score": 0.1667,
+      "label": "MIXED",
       "detail": "Price above configured moving averages.",
       "weight": 2.0
     },
     {
       "key": "ma200_position",
-      "raw": "-0.16%",
-      "score": -0.0411,
+      "raw": "+0.56%",
+      "score": 0.141,
       "label": "AT",
       "detail": "Distance from 200 day moving average.",
       "weight": 1.5
     },
     {
       "key": "trend_slope",
-      "raw": "-1.97%",
+      "raw": "-1.88%",
       "score": -1.0,
       "label": "FALLING",
       "detail": "Average slope of the 20 and 50 day moving averages.",
@@ -47,40 +47,40 @@
     },
     {
       "key": "trend_efficiency",
-      "raw": "0.11",
-      "score": -0.6882,
+      "raw": "0.08",
+      "score": -0.7808,
       "label": "CHOPPY",
       "detail": "How efficiently price has moved over the last 20 sessions versus noisy back-and-fill.",
       "weight": 1.0
     },
     {
       "key": "range_position",
-      "raw": "0.68",
-      "score": 0.4464,
+      "raw": "0.72",
+      "score": 0.5312,
       "label": "MID",
       "detail": "52 week range position.",
       "weight": 1.0
     },
     {
       "key": "distance_52w_high",
-      "raw": "-6.06%",
-      "score": 0.0935,
+      "raw": "-5.31%",
+      "score": 0.1693,
       "label": "NEAR HIGHS",
       "detail": "Distance from the rolling 52 week high.",
       "weight": 0.75
     },
     {
       "key": "rsi_signal",
-      "raw": "46.9",
-      "score": -0.094,
+      "raw": "49.4",
+      "score": -0.0193,
       "label": "NEUTRAL",
       "detail": "RSI14 signal state.",
       "weight": 1.0
     },
     {
       "key": "vol_regime",
-      "raw": "96%",
-      "score": -0.8909,
+      "raw": "95%",
+      "score": -0.8859,
       "label": "ELEVATED",
       "detail": "20 day realized volatility percentile.",
       "weight": 1.0
@@ -95,88 +95,88 @@
     },
     {
       "key": "drawdown",
-      "raw": "-6.06%",
-      "score": -0.0628,
+      "raw": "-5.31%",
+      "score": 0.0215,
       "label": "MODERATE",
       "detail": "Drawdown from prior peak.",
       "weight": 1.5
     },
     {
       "key": "momentum_5d",
-      "raw": "+6.29%",
-      "score": 1.0,
+      "raw": "+2.82%",
+      "score": 0.803,
       "label": "STRONG",
       "detail": "5 day rate of change.",
       "weight": 0.75
     },
     {
       "key": "momentum_20d",
-      "raw": "-3.10%",
-      "score": -0.5921,
-      "label": "WEAK",
+      "raw": "-2.18%",
+      "score": -0.5149,
+      "label": "FLAT",
       "detail": "20 day rate of change.",
       "weight": 1.0
     },
     {
       "key": "momentum_60d",
-      "raw": "-5.20%",
-      "score": -0.5546,
-      "label": "WEAK",
+      "raw": "-3.51%",
+      "score": -0.439,
+      "label": "FLAT",
       "detail": "60 day rate of change.",
       "weight": 1.0
     },
     {
       "key": "breadth_short_term",
-      "raw": "71%",
-      "score": 0.6378,
+      "raw": "78%",
+      "score": 0.8301,
       "label": "BROAD",
       "detail": "Percent of members above the 50 day moving average.",
       "weight": 1.0
     },
     {
       "key": "breadth",
-      "raw": "67%",
-      "score": 0.3889,
+      "raw": "69%",
+      "score": 0.4744,
       "label": "MIXED",
       "detail": "Percent of members above the 200 day moving average.",
       "weight": 2.0
     },
     {
       "key": "breadth_momentum",
-      "raw": "+3.8pp",
-      "score": 0.5604,
-      "label": "IMPROVING",
+      "raw": "+2.6pp",
+      "score": 0.4274,
+      "label": "STABLE",
       "detail": "20 day change in percent above the 200 day moving average.",
       "weight": 1.5
     },
     {
       "key": "regime_shift",
-      "raw": "stack \u039420 +0.0",
-      "score": -0.0951,
+      "raw": "stack \u039420 +2.0",
+      "score": 0.2428,
       "label": "STABLE",
       "detail": "Change in trend structure, medium-term momentum, and breadth over the last month.",
       "weight": 1.25
     },
     {
       "key": "breadth_event",
-      "raw": "71% / +3.8pp",
-      "score": 0.5267,
-      "label": "BREADTH THRUST",
+      "raw": "78% / +2.6pp",
+      "score": 0.3144,
+      "label": "NEUTRAL",
       "detail": "Breadth thrusts, washout reversals, and internal breakdowns across the member universe.",
       "weight": 1.25
     },
     {
       "key": "volatility_release",
-      "raw": "96% / +6.29%",
-      "score": -0.3694,
+      "raw": "95% / +2.82%",
+      "score": -0.4272,
       "label": "BALANCED",
       "detail": "Whether compression is releasing higher or volatility is expanding lower.",
       "weight": 1.0
     },
     {
       "key": "relative_strength_market",
-      "raw": "20d -0.09pp / 60d +1.80pp",
-      "score": 0.1541,
+      "raw": "20d -0.44pp / 60d +1.96pp",
+      "score": 0.0656,
       "label": "INLINE",
       "detail": "Relative performance of this market versus its benchmark basket.",
       "weight": 1.25
@@ -184,74 +184,35 @@
   ],
   "trade_ideas": [
     {
-      "setup_key": "oversold_bounce_long",
-      "name": "Oversold Bounce Long",
-      "direction": "LONG",
-      "conviction": 58.3,
-      "suitability": 0.641,
-      "thesis": "Capture tactical mean reversion after a controlled pullback rather than a full regime break.",
-      "signal_reasons": [
-        "RSI is stretched lower.",
-        "Drawdown is moderate rather than catastrophic.",
-        "Breadth momentum has room to stabilize.",
-        "Tape quality is choppy enough for reversal trades to matter."
-      ],
-      "entry": 7344.73,
-      "stop": 7144.642,
-      "target": 7494.796,
-      "stretch_target": 7644.862,
-      "time_horizon_days": 20,
-      "invalidation": "Fresh lows keep printing and breadth fails to stabilize.",
-      "confidence_inputs": {
-        "sample_score": 0.5917,
-        "edge_score": 0.5613,
-        "win_score": 0.6535,
-        "reward_risk_score": 0.25
-      },
-      "historical_context": {
-        "sample_size": 71.0,
-        "mean_return": 0.01331,
-        "win_rate": 0.56338,
-        "edge_mean": 0.004901
-      },
-      "backtest_rule": "oversold_bounce_long",
-      "status": "AVOID",
-      "backtest_trades": 19,
-      "backtest_win_rate": 0.3158,
-      "backtest_average_return": -0.006273,
-      "quality_score": 17.7,
-      "quality_verdict": "WEAK"
-    },
-    {
       "setup_key": "trend_pullback_long",
       "name": "Trend Pullback Long",
       "direction": "LONG",
-      "conviction": 58.1,
-      "suitability": 0.431,
+      "conviction": 67.5,
+      "suitability": 0.587,
       "thesis": "Use pullbacks inside an intact uptrend when price remains in the upper half of its long range.",
       "signal_reasons": [
         "Trend stack remains constructive.",
         "Price is close enough to support for a defined stop.",
-        "Composite backdrop is -0.8/10.",
-        "Relative strength backdrop is -0.09% over 20d."
+        "Composite backdrop is +0.1/10.",
+        "Relative strength backdrop is -0.44% over 20d."
       ],
-      "entry": 7390.204,
-      "stop": 7144.642,
+      "entry": 7375.098,
+      "stop": 7211.6141,
       "target": 7688.6201,
       "stretch_target": 7818.9302,
       "time_horizon_days": 20,
       "invalidation": "Price loses the 50 day moving average or medium-term momentum worsens.",
       "confidence_inputs": {
         "sample_score": 1.0,
-        "edge_score": 0.4817,
+        "edge_score": 0.4828,
         "win_score": 1.0,
-        "reward_risk_score": 0.4051
+        "reward_risk_score": 0.6393
       },
       "historical_context": {
         "sample_size": 425.0,
         "mean_return": 0.006947,
         "win_rate": 0.651765,
-        "edge_mean": -0.001463
+        "edge_mean": -0.001376
       },
       "backtest_rule": "trend_pullback_long",
       "status": "ACTIVE",
@@ -265,8 +226,8 @@
       "setup_key": "breadth_thrust_long",
       "name": "Breadth Thrust Long",
       "direction": "LONG",
-      "conviction": 57.4,
-      "suitability": 0.453,
+      "conviction": 59.1,
+      "suitability": 0.491,
       "thesis": "Press bullish exposure when participation broadens at the same time price is holding trend support.",
       "signal_reasons": [
         "Participation is improving across the universe.",
@@ -275,22 +236,22 @@
         "Relative strength is confirming the thrust."
       ],
       "entry": 7673.2429,
-      "stop": 7390.204,
+      "stop": 7375.098,
       "target": 7818.9302,
-      "stretch_target": 7744.906,
+      "stretch_target": 7788.7717,
       "time_horizon_days": 20,
       "invalidation": "Breadth momentum rolls back over and price slips back below the 20 day moving average.",
       "confidence_inputs": {
         "sample_score": 1.0,
-        "edge_score": 0.5169,
+        "edge_score": 0.518,
         "win_score": 1.0,
-        "reward_risk_score": 0.1716
+        "reward_risk_score": 0.1629
       },
       "historical_context": {
         "sample_size": 283.0,
         "mean_return": 0.009765,
         "win_rate": 0.678445,
-        "edge_mean": 0.001356
+        "edge_mean": 0.001442
       },
       "backtest_rule": "breadth_thrust_long",
       "status": "WATCHLIST",
@@ -301,50 +262,50 @@
       "quality_verdict": "MIXED"
     },
     {
-      "setup_key": "trend_failure_short",
-      "name": "Trend Failure Short",
-      "direction": "SHORT",
-      "conviction": 56.0,
-      "suitability": 0.298,
-      "thesis": "Short failed rallies when price is trapped below declining moving averages and range position is weak.",
+      "setup_key": "oversold_bounce_long",
+      "name": "Oversold Bounce Long",
+      "direction": "LONG",
+      "conviction": 53.6,
+      "suitability": 0.626,
+      "thesis": "Capture tactical mean reversion after a controlled pullback rather than a full regime break.",
       "signal_reasons": [
-        "Trend stack is weak.",
-        "Price is below key moving averages.",
-        "Composite conditions do not support aggressive risk-taking.",
-        "Relative strength is lagging rather than leading."
+        "RSI is stretched lower.",
+        "Drawdown is moderate rather than catastrophic.",
+        "Breadth momentum has room to stabilize.",
+        "Tape quality is choppy enough for reversal trades to matter."
       ],
-      "entry": 7390.204,
-      "stop": 7589.606,
-      "target": 6910.3901,
-      "stretch_target": 6910.3901,
+      "entry": 7404.0,
+      "stop": 7211.6141,
+      "target": 7548.2894,
+      "stretch_target": 7692.5788,
       "time_horizon_days": 20,
-      "invalidation": "Price reclaims the 20 and 50 day moving averages with improving momentum.",
+      "invalidation": "Fresh lows keep printing and breadth fails to stabilize.",
       "confidence_inputs": {
-        "sample_score": 1.0,
-        "edge_score": 0.6352,
-        "win_score": 0.7922,
-        "reward_risk_score": 0.8021
+        "sample_score": 0.6833,
+        "edge_score": 0.5042,
+        "win_score": 0.4,
+        "reward_risk_score": 0.25
       },
       "historical_context": {
-        "sample_size": 204.0,
-        "mean_return": 0.019226,
-        "win_rate": 0.598039,
-        "edge_mean": 0.010817
+        "sample_size": 82.0,
+        "mean_return": 0.008656,
+        "win_rate": 0.5,
+        "edge_mean": 0.000334
       },
-      "backtest_rule": "trend_failure_short",
+      "backtest_rule": "oversold_bounce_long",
       "status": "AVOID",
-      "backtest_trades": 30,
-      "backtest_win_rate": 0.4,
-      "backtest_average_return": -0.006516,
-      "quality_score": 16.9,
+      "backtest_trades": 20,
+      "backtest_win_rate": 0.35,
+      "backtest_average_return": -0.005938,
+      "quality_score": 18.3,
       "quality_verdict": "WEAK"
     },
     {
       "setup_key": "breadth_weakness_short",
       "name": "Breadth Weakness Short",
       "direction": "SHORT",
-      "conviction": 54.5,
-      "suitability": 0.149,
+      "conviction": 52.6,
+      "suitability": 0.091,
       "thesis": "Use tactical short exposure when the index is masking internal weakness and participation keeps deteriorating.",
       "signal_reasons": [
         "Participation is narrow.",
@@ -352,38 +313,77 @@
         "Defensive setups fit the current backdrop.",
         "Relative strength is rolling over versus the benchmark."
       ],
-      "entry": 7369.741,
-      "stop": 7589.606,
+      "entry": 7375.098,
+      "stop": 7575.1832,
       "target": 6910.3901,
       "stretch_target": 6910.3901,
       "time_horizon_days": 20,
       "invalidation": "Breadth expands back above trend-confirming levels.",
       "confidence_inputs": {
-        "sample_score": 0.5833,
+        "sample_score": 0.575,
         "edge_score": 1.0,
         "win_score": 1.0,
-        "reward_risk_score": 0.6964
+        "reward_risk_score": 0.7742
       },
       "historical_context": {
-        "sample_size": 70.0,
-        "mean_return": 0.052308,
-        "win_rate": 0.8,
-        "edge_mean": 0.043898
+        "sample_size": 69.0,
+        "mean_return": 0.051408,
+        "win_rate": 0.797101,
+        "edge_mean": 0.043086
       },
       "backtest_rule": "breadth_weakness_short",
       "status": "AVOID",
       "backtest_trades": 12,
       "backtest_win_rate": 0.25,
-      "backtest_average_return": -0.013151,
+      "backtest_average_return": -0.013059,
       "quality_score": 11.1,
+      "quality_verdict": "WEAK"
+    },
+    {
+      "setup_key": "trend_failure_short",
+      "name": "Trend Failure Short",
+      "direction": "SHORT",
+      "conviction": 45.8,
+      "suitability": 0.103,
+      "thesis": "Short failed rallies when price is trapped below declining moving averages and range position is weak.",
+      "signal_reasons": [
+        "Trend stack is weak.",
+        "Price is below key moving averages.",
+        "Composite conditions do not support aggressive risk-taking.",
+        "Relative strength is lagging rather than leading."
+      ],
+      "entry": 7375.098,
+      "stop": 7596.3859,
+      "target": 6910.3901,
+      "stretch_target": 6910.3901,
+      "time_horizon_days": 20,
+      "invalidation": "Price reclaims the 20 and 50 day moving averages with improving momentum.",
+      "confidence_inputs": {
+        "sample_score": 1.0,
+        "edge_score": 0.6315,
+        "win_score": 0.7689,
+        "reward_risk_score": 0.7
+      },
+      "historical_context": {
+        "sample_size": 206.0,
+        "mean_return": 0.018846,
+        "win_rate": 0.592233,
+        "edge_mean": 0.010523
+      },
+      "backtest_rule": "trend_failure_short",
+      "status": "AVOID",
+      "backtest_trades": 31,
+      "backtest_win_rate": 0.3871,
+      "backtest_average_return": -0.006353,
+      "quality_score": 17.5,
       "quality_verdict": "WEAK"
     },
     {
       "setup_key": "volatility_compression_long",
       "name": "Volatility Compression Long",
       "direction": "LONG",
-      "conviction": 42.5,
-      "suitability": 0.108,
+      "conviction": 43.7,
+      "suitability": 0.135,
       "thesis": "Use quiet, tightening conditions near the upper half of the range to prepare for expansion trades.",
       "signal_reasons": [
         "Volatility has compressed.",
@@ -392,22 +392,22 @@
         "Relative strength says the market can lead if expansion arrives."
       ],
       "entry": 7688.6201,
-      "stop": 7390.204,
+      "stop": 7375.098,
       "target": 7818.9302,
-      "stretch_target": 8122.96,
+      "stretch_target": 8182.23,
       "time_horizon_days": 20,
       "invalidation": "Volatility expands lower first and price breaks back under the 20 day moving average.",
       "confidence_inputs": {
         "sample_score": 1.0,
-        "edge_score": 0.5603,
+        "edge_score": 0.5614,
         "win_score": 1.0,
-        "reward_risk_score": 0.1456
+        "reward_risk_score": 0.1385
       },
       "historical_context": {
         "sample_size": 249.0,
         "mean_return": 0.013235,
         "win_rate": 0.714859,
-        "edge_mean": 0.004826
+        "edge_mean": 0.004913
       },
       "backtest_rule": "volatility_compression_long",
       "status": "AVOID",
@@ -420,146 +420,146 @@
   ],
   "action_board": [
     {
-      "symbol": "BDX",
-      "name": "Becton Dickinson",
-      "sector": "Health Care",
+      "symbol": "BBY",
+      "name": "Best Buy",
+      "sector": "Consumer Discretionary",
       "direction": "LONG",
-      "conviction": 96.8,
-      "diversified_score": 96.8,
+      "conviction": 98.3,
+      "diversified_score": 98.3,
       "setup_key": "constituent_trend_long",
-      "rationale": "Long score 0.97 with ROC20 +9.56%.",
-      "entry": 216.79,
-      "stop": 212.8152,
-      "target": 220.7648
+      "rationale": "Long score 0.98 with ROC20 +10.79%.",
+      "entry": 104.0,
+      "stop": 100.6008,
+      "target": 107.3992
     },
     {
-      "symbol": "AIZ",
-      "name": "Assurant",
-      "sector": "Financials",
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "sector": "Information Technology",
       "direction": "LONG",
-      "conviction": 96.6,
-      "diversified_score": 90.6,
+      "conviction": 95.9,
+      "diversified_score": 89.9,
       "setup_key": "constituent_trend_long",
-      "rationale": "Long score 0.97 with ROC20 +10.67%.",
-      "entry": 324.03,
-      "stop": 318.9558,
-      "target": 329.1042
+      "rationale": "Long score 0.96 with ROC20 +16.01%.",
+      "entry": 197.11,
+      "stop": 178.3893,
+      "target": 215.8307
     },
     {
       "symbol": "APTV",
       "name": "Aptiv",
       "sector": "Consumer Discretionary",
       "direction": "SHORT",
-      "conviction": 89.9,
-      "diversified_score": 89.9,
+      "conviction": 88.1,
+      "diversified_score": 88.1,
       "setup_key": "constituent_weak_short",
-      "rationale": "Short score 0.90 with ROC20 -14.16%.",
-      "entry": 37.71,
-      "stop": 39.1814,
-      "target": 36.2386
+      "rationale": "Short score 0.88 with ROC20 -7.98%.",
+      "entry": 38.04,
+      "stop": 39.5808,
+      "target": 36.4992
+    },
+    {
+      "symbol": "ABNB",
+      "name": "Airbnb",
+      "sector": "Consumer Discretionary",
+      "direction": "LONG",
+      "conviction": 97.6,
+      "diversified_score": 86.6,
+      "setup_key": "constituent_trend_long",
+      "rationale": "Long score 0.98 with ROC20 +10.32%.",
+      "entry": 184.19,
+      "stop": 177.9286,
+      "target": 190.4514
     },
     {
       "symbol": "MMM",
       "name": "3M",
       "sector": "Industrials",
       "direction": "LONG",
-      "conviction": 95.9,
-      "diversified_score": 86.9,
+      "conviction": 95.0,
+      "diversified_score": 86.0,
       "setup_key": "constituent_trend_long",
-      "rationale": "Long score 0.96 with ROC20 +9.01%.",
-      "entry": 190.04,
-      "stop": 186.0694,
-      "target": 194.0106
+      "rationale": "Long score 0.95 with ROC20 +8.02%.",
+      "entry": 191.25,
+      "stop": 187.2583,
+      "target": 195.2417
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "sector": "Information Technology",
+      "direction": "SHORT",
+      "conviction": 87.7,
+      "diversified_score": 84.7,
+      "setup_key": "constituent_weak_short",
+      "rationale": "Short score 0.88 with ROC20 -12.62%.",
+      "entry": 333.71,
+      "stop": 365.5196,
+      "target": 301.9004
     },
     {
       "symbol": "ALB",
       "name": "Albemarle Corporation",
       "sector": "Materials",
       "direction": "SHORT",
-      "conviction": 89.0,
-      "diversified_score": 86.0,
+      "conviction": 86.7,
+      "diversified_score": 80.7,
       "setup_key": "constituent_weak_short",
-      "rationale": "Short score 0.89 with ROC20 -9.40%.",
-      "entry": 82.45,
-      "stop": 86.3297,
-      "target": 78.5703
+      "rationale": "Short score 0.87 with ROC20 -6.76%.",
+      "entry": 84.09,
+      "stop": 87.6452,
+      "target": 80.5347
     },
     {
-      "symbol": "BAX",
-      "name": "Baxter International",
+      "symbol": "A",
+      "name": "Agilent Technologies",
       "sector": "Health Care",
       "direction": "LONG",
-      "conviction": 96.8,
-      "diversified_score": 85.8,
+      "conviction": 94.2,
+      "diversified_score": 79.2,
       "setup_key": "constituent_trend_long",
-      "rationale": "Long score 0.97 with ROC20 +15.87%.",
-      "entry": 26.65,
-      "stop": 25.9353,
-      "target": 27.3647
-    },
-    {
-      "symbol": "BBY",
-      "name": "Best Buy",
-      "sector": "Consumer Discretionary",
-      "direction": "LONG",
-      "conviction": 95.7,
-      "diversified_score": 83.7,
-      "setup_key": "constituent_trend_long",
-      "rationale": "Long score 0.96 with ROC20 +7.42%.",
-      "entry": 102.75,
-      "stop": 99.1192,
-      "target": 106.3808
-    },
-    {
-      "symbol": "BKR",
-      "name": "Baker Hughes",
-      "sector": "Energy",
-      "direction": "SHORT",
-      "conviction": 88.6,
-      "diversified_score": 82.6,
-      "setup_key": "constituent_weak_short",
-      "rationale": "Short score 0.89 with ROC20 -13.29%.",
-      "entry": 47.89,
-      "stop": 49.5457,
-      "target": 46.2343
+      "rationale": "Long score 0.94 with ROC20 +5.35%.",
+      "entry": 184.855,
+      "stop": 177.9349,
+      "target": 191.7751
     }
   ],
   "tripwires": [
     {
-      "name": "Lose 20DMA",
-      "current_value": "7344.73",
-      "threshold": "7390.20",
-      "status": "TRIGGERED",
-      "risk": "Short-term trend damage",
-      "response": "Reduce chase risk and demand cleaner entries."
-    },
-    {
       "name": "Lose 50DMA",
-      "current_value": "7344.73",
-      "threshold": "7589.61",
+      "current_value": "7404.00",
+      "threshold": "7575.18",
       "status": "TRIGGERED",
       "risk": "Intermediate trend failure",
       "response": "Cut gross exposure and raise hedges."
     },
     {
-      "name": "Lose 200DMA",
-      "current_value": "7344.73",
-      "threshold": "7356.83",
-      "status": "TRIGGERED",
-      "risk": "Long-term regime deterioration",
-      "response": "Shift from pro-risk to defense."
-    },
-    {
       "name": "Volatility shock",
-      "current_value": "96%",
+      "current_value": "95%",
       "threshold": ">= 80%",
       "status": "TRIGGERED",
       "risk": "Unstable tape",
       "response": "Trade smaller and raise selectivity."
     },
     {
+      "name": "Lose 20DMA",
+      "current_value": "7404.00",
+      "threshold": "7375.10",
+      "status": "NEAR",
+      "risk": "Short-term trend damage",
+      "response": "Reduce chase risk and demand cleaner entries."
+    },
+    {
+      "name": "Lose 200DMA",
+      "current_value": "7404.00",
+      "threshold": "7362.47",
+      "status": "NEAR",
+      "risk": "Long-term regime deterioration",
+      "response": "Shift from pro-risk to defense."
+    },
+    {
       "name": "Composite collapse",
-      "current_value": "-0.8",
+      "current_value": "+0.1",
       "threshold": "<= -4.0",
       "status": "CLEAR",
       "risk": "Broad bearish alignment",
@@ -567,7 +567,7 @@
     },
     {
       "name": "Deep drawdown",
-      "current_value": "-6.1%",
+      "current_value": "-5.3%",
       "threshold": "<= -10%",
       "status": "CLEAR",
       "risk": "Correction behavior",
@@ -575,7 +575,7 @@
     },
     {
       "name": "Breadth breakdown",
-      "current_value": "67%",
+      "current_value": "69%",
       "threshold": "<= 40%",
       "status": "CLEAR",
       "risk": "Internal weakness",
@@ -583,33 +583,23 @@
     }
   ],
   "risk_budget": {
-    "gross_target": 55.8,
-    "net_target": -24.7,
-    "long_target": 15.6,
-    "short_target": 40.3,
-    "cash_target": 44.2,
-    "hedge_target": 40.3,
+    "gross_target": 66.5,
+    "net_target": -9.4,
+    "long_target": 28.5,
+    "short_target": 38.0,
+    "cash_target": 33.5,
+    "hedge_target": 38.0,
     "action_board_depth": 8,
     "posture": "Trade selectively"
   },
   "entry_plans": [
     {
       "layer": "index",
-      "item": "Oversold Bounce Long",
-      "direction": "LONG",
-      "trigger_entry": 7344.73,
-      "pullback_entry": 7278.701,
-      "failure_level": 7144.642,
-      "target": 7494.796,
-      "execution_note": "Scale only if tape confirms"
-    },
-    {
-      "layer": "index",
       "item": "Trend Pullback Long",
       "direction": "LONG",
-      "trigger_entry": 7390.204,
-      "pullback_entry": 7309.1685,
-      "failure_level": 7144.642,
+      "trigger_entry": 7375.098,
+      "pullback_entry": 7321.1483,
+      "failure_level": 7211.6141,
       "target": 7688.6201,
       "execution_note": "Prefer pullback fill"
     },
@@ -618,80 +608,90 @@
       "item": "Breadth Thrust Long",
       "direction": "LONG",
       "trigger_entry": 7673.2429,
-      "pullback_entry": 7579.8401,
-      "failure_level": 7390.204,
+      "pullback_entry": 7574.8551,
+      "failure_level": 7375.098,
       "target": 7818.9302,
       "execution_note": "Scale only if tape confirms"
     },
     {
       "layer": "index",
-      "item": "Trend Failure Short",
+      "item": "Oversold Bounce Long",
+      "direction": "LONG",
+      "trigger_entry": 7404.0,
+      "pullback_entry": 7340.5127,
+      "failure_level": 7211.6141,
+      "target": 7548.2894,
+      "execution_note": "Scale only if tape confirms"
+    },
+    {
+      "layer": "index",
+      "item": "Breadth Weakness Short",
       "direction": "SHORT",
-      "trigger_entry": 7390.204,
-      "pullback_entry": 7456.0067,
-      "failure_level": 7589.606,
+      "trigger_entry": 7375.098,
+      "pullback_entry": 7441.1261,
+      "failure_level": 7575.1832,
       "target": 6910.3901,
       "execution_note": "Scale only if tape confirms"
     },
     {
       "layer": "constituent",
-      "item": "BDX",
+      "item": "BBY",
       "direction": "LONG",
-      "trigger_entry": 216.79,
-      "pullback_entry": 215.4783,
-      "failure_level": 212.8152,
-      "target": 220.7648,
+      "trigger_entry": 104.0,
+      "pullback_entry": 102.8783,
+      "failure_level": 100.6008,
+      "target": 107.3992,
       "execution_note": "Best in sector"
     },
     {
       "layer": "constituent",
-      "item": "AIZ",
+      "item": "ANET",
       "direction": "LONG",
-      "trigger_entry": 324.03,
-      "pullback_entry": 322.3555,
-      "failure_level": 318.9558,
-      "target": 329.1042,
+      "trigger_entry": 197.11,
+      "pullback_entry": 190.9322,
+      "failure_level": 178.3893,
+      "target": 215.8307,
       "execution_note": "Best in sector"
     },
     {
       "layer": "constituent",
       "item": "APTV",
       "direction": "SHORT",
-      "trigger_entry": 37.71,
-      "pullback_entry": 38.1956,
-      "failure_level": 39.1814,
-      "target": 36.2386,
+      "trigger_entry": 38.04,
+      "pullback_entry": 38.5485,
+      "failure_level": 39.5808,
+      "target": 36.4992,
+      "execution_note": "Best in sector"
+    },
+    {
+      "layer": "constituent",
+      "item": "ABNB",
+      "direction": "LONG",
+      "trigger_entry": 184.19,
+      "pullback_entry": 182.1237,
+      "failure_level": 177.9286,
+      "target": 190.4514,
       "execution_note": "Best in sector"
     },
     {
       "layer": "constituent",
       "item": "MMM",
       "direction": "LONG",
-      "trigger_entry": 190.04,
-      "pullback_entry": 188.7297,
-      "failure_level": 186.0694,
-      "target": 194.0106,
+      "trigger_entry": 191.25,
+      "pullback_entry": 189.9327,
+      "failure_level": 187.2583,
+      "target": 195.2417,
       "execution_note": "Best in sector"
     },
     {
       "layer": "constituent",
-      "item": "ALB",
+      "item": "AMAT",
       "direction": "SHORT",
-      "trigger_entry": 82.45,
-      "pullback_entry": 83.7303,
-      "failure_level": 86.3297,
-      "target": 78.5703,
-      "execution_note": "Best in sector"
-    },
-    {
-      "layer": "constituent",
-      "item": "BAX",
-      "direction": "LONG",
-      "trigger_entry": 26.65,
-      "pullback_entry": 26.4141,
-      "failure_level": 25.9353,
-      "target": 27.3647,
-      "execution_note": "Best in sector"
+      "trigger_entry": 333.71,
+      "pullback_entry": 344.2072,
+      "failure_level": 365.5196,
+      "target": 301.9004,
+      "execution_note": "Add selectively"
     }
   ],
   "metadata": {
@@ -699,32 +699,16 @@
     "benchmark": "Peer basket",
     "config_version": "2026-03-16",
     "strategy_version": "2026.03.16",
-    "generated_at": "2026-12-01T10:27:56Z",
+    "generated_at": "2026-12-02T17:17:08Z",
     "source_health": {
       "index_history_available": true,
       "member_universe_available": true,
-      "stale_warning": true
+      "stale_warning": false
     }
   },
   "research": {
     "chartbook": {
       "price_history": [
-        {
-          "date": "2025-11-28",
-          "close": 6849.09,
-          "ma20": 6745.85,
-          "ma50": 6724.98,
-          "ma200": 6177.35,
-          "drawdown_pct": -0.61
-        },
-        {
-          "date": "2025-12-01",
-          "close": 6812.63,
-          "ma20": 6744.47,
-          "ma50": 6727.94,
-          "ma200": 6180.83,
-          "drawdown_pct": -1.14
-        },
         {
           "date": "2025-12-02",
           "close": 6829.37,
@@ -2724,23 +2708,25 @@
           "ma50": 7589.61,
           "ma200": 7356.83,
           "drawdown_pct": -6.06
+        },
+        {
+          "date": "2026-12-01",
+          "close": 7404.2,
+          "ma20": 7383.34,
+          "ma50": 7582.4,
+          "ma200": 7359.67,
+          "drawdown_pct": -5.3
+        },
+        {
+          "date": "2026-12-02",
+          "close": 7404.0,
+          "ma20": 7375.1,
+          "ma50": 7575.18,
+          "ma200": 7362.47,
+          "drawdown_pct": -5.31
         }
       ],
       "oscillator_history": [
-        {
-          "date": "2025-11-28",
-          "rsi14": 58.9,
-          "volatility_percentile": 78.0,
-          "range_position": 97.8,
-          "momentum_20d": 0.39
-        },
-        {
-          "date": "2025-12-01",
-          "rsi14": 55.8,
-          "volatility_percentile": 78.4,
-          "range_position": 95.9,
-          "momentum_20d": -0.4
-        },
         {
           "date": "2025-12-02",
           "rsi14": 56.9,
@@ -4490,21 +4476,23 @@
           "volatility_percentile": 95.6,
           "range_position": 67.9,
           "momentum_20d": -3.1
+        },
+        {
+          "date": "2026-12-01",
+          "rsi14": 49.4,
+          "volatility_percentile": 95.8,
+          "range_position": 71.9,
+          "momentum_20d": -1.82
+        },
+        {
+          "date": "2026-12-02",
+          "rsi14": 49.4,
+          "volatility_percentile": 95.4,
+          "range_position": 71.9,
+          "momentum_20d": -2.18
         }
       ],
       "breadth_history": [
-        {
-          "date": "2025-11-28",
-          "pct_above_50": 62.8,
-          "pct_above_200": 57.7,
-          "breadth_momentum": 3.8
-        },
-        {
-          "date": "2025-12-01",
-          "pct_above_50": 55.1,
-          "pct_above_200": 56.4,
-          "breadth_momentum": 3.8
-        },
         {
           "date": "2025-12-02",
           "pct_above_50": 48.7,
@@ -6004,114 +5992,114 @@
           "pct_above_50": 70.5,
           "pct_above_200": 66.7,
           "breadth_momentum": 3.8
+        },
+        {
+          "date": "2026-12-01",
+          "pct_above_50": 78.2,
+          "pct_above_200": 67.9,
+          "breadth_momentum": -1.3
+        },
+        {
+          "date": "2026-12-02",
+          "pct_above_50": 78.2,
+          "pct_above_200": 69.2,
+          "breadth_momentum": 2.6
         }
       ],
       "relative_strength_history": [
         {
-          "date": "2025-11-28",
-          "rs_gap_20d": 0.32,
-          "rs_gap_60d": -0.54,
-          "rs_vs_ma50": -0.09
-        },
-        {
-          "date": "2025-12-01",
-          "rs_gap_20d": 0.68,
-          "rs_gap_60d": 0.07,
-          "rs_vs_ma50": 0.17
-        },
-        {
           "date": "2025-12-02",
-          "rs_gap_20d": 0.27,
-          "rs_gap_60d": 0.0,
-          "rs_vs_ma50": 0.0
+          "rs_gap_20d": 0.28,
+          "rs_gap_60d": -0.01,
+          "rs_vs_ma50": -0.0
         },
         {
           "date": "2025-12-03",
-          "rs_gap_20d": -0.64,
+          "rs_gap_20d": -0.63,
           "rs_gap_60d": -0.79,
           "rs_vs_ma50": -0.58
         },
         {
           "date": "2025-12-04",
-          "rs_gap_20d": -0.17,
-          "rs_gap_60d": -1.35,
-          "rs_vs_ma50": -0.61
+          "rs_gap_20d": -0.16,
+          "rs_gap_60d": -1.36,
+          "rs_vs_ma50": -0.6
         },
         {
           "date": "2025-12-05",
           "rs_gap_20d": -0.55,
-          "rs_gap_60d": -0.91,
+          "rs_gap_60d": -0.92,
           "rs_vs_ma50": -0.53
         },
         {
           "date": "2025-12-08",
-          "rs_gap_20d": -0.67,
-          "rs_gap_60d": -1.3,
+          "rs_gap_20d": -0.66,
+          "rs_gap_60d": -1.31,
           "rs_vs_ma50": -0.61
         },
         {
           "date": "2025-12-09",
-          "rs_gap_20d": -0.9,
-          "rs_gap_60d": -1.4,
+          "rs_gap_20d": -0.89,
+          "rs_gap_60d": -1.41,
           "rs_vs_ma50": -0.67
         },
         {
           "date": "2025-12-10",
-          "rs_gap_20d": -1.01,
+          "rs_gap_20d": -1.0,
           "rs_gap_60d": -1.65,
           "rs_vs_ma50": -0.85
         },
         {
           "date": "2025-12-11",
-          "rs_gap_20d": -1.4,
-          "rs_gap_60d": -1.86,
-          "rs_vs_ma50": -1.26
+          "rs_gap_20d": -1.39,
+          "rs_gap_60d": -1.85,
+          "rs_vs_ma50": -1.25
         },
         {
           "date": "2025-12-12",
-          "rs_gap_20d": -1.62,
+          "rs_gap_20d": -1.6,
           "rs_gap_60d": -0.85,
-          "rs_vs_ma50": -0.98
+          "rs_vs_ma50": -0.97
         },
         {
           "date": "2025-12-15",
-          "rs_gap_20d": -1.41,
-          "rs_gap_60d": -0.87,
-          "rs_vs_ma50": -0.67
+          "rs_gap_20d": -1.39,
+          "rs_gap_60d": -0.86,
+          "rs_vs_ma50": -0.66
         },
         {
           "date": "2025-12-16",
-          "rs_gap_20d": -1.78,
-          "rs_gap_60d": -0.88,
+          "rs_gap_20d": -1.76,
+          "rs_gap_60d": -0.87,
           "rs_vs_ma50": -0.65
         },
         {
           "date": "2025-12-17",
-          "rs_gap_20d": -1.65,
+          "rs_gap_20d": -1.63,
           "rs_gap_60d": -0.69,
-          "rs_vs_ma50": -0.6
+          "rs_vs_ma50": -0.59
         },
         {
           "date": "2025-12-18",
-          "rs_gap_20d": -1.79,
+          "rs_gap_20d": -1.78,
           "rs_gap_60d": -0.92,
-          "rs_vs_ma50": -0.58
+          "rs_vs_ma50": -0.57
         },
         {
           "date": "2025-12-19",
-          "rs_gap_20d": -1.98,
+          "rs_gap_20d": -1.97,
           "rs_gap_60d": -0.99,
-          "rs_vs_ma50": -0.55
+          "rs_vs_ma50": -0.54
         },
         {
           "date": "2025-12-22",
-          "rs_gap_20d": -1.53,
-          "rs_gap_60d": -0.94,
-          "rs_vs_ma50": -0.55
+          "rs_gap_20d": -1.52,
+          "rs_gap_60d": -0.93,
+          "rs_vs_ma50": -0.54
         },
         {
           "date": "2025-12-23",
-          "rs_gap_20d": -0.96,
+          "rs_gap_20d": -0.95,
           "rs_gap_60d": -0.55,
           "rs_vs_ma50": -0.14
         },
@@ -6135,463 +6123,463 @@
         },
         {
           "date": "2025-12-30",
-          "rs_gap_20d": -0.08,
-          "rs_gap_60d": 0.21,
+          "rs_gap_20d": -0.07,
+          "rs_gap_60d": 0.2,
           "rs_vs_ma50": 0.32
         },
         {
           "date": "2025-12-31",
-          "rs_gap_20d": 0.09,
+          "rs_gap_20d": 0.1,
           "rs_gap_60d": 0.21,
           "rs_vs_ma50": 0.31
         },
         {
           "date": "2026-01-02",
-          "rs_gap_20d": 0.42,
+          "rs_gap_20d": 0.43,
           "rs_gap_60d": -0.27,
-          "rs_vs_ma50": 0.04
+          "rs_vs_ma50": 0.05
         },
         {
           "date": "2026-01-05",
-          "rs_gap_20d": -0.05,
+          "rs_gap_20d": -0.04,
           "rs_gap_60d": -0.63,
-          "rs_vs_ma50": -0.46
+          "rs_vs_ma50": -0.45
         },
         {
           "date": "2026-01-06",
-          "rs_gap_20d": -0.57,
-          "rs_gap_60d": -1.25,
-          "rs_vs_ma50": -0.9
+          "rs_gap_20d": -0.56,
+          "rs_gap_60d": -1.24,
+          "rs_vs_ma50": -0.89
         },
         {
           "date": "2026-01-07",
-          "rs_gap_20d": -0.44,
+          "rs_gap_20d": -0.43,
           "rs_gap_60d": -1.36,
-          "rs_vs_ma50": -0.85
+          "rs_vs_ma50": -0.84
         },
         {
           "date": "2026-01-08",
-          "rs_gap_20d": -0.63,
-          "rs_gap_60d": -1.12,
-          "rs_vs_ma50": -1.1
+          "rs_gap_20d": -0.62,
+          "rs_gap_60d": -1.11,
+          "rs_vs_ma50": -1.09
         },
         {
           "date": "2026-01-09",
-          "rs_gap_20d": -0.55,
+          "rs_gap_20d": -0.54,
           "rs_gap_60d": -0.8,
-          "rs_vs_ma50": -1.2
+          "rs_vs_ma50": -1.19
         },
         {
           "date": "2026-01-12",
-          "rs_gap_20d": -0.15,
+          "rs_gap_20d": -0.14,
           "rs_gap_60d": -0.73,
-          "rs_vs_ma50": -1.23
+          "rs_vs_ma50": -1.22
         },
         {
           "date": "2026-01-13",
           "rs_gap_20d": -0.24,
-          "rs_gap_60d": -0.9,
-          "rs_vs_ma50": -1.04
+          "rs_gap_60d": -0.89,
+          "rs_vs_ma50": -1.03
         },
         {
           "date": "2026-01-14",
-          "rs_gap_20d": -0.85,
-          "rs_gap_60d": -1.49,
-          "rs_vs_ma50": -1.32
-        },
-        {
-          "date": "2026-01-15",
-          "rs_gap_20d": -1.17,
-          "rs_gap_60d": -1.44,
-          "rs_vs_ma50": -1.59
-        },
-        {
-          "date": "2026-01-16",
-          "rs_gap_20d": -1.24,
-          "rs_gap_60d": -1.46,
-          "rs_vs_ma50": -1.56
-        },
-        {
-          "date": "2026-01-20",
-          "rs_gap_20d": -1.55,
-          "rs_gap_60d": -2.29,
-          "rs_vs_ma50": -1.85
-        },
-        {
-          "date": "2026-01-21",
-          "rs_gap_20d": -1.91,
-          "rs_gap_60d": -2.43,
-          "rs_vs_ma50": -2.13
-        },
-        {
-          "date": "2026-01-22",
-          "rs_gap_20d": -2.06,
-          "rs_gap_60d": -2.29,
-          "rs_vs_ma50": -2.23
-        },
-        {
-          "date": "2026-01-23",
-          "rs_gap_20d": -1.81,
-          "rs_gap_60d": -1.83,
-          "rs_vs_ma50": -1.57
-        },
-        {
-          "date": "2026-01-26",
-          "rs_gap_20d": -1.52,
-          "rs_gap_60d": -1.58,
+          "rs_gap_20d": -0.84,
+          "rs_gap_60d": -1.47,
           "rs_vs_ma50": -1.3
         },
         {
+          "date": "2026-01-15",
+          "rs_gap_20d": -1.16,
+          "rs_gap_60d": -1.42,
+          "rs_vs_ma50": -1.57
+        },
+        {
+          "date": "2026-01-16",
+          "rs_gap_20d": -1.23,
+          "rs_gap_60d": -1.44,
+          "rs_vs_ma50": -1.55
+        },
+        {
+          "date": "2026-01-20",
+          "rs_gap_20d": -1.53,
+          "rs_gap_60d": -2.27,
+          "rs_vs_ma50": -1.83
+        },
+        {
+          "date": "2026-01-21",
+          "rs_gap_20d": -1.88,
+          "rs_gap_60d": -2.41,
+          "rs_vs_ma50": -2.11
+        },
+        {
+          "date": "2026-01-22",
+          "rs_gap_20d": -2.04,
+          "rs_gap_60d": -2.27,
+          "rs_vs_ma50": -2.21
+        },
+        {
+          "date": "2026-01-23",
+          "rs_gap_20d": -1.8,
+          "rs_gap_60d": -1.8,
+          "rs_vs_ma50": -1.55
+        },
+        {
+          "date": "2026-01-26",
+          "rs_gap_20d": -1.51,
+          "rs_gap_60d": -1.55,
+          "rs_vs_ma50": -1.29
+        },
+        {
           "date": "2026-01-27",
-          "rs_gap_20d": -1.4,
-          "rs_gap_60d": -1.43,
-          "rs_vs_ma50": -0.99
+          "rs_gap_20d": -1.39,
+          "rs_gap_60d": -1.4,
+          "rs_vs_ma50": -0.98
         },
         {
           "date": "2026-01-28",
-          "rs_gap_20d": -1.57,
-          "rs_gap_60d": -1.3,
+          "rs_gap_20d": -1.56,
+          "rs_gap_60d": -1.28,
           "rs_vs_ma50": -0.94
         },
         {
           "date": "2026-01-29",
-          "rs_gap_20d": -1.79,
-          "rs_gap_60d": -1.17,
-          "rs_vs_ma50": -0.88
+          "rs_gap_20d": -1.77,
+          "rs_gap_60d": -1.15,
+          "rs_vs_ma50": -0.87
         },
         {
           "date": "2026-01-30",
-          "rs_gap_20d": -1.15,
-          "rs_gap_60d": -0.78,
-          "rs_vs_ma50": -0.22
+          "rs_gap_20d": -1.14,
+          "rs_gap_60d": -0.75,
+          "rs_vs_ma50": -0.21
         },
         {
           "date": "2026-02-02",
-          "rs_gap_20d": -1.28,
-          "rs_gap_60d": -1.51,
-          "rs_vs_ma50": -0.55
+          "rs_gap_20d": -1.27,
+          "rs_gap_60d": -1.48,
+          "rs_vs_ma50": -0.54
         },
         {
           "date": "2026-02-03",
-          "rs_gap_20d": -0.97,
-          "rs_gap_60d": -1.21,
-          "rs_vs_ma50": -0.73
+          "rs_gap_20d": -0.96,
+          "rs_gap_60d": -1.18,
+          "rs_vs_ma50": -0.72
         },
         {
           "date": "2026-02-04",
-          "rs_gap_20d": -0.27,
-          "rs_gap_60d": -1.42,
-          "rs_vs_ma50": -0.45
+          "rs_gap_20d": -0.26,
+          "rs_gap_60d": -1.39,
+          "rs_vs_ma50": -0.43
         },
         {
           "date": "2026-02-05",
-          "rs_gap_20d": -0.1,
-          "rs_gap_60d": -1.21,
-          "rs_vs_ma50": -0.2
+          "rs_gap_20d": -0.08,
+          "rs_gap_60d": -1.18,
+          "rs_vs_ma50": -0.18
         },
         {
           "date": "2026-02-06",
-          "rs_gap_20d": -0.52,
-          "rs_gap_60d": -2.08,
-          "rs_vs_ma50": -0.83
-        },
-        {
-          "date": "2026-02-09",
-          "rs_gap_20d": -0.43,
-          "rs_gap_60d": -2.01,
+          "rs_gap_20d": -0.5,
+          "rs_gap_60d": -2.04,
           "rs_vs_ma50": -0.82
         },
         {
+          "date": "2026-02-09",
+          "rs_gap_20d": -0.41,
+          "rs_gap_60d": -1.98,
+          "rs_vs_ma50": -0.81
+        },
+        {
           "date": "2026-02-10",
-          "rs_gap_20d": -0.43,
-          "rs_gap_60d": -2.01,
-          "rs_vs_ma50": -0.84
+          "rs_gap_20d": -0.41,
+          "rs_gap_60d": -1.97,
+          "rs_vs_ma50": -0.83
         },
         {
           "date": "2026-02-11",
-          "rs_gap_20d": -0.56,
-          "rs_gap_60d": -2.48,
-          "rs_vs_ma50": -0.76
+          "rs_gap_20d": -0.54,
+          "rs_gap_60d": -2.45,
+          "rs_vs_ma50": -0.75
         },
         {
           "date": "2026-02-12",
-          "rs_gap_20d": -0.03,
-          "rs_gap_60d": -2.3,
-          "rs_vs_ma50": -0.5
+          "rs_gap_20d": -0.02,
+          "rs_gap_60d": -2.27,
+          "rs_vs_ma50": -0.48
         },
         {
           "date": "2026-02-13",
-          "rs_gap_20d": -0.11,
-          "rs_gap_60d": -3.1,
-          "rs_vs_ma50": -0.85
+          "rs_gap_20d": -0.1,
+          "rs_gap_60d": -3.06,
+          "rs_vs_ma50": -0.83
         },
         {
           "date": "2026-02-17",
-          "rs_gap_20d": 0.03,
-          "rs_gap_60d": -2.91,
-          "rs_vs_ma50": -0.69
+          "rs_gap_20d": 0.04,
+          "rs_gap_60d": -2.87,
+          "rs_vs_ma50": -0.67
         },
         {
           "date": "2026-02-18",
-          "rs_gap_20d": 0.41,
-          "rs_gap_60d": -3.01,
-          "rs_vs_ma50": -0.62
+          "rs_gap_20d": 0.42,
+          "rs_gap_60d": -2.97,
+          "rs_vs_ma50": -0.61
         },
         {
           "date": "2026-02-19",
           "rs_gap_20d": 0.72,
-          "rs_gap_60d": -3.23,
-          "rs_vs_ma50": -0.61
+          "rs_gap_60d": -3.19,
+          "rs_vs_ma50": -0.6
         },
         {
           "date": "2026-02-20",
           "rs_gap_20d": 1.11,
-          "rs_gap_60d": -2.5,
-          "rs_vs_ma50": -0.37
+          "rs_gap_60d": -2.47,
+          "rs_vs_ma50": -0.35
         },
         {
           "date": "2026-02-23",
-          "rs_gap_20d": 0.91,
-          "rs_gap_60d": -1.85,
-          "rs_vs_ma50": 0.09
+          "rs_gap_20d": 0.92,
+          "rs_gap_60d": -1.82,
+          "rs_vs_ma50": 0.1
         },
         {
           "date": "2026-02-24",
-          "rs_gap_20d": 0.45,
-          "rs_gap_60d": -1.69,
-          "rs_vs_ma50": -0.14
+          "rs_gap_20d": 0.46,
+          "rs_gap_60d": -1.66,
+          "rs_vs_ma50": -0.13
         },
         {
           "date": "2026-02-25",
           "rs_gap_20d": 0.14,
-          "rs_gap_60d": -1.63,
+          "rs_gap_60d": -1.61,
           "rs_vs_ma50": -0.17
         },
         {
           "date": "2026-02-26",
-          "rs_gap_20d": -0.13,
-          "rs_gap_60d": -1.75,
-          "rs_vs_ma50": -0.43
+          "rs_gap_20d": -0.12,
+          "rs_gap_60d": -1.73,
+          "rs_vs_ma50": -0.42
         },
         {
           "date": "2026-02-27",
-          "rs_gap_20d": 0.36,
-          "rs_gap_60d": -1.48,
+          "rs_gap_20d": 0.37,
+          "rs_gap_60d": -1.46,
           "rs_vs_ma50": 0.11
         },
         {
           "date": "2026-03-02",
-          "rs_gap_20d": -0.47,
-          "rs_gap_60d": -1.53,
-          "rs_vs_ma50": -0.1
+          "rs_gap_20d": -0.46,
+          "rs_gap_60d": -1.5,
+          "rs_vs_ma50": -0.09
         },
         {
           "date": "2026-03-03",
-          "rs_gap_20d": 0.16,
-          "rs_gap_60d": -0.65,
-          "rs_vs_ma50": 0.17
+          "rs_gap_20d": 0.17,
+          "rs_gap_60d": -0.63,
+          "rs_vs_ma50": 0.18
         },
         {
           "date": "2026-03-04",
           "rs_gap_20d": 0.14,
-          "rs_gap_60d": -0.87,
-          "rs_vs_ma50": -0.07
+          "rs_gap_60d": -0.85,
+          "rs_vs_ma50": -0.06
         },
         {
           "date": "2026-03-05",
-          "rs_gap_20d": 0.55,
-          "rs_gap_60d": -0.28,
+          "rs_gap_20d": 0.54,
+          "rs_gap_60d": -0.26,
           "rs_vs_ma50": 0.58
         },
         {
           "date": "2026-03-06",
-          "rs_gap_20d": 0.57,
-          "rs_gap_60d": 0.04,
+          "rs_gap_20d": 0.56,
+          "rs_gap_60d": 0.06,
           "rs_vs_ma50": 0.81
         },
         {
           "date": "2026-03-09",
-          "rs_gap_20d": 1.08,
-          "rs_gap_60d": -0.03,
+          "rs_gap_20d": 1.07,
+          "rs_gap_60d": -0.01,
           "rs_vs_ma50": 0.66
         },
         {
           "date": "2026-03-10",
-          "rs_gap_20d": 1.0,
+          "rs_gap_20d": 0.98,
           "rs_gap_60d": 0.07,
-          "rs_vs_ma50": 0.56
+          "rs_vs_ma50": 0.55
         },
         {
           "date": "2026-03-11",
-          "rs_gap_20d": 1.22,
-          "rs_gap_60d": 0.66,
-          "rs_vs_ma50": 0.74
+          "rs_gap_20d": 1.2,
+          "rs_gap_60d": 0.67,
+          "rs_vs_ma50": 0.73
         },
         {
           "date": "2026-03-12",
-          "rs_gap_20d": 1.41,
+          "rs_gap_20d": 1.39,
           "rs_gap_60d": 0.67,
-          "rs_vs_ma50": 1.01
+          "rs_vs_ma50": 1.0
         },
         {
           "date": "2026-03-13",
-          "rs_gap_20d": 1.03,
+          "rs_gap_20d": 1.02,
           "rs_gap_60d": 0.2,
-          "rs_vs_ma50": 0.84
+          "rs_vs_ma50": 0.83
         },
         {
           "date": "2026-03-16",
-          "rs_gap_20d": 1.46,
+          "rs_gap_20d": 1.44,
           "rs_gap_60d": 0.24,
           "rs_vs_ma50": 0.89
         },
         {
           "date": "2026-03-17",
-          "rs_gap_20d": 1.17,
+          "rs_gap_20d": 1.16,
           "rs_gap_60d": 0.04,
-          "rs_vs_ma50": 0.74
-        },
-        {
-          "date": "2026-03-18",
-          "rs_gap_20d": 1.3,
-          "rs_gap_60d": 0.24,
-          "rs_vs_ma50": 0.94
-        },
-        {
-          "date": "2026-03-19",
-          "rs_gap_20d": 1.13,
-          "rs_gap_60d": 0.02,
           "rs_vs_ma50": 0.73
         },
         {
+          "date": "2026-03-18",
+          "rs_gap_20d": 1.29,
+          "rs_gap_60d": 0.24,
+          "rs_vs_ma50": 0.93
+        },
+        {
+          "date": "2026-03-19",
+          "rs_gap_20d": 1.11,
+          "rs_gap_60d": 0.03,
+          "rs_vs_ma50": 0.72
+        },
+        {
           "date": "2026-03-20",
-          "rs_gap_20d": 1.05,
+          "rs_gap_20d": 1.03,
           "rs_gap_60d": 0.2,
-          "rs_vs_ma50": 0.89
+          "rs_vs_ma50": 0.88
         },
         {
           "date": "2026-03-23",
-          "rs_gap_20d": 0.24,
-          "rs_gap_60d": -0.6,
+          "rs_gap_20d": 0.23,
+          "rs_gap_60d": -0.58,
           "rs_vs_ma50": 0.45
         },
         {
           "date": "2026-03-24",
-          "rs_gap_20d": 0.32,
-          "rs_gap_60d": -0.68,
+          "rs_gap_20d": 0.31,
+          "rs_gap_60d": -0.67,
           "rs_vs_ma50": 0.29
         },
         {
           "date": "2026-03-25",
           "rs_gap_20d": 0.08,
-          "rs_gap_60d": -1.11,
-          "rs_vs_ma50": 0.0
+          "rs_gap_60d": -1.09,
+          "rs_vs_ma50": 0.01
         },
         {
           "date": "2026-03-26",
-          "rs_gap_20d": 0.32,
-          "rs_gap_60d": -1.26,
+          "rs_gap_20d": 0.31,
+          "rs_gap_60d": -1.24,
           "rs_vs_ma50": -0.01
         },
         {
           "date": "2026-03-27",
           "rs_gap_20d": -0.05,
-          "rs_gap_60d": -1.33,
+          "rs_gap_60d": -1.31,
           "rs_vs_ma50": 0.12
         },
         {
           "date": "2026-03-30",
           "rs_gap_20d": 0.41,
-          "rs_gap_60d": -1.08,
-          "rs_vs_ma50": 0.38
+          "rs_gap_60d": -1.06,
+          "rs_vs_ma50": 0.39
         },
         {
           "date": "2026-03-31",
           "rs_gap_20d": -0.0,
-          "rs_gap_60d": -1.03,
-          "rs_vs_ma50": 0.18
+          "rs_gap_60d": -1.02,
+          "rs_vs_ma50": 0.19
         },
         {
           "date": "2026-04-01",
           "rs_gap_20d": 0.18,
-          "rs_gap_60d": -0.61,
+          "rs_gap_60d": -0.59,
           "rs_vs_ma50": 0.09
         },
         {
           "date": "2026-04-02",
-          "rs_gap_20d": -0.53,
-          "rs_gap_60d": -0.25,
+          "rs_gap_20d": -0.52,
+          "rs_gap_60d": -0.24,
           "rs_vs_ma50": -0.02
         },
         {
           "date": "2026-04-06",
           "rs_gap_20d": -0.79,
-          "rs_gap_60d": -0.32,
+          "rs_gap_60d": -0.3,
           "rs_vs_ma50": -0.07
         },
         {
           "date": "2026-04-07",
-          "rs_gap_20d": -0.57,
+          "rs_gap_20d": -0.56,
           "rs_gap_60d": 0.02,
           "rs_vs_ma50": -0.02
         },
         {
           "date": "2026-04-08",
-          "rs_gap_20d": -0.85,
-          "rs_gap_60d": -0.24,
+          "rs_gap_20d": -0.84,
+          "rs_gap_60d": -0.23,
           "rs_vs_ma50": -0.4
         },
         {
           "date": "2026-04-09",
-          "rs_gap_20d": -1.05,
+          "rs_gap_20d": -1.04,
           "rs_gap_60d": -0.2,
           "rs_vs_ma50": -0.42
         },
         {
           "date": "2026-04-10",
-          "rs_gap_20d": -1.25,
-          "rs_gap_60d": -0.29,
+          "rs_gap_20d": -1.24,
+          "rs_gap_60d": -0.28,
           "rs_vs_ma50": -0.34
         },
         {
           "date": "2026-04-13",
-          "rs_gap_20d": -1.11,
+          "rs_gap_20d": -1.1,
           "rs_gap_60d": -0.03,
           "rs_vs_ma50": -0.37
         },
         {
           "date": "2026-04-14",
-          "rs_gap_20d": -1.26,
+          "rs_gap_20d": -1.25,
           "rs_gap_60d": 0.18,
-          "rs_vs_ma50": -0.45
+          "rs_vs_ma50": -0.46
         },
         {
           "date": "2026-04-15",
           "rs_gap_20d": -0.85,
-          "rs_gap_60d": 0.43,
-          "rs_vs_ma50": -0.22
+          "rs_gap_60d": 0.42,
+          "rs_vs_ma50": -0.23
         },
         {
           "date": "2026-04-16",
-          "rs_gap_20d": -1.16,
-          "rs_gap_60d": 0.71,
+          "rs_gap_20d": -1.15,
+          "rs_gap_60d": 0.7,
           "rs_vs_ma50": -0.29
         },
         {
           "date": "2026-04-17",
           "rs_gap_20d": -1.47,
-          "rs_gap_60d": 0.56,
-          "rs_vs_ma50": -0.75
+          "rs_gap_60d": 0.55,
+          "rs_vs_ma50": -0.76
         },
         {
           "date": "2026-04-20",
-          "rs_gap_20d": -2.0,
+          "rs_gap_20d": -1.99,
           "rs_gap_60d": 0.43,
           "rs_vs_ma50": -1.01
         },
         {
           "date": "2026-04-21",
-          "rs_gap_20d": -1.49,
+          "rs_gap_20d": -1.48,
           "rs_gap_60d": -0.21,
           "rs_vs_ma50": -0.99
         },
@@ -6599,942 +6587,940 @@
           "date": "2026-04-22",
           "rs_gap_20d": -1.4,
           "rs_gap_60d": -0.5,
-          "rs_vs_ma50": -1.03
+          "rs_vs_ma50": -1.04
         },
         {
           "date": "2026-04-23",
           "rs_gap_20d": -1.04,
           "rs_gap_60d": -0.75,
-          "rs_vs_ma50": -0.99
-        },
-        {
-          "date": "2026-04-24",
-          "rs_gap_20d": -1.06,
-          "rs_gap_60d": -0.78,
           "rs_vs_ma50": -1.0
         },
         {
+          "date": "2026-04-24",
+          "rs_gap_20d": -1.08,
+          "rs_gap_60d": -0.78,
+          "rs_vs_ma50": -1.01
+        },
+        {
           "date": "2026-04-27",
-          "rs_gap_20d": -1.07,
-          "rs_gap_60d": -0.64,
-          "rs_vs_ma50": -0.84
+          "rs_gap_20d": -1.08,
+          "rs_gap_60d": -0.65,
+          "rs_vs_ma50": -0.85
         },
         {
           "date": "2026-04-28",
-          "rs_gap_20d": -1.1,
+          "rs_gap_20d": -1.11,
           "rs_gap_60d": -1.03,
           "rs_vs_ma50": -0.59
         },
         {
           "date": "2026-04-29",
-          "rs_gap_20d": -0.76,
-          "rs_gap_60d": -0.53,
-          "rs_vs_ma50": -0.49
+          "rs_gap_20d": -0.77,
+          "rs_gap_60d": -0.54,
+          "rs_vs_ma50": -0.5
         },
         {
           "date": "2026-04-30",
-          "rs_gap_20d": -1.24,
-          "rs_gap_60d": -0.83,
+          "rs_gap_20d": -1.25,
+          "rs_gap_60d": -0.85,
           "rs_vs_ma50": -0.99
         },
         {
           "date": "2026-05-01",
-          "rs_gap_20d": -1.26,
-          "rs_gap_60d": -1.2,
-          "rs_vs_ma50": -1.07
+          "rs_gap_20d": -1.28,
+          "rs_gap_60d": -1.22,
+          "rs_vs_ma50": -1.09
         },
         {
           "date": "2026-05-04",
-          "rs_gap_20d": -0.99,
-          "rs_gap_60d": -1.21,
-          "rs_vs_ma50": -0.85
+          "rs_gap_20d": -1.01,
+          "rs_gap_60d": -1.23,
+          "rs_vs_ma50": -0.86
         },
         {
           "date": "2026-05-05",
-          "rs_gap_20d": -1.56,
-          "rs_gap_60d": -0.93,
-          "rs_vs_ma50": -1.25
+          "rs_gap_20d": -1.58,
+          "rs_gap_60d": -0.95,
+          "rs_vs_ma50": -1.26
         },
         {
           "date": "2026-05-06",
-          "rs_gap_20d": -1.32,
-          "rs_gap_60d": -1.09,
-          "rs_vs_ma50": -1.4
-        },
-        {
-          "date": "2026-05-07",
-          "rs_gap_20d": -0.91,
-          "rs_gap_60d": -0.66,
-          "rs_vs_ma50": -1.04
-        },
-        {
-          "date": "2026-05-08",
           "rs_gap_20d": -1.34,
-          "rs_gap_60d": -1.04,
-          "rs_vs_ma50": -1.32
-        },
-        {
-          "date": "2026-05-11",
-          "rs_gap_20d": -1.39,
-          "rs_gap_60d": -1.4,
-          "rs_vs_ma50": -1.36
-        },
-        {
-          "date": "2026-05-12",
-          "rs_gap_20d": -0.8,
-          "rs_gap_60d": -0.5,
-          "rs_vs_ma50": -0.92
-        },
-        {
-          "date": "2026-05-13",
-          "rs_gap_20d": -0.82,
-          "rs_gap_60d": -0.42,
-          "rs_vs_ma50": -0.69
-        },
-        {
-          "date": "2026-05-14",
-          "rs_gap_20d": -0.7,
-          "rs_gap_60d": -0.41,
-          "rs_vs_ma50": -0.63
-        },
-        {
-          "date": "2026-05-15",
-          "rs_gap_20d": 0.25,
-          "rs_gap_60d": 0.07,
-          "rs_vs_ma50": -0.19
-        },
-        {
-          "date": "2026-05-18",
-          "rs_gap_20d": 0.74,
-          "rs_gap_60d": 0.02,
-          "rs_vs_ma50": 0.02
-        },
-        {
-          "date": "2026-05-19",
-          "rs_gap_20d": 0.8,
-          "rs_gap_60d": -0.39,
-          "rs_vs_ma50": 0.1
-        },
-        {
-          "date": "2026-05-20",
-          "rs_gap_20d": 0.11,
-          "rs_gap_60d": -0.9,
-          "rs_vs_ma50": -0.58
-        },
-        {
-          "date": "2026-05-21",
-          "rs_gap_20d": -0.28,
-          "rs_gap_60d": -1.23,
-          "rs_vs_ma50": -0.89
-        },
-        {
-          "date": "2026-05-22",
-          "rs_gap_20d": -0.51,
-          "rs_gap_60d": -1.21,
-          "rs_vs_ma50": -1.07
-        },
-        {
-          "date": "2026-05-26",
-          "rs_gap_20d": -1.22,
-          "rs_gap_60d": -2.38,
-          "rs_vs_ma50": -1.53
-        },
-        {
-          "date": "2026-05-27",
-          "rs_gap_20d": -1.56,
-          "rs_gap_60d": -2.2,
-          "rs_vs_ma50": -1.53
-        },
-        {
-          "date": "2026-05-28",
-          "rs_gap_20d": -1.61,
-          "rs_gap_60d": -2.46,
+          "rs_gap_60d": -1.12,
           "rs_vs_ma50": -1.41
         },
         {
-          "date": "2026-05-29",
-          "rs_gap_20d": -1.03,
-          "rs_gap_60d": -2.14,
+          "date": "2026-05-07",
+          "rs_gap_20d": -0.93,
+          "rs_gap_60d": -0.69,
+          "rs_vs_ma50": -1.05
+        },
+        {
+          "date": "2026-05-08",
+          "rs_gap_20d": -1.37,
+          "rs_gap_60d": -1.07,
           "rs_vs_ma50": -1.34
         },
         {
-          "date": "2026-06-01",
-          "rs_gap_20d": -0.79,
-          "rs_gap_60d": -2.75,
-          "rs_vs_ma50": -1.16
+          "date": "2026-05-11",
+          "rs_gap_20d": -1.42,
+          "rs_gap_60d": -1.43,
+          "rs_vs_ma50": -1.39
         },
         {
-          "date": "2026-06-02",
-          "rs_gap_20d": -1.51,
-          "rs_gap_60d": -3.59,
+          "date": "2026-05-12",
+          "rs_gap_20d": -0.82,
+          "rs_gap_60d": -0.54,
+          "rs_vs_ma50": -0.94
+        },
+        {
+          "date": "2026-05-13",
+          "rs_gap_20d": -0.85,
+          "rs_gap_60d": -0.46,
+          "rs_vs_ma50": -0.72
+        },
+        {
+          "date": "2026-05-14",
+          "rs_gap_20d": -0.73,
+          "rs_gap_60d": -0.45,
+          "rs_vs_ma50": -0.65
+        },
+        {
+          "date": "2026-05-15",
+          "rs_gap_20d": 0.22,
+          "rs_gap_60d": 0.02,
+          "rs_vs_ma50": -0.22
+        },
+        {
+          "date": "2026-05-18",
+          "rs_gap_20d": 0.71,
+          "rs_gap_60d": -0.02,
+          "rs_vs_ma50": -0.01
+        },
+        {
+          "date": "2026-05-19",
+          "rs_gap_20d": 0.76,
+          "rs_gap_60d": -0.43,
+          "rs_vs_ma50": 0.07
+        },
+        {
+          "date": "2026-05-20",
+          "rs_gap_20d": 0.09,
+          "rs_gap_60d": -0.94,
+          "rs_vs_ma50": -0.6
+        },
+        {
+          "date": "2026-05-21",
+          "rs_gap_20d": -0.31,
+          "rs_gap_60d": -1.26,
+          "rs_vs_ma50": -0.9
+        },
+        {
+          "date": "2026-05-22",
+          "rs_gap_20d": -0.53,
+          "rs_gap_60d": -1.25,
+          "rs_vs_ma50": -1.09
+        },
+        {
+          "date": "2026-05-26",
+          "rs_gap_20d": -1.24,
+          "rs_gap_60d": -2.42,
           "rs_vs_ma50": -1.55
         },
         {
+          "date": "2026-05-27",
+          "rs_gap_20d": -1.58,
+          "rs_gap_60d": -2.24,
+          "rs_vs_ma50": -1.54
+        },
+        {
+          "date": "2026-05-28",
+          "rs_gap_20d": -1.62,
+          "rs_gap_60d": -2.5,
+          "rs_vs_ma50": -1.43
+        },
+        {
+          "date": "2026-05-29",
+          "rs_gap_20d": -1.06,
+          "rs_gap_60d": -2.18,
+          "rs_vs_ma50": -1.36
+        },
+        {
+          "date": "2026-06-01",
+          "rs_gap_20d": -0.81,
+          "rs_gap_60d": -2.78,
+          "rs_vs_ma50": -1.19
+        },
+        {
+          "date": "2026-06-02",
+          "rs_gap_20d": -1.53,
+          "rs_gap_60d": -3.62,
+          "rs_vs_ma50": -1.58
+        },
+        {
           "date": "2026-06-03",
-          "rs_gap_20d": -0.89,
-          "rs_gap_60d": -3.2,
-          "rs_vs_ma50": -1.37
+          "rs_gap_20d": -0.91,
+          "rs_gap_60d": -3.24,
+          "rs_vs_ma50": -1.4
         },
         {
           "date": "2026-06-04",
-          "rs_gap_20d": -1.04,
-          "rs_gap_60d": -3.47,
-          "rs_vs_ma50": -1.64
+          "rs_gap_20d": -1.05,
+          "rs_gap_60d": -3.5,
+          "rs_vs_ma50": -1.65
         },
         {
           "date": "2026-06-05",
           "rs_gap_20d": -0.66,
-          "rs_gap_60d": -2.79,
-          "rs_vs_ma50": -0.92
+          "rs_gap_60d": -2.81,
+          "rs_vs_ma50": -0.93
         },
         {
           "date": "2026-06-08",
           "rs_gap_20d": -0.84,
-          "rs_gap_60d": -3.7,
-          "rs_vs_ma50": -1.36
+          "rs_gap_60d": -3.72,
+          "rs_vs_ma50": -1.37
         },
         {
           "date": "2026-06-09",
-          "rs_gap_20d": -0.74,
-          "rs_gap_60d": -3.49,
-          "rs_vs_ma50": -1.29
+          "rs_gap_20d": -0.73,
+          "rs_gap_60d": -3.5,
+          "rs_vs_ma50": -1.3
         },
         {
           "date": "2026-06-10",
-          "rs_gap_20d": -1.08,
-          "rs_gap_60d": -3.35,
+          "rs_gap_20d": -1.07,
+          "rs_gap_60d": -3.37,
           "rs_vs_ma50": -1.17
         },
         {
           "date": "2026-06-11",
-          "rs_gap_20d": -2.29,
-          "rs_gap_60d": -4.33,
-          "rs_vs_ma50": -2.06
+          "rs_gap_20d": -2.28,
+          "rs_gap_60d": -4.35,
+          "rs_vs_ma50": -2.07
         },
         {
           "date": "2026-06-12",
-          "rs_gap_20d": -2.53,
-          "rs_gap_60d": -4.88,
+          "rs_gap_20d": -2.52,
+          "rs_gap_60d": -4.9,
           "rs_vs_ma50": -2.19
         },
         {
           "date": "2026-06-15",
           "rs_gap_20d": -3.09,
-          "rs_gap_60d": -4.79,
-          "rs_vs_ma50": -2.17
+          "rs_gap_60d": -4.82,
+          "rs_vs_ma50": -2.18
         },
         {
           "date": "2026-06-16",
-          "rs_gap_20d": -3.03,
-          "rs_gap_60d": -4.76,
+          "rs_gap_20d": -3.02,
+          "rs_gap_60d": -4.78,
           "rs_vs_ma50": -1.88
         },
         {
           "date": "2026-06-17",
-          "rs_gap_20d": -3.4,
-          "rs_gap_60d": -4.51,
-          "rs_vs_ma50": -2.11
+          "rs_gap_20d": -3.39,
+          "rs_gap_60d": -4.53,
+          "rs_vs_ma50": -2.12
         },
         {
           "date": "2026-06-18",
           "rs_gap_20d": -3.22,
-          "rs_gap_60d": -5.04,
-          "rs_vs_ma50": -2.56
+          "rs_gap_60d": -5.07,
+          "rs_vs_ma50": -2.57
         },
         {
           "date": "2026-06-22",
-          "rs_gap_20d": -3.49,
-          "rs_gap_60d": -5.39,
-          "rs_vs_ma50": -3.08
+          "rs_gap_20d": -3.48,
+          "rs_gap_60d": -5.42,
+          "rs_vs_ma50": -3.09
         },
         {
           "date": "2026-06-23",
-          "rs_gap_20d": -3.0,
-          "rs_gap_60d": -5.17,
-          "rs_vs_ma50": -2.83
+          "rs_gap_20d": -2.99,
+          "rs_gap_60d": -5.2,
+          "rs_vs_ma50": -2.82
         },
         {
           "date": "2026-06-24",
-          "rs_gap_20d": -2.61,
-          "rs_gap_60d": -5.61,
-          "rs_vs_ma50": -2.89
+          "rs_gap_20d": -2.59,
+          "rs_gap_60d": -5.63,
+          "rs_vs_ma50": -2.88
         },
         {
           "date": "2026-06-25",
-          "rs_gap_20d": -3.11,
-          "rs_gap_60d": -6.65,
+          "rs_gap_20d": -3.1,
+          "rs_gap_60d": -6.66,
           "rs_vs_ma50": -3.33
         },
         {
           "date": "2026-06-26",
-          "rs_gap_20d": -2.77,
-          "rs_gap_60d": -5.78,
-          "rs_vs_ma50": -2.87
+          "rs_gap_20d": -2.75,
+          "rs_gap_60d": -5.79,
+          "rs_vs_ma50": -2.86
         },
         {
           "date": "2026-06-29",
-          "rs_gap_20d": -2.7,
-          "rs_gap_60d": -5.59,
-          "rs_vs_ma50": -2.68
+          "rs_gap_20d": -2.69,
+          "rs_gap_60d": -5.61,
+          "rs_vs_ma50": -2.67
         },
         {
           "date": "2026-06-30",
-          "rs_gap_20d": -2.93,
-          "rs_gap_60d": -5.62,
+          "rs_gap_20d": -2.91,
+          "rs_gap_60d": -5.65,
           "rs_vs_ma50": -2.68
         },
         {
           "date": "2026-07-01",
-          "rs_gap_20d": -1.94,
-          "rs_gap_60d": -4.94,
-          "rs_vs_ma50": -2.11
+          "rs_gap_20d": -1.92,
+          "rs_gap_60d": -4.96,
+          "rs_vs_ma50": -2.1
         },
         {
           "date": "2026-07-02",
-          "rs_gap_20d": -1.66,
-          "rs_gap_60d": -4.53,
-          "rs_vs_ma50": -1.64
+          "rs_gap_20d": -1.63,
+          "rs_gap_60d": -4.54,
+          "rs_vs_ma50": -1.63
         },
         {
           "date": "2026-07-06",
-          "rs_gap_20d": -1.32,
-          "rs_gap_60d": -3.99,
-          "rs_vs_ma50": -1.57
+          "rs_gap_20d": -1.3,
+          "rs_gap_60d": -4.01,
+          "rs_vs_ma50": -1.56
         },
         {
           "date": "2026-07-07",
-          "rs_gap_20d": -1.47,
-          "rs_gap_60d": -3.26,
-          "rs_vs_ma50": -0.95
+          "rs_gap_20d": -1.45,
+          "rs_gap_60d": -3.28,
+          "rs_vs_ma50": -0.93
         },
         {
           "date": "2026-07-08",
-          "rs_gap_20d": -0.73,
-          "rs_gap_60d": -3.1,
-          "rs_vs_ma50": -0.69
+          "rs_gap_20d": -0.72,
+          "rs_gap_60d": -3.12,
+          "rs_vs_ma50": -0.68
         },
         {
           "date": "2026-07-09",
           "rs_gap_20d": -1.01,
-          "rs_gap_60d": -3.34,
-          "rs_vs_ma50": -0.89
+          "rs_gap_60d": -3.36,
+          "rs_vs_ma50": -0.88
         },
         {
           "date": "2026-07-10",
-          "rs_gap_20d": -0.76,
-          "rs_gap_60d": -2.82,
+          "rs_gap_20d": -0.75,
+          "rs_gap_60d": -2.84,
           "rs_vs_ma50": -0.5
         },
         {
           "date": "2026-07-13",
-          "rs_gap_20d": 0.53,
-          "rs_gap_60d": -2.73,
-          "rs_vs_ma50": -0.19
+          "rs_gap_20d": 0.54,
+          "rs_gap_60d": -2.75,
+          "rs_vs_ma50": -0.18
         },
         {
           "date": "2026-07-14",
-          "rs_gap_20d": 0.56,
-          "rs_gap_60d": -2.85,
+          "rs_gap_20d": 0.57,
+          "rs_gap_60d": -2.86,
           "rs_vs_ma50": -0.32
         },
         {
           "date": "2026-07-15",
-          "rs_gap_20d": 0.89,
-          "rs_gap_60d": -1.99,
-          "rs_vs_ma50": -0.01
+          "rs_gap_20d": 0.9,
+          "rs_gap_60d": -2.01,
+          "rs_vs_ma50": 0.0
         },
         {
           "date": "2026-07-16",
-          "rs_gap_20d": 0.85,
-          "rs_gap_60d": -1.46,
-          "rs_vs_ma50": 0.22
+          "rs_gap_20d": 0.87,
+          "rs_gap_60d": -1.47,
+          "rs_vs_ma50": 0.24
         },
         {
           "date": "2026-07-17",
-          "rs_gap_20d": 1.1,
-          "rs_gap_60d": -1.54,
-          "rs_vs_ma50": 0.18
+          "rs_gap_20d": 1.12,
+          "rs_gap_60d": -1.55,
+          "rs_vs_ma50": 0.2
         },
         {
           "date": "2026-07-20",
-          "rs_gap_20d": 1.78,
+          "rs_gap_20d": 1.8,
           "rs_gap_60d": -1.28,
-          "rs_vs_ma50": 0.37
+          "rs_vs_ma50": 0.39
         },
         {
           "date": "2026-07-21",
-          "rs_gap_20d": 1.89,
-          "rs_gap_60d": -1.9,
-          "rs_vs_ma50": -0.13
+          "rs_gap_20d": 1.91,
+          "rs_gap_60d": -1.91,
+          "rs_vs_ma50": -0.12
         },
         {
           "date": "2026-07-22",
           "rs_gap_20d": 2.09,
           "rs_gap_60d": -1.5,
-          "rs_vs_ma50": 0.23
+          "rs_vs_ma50": 0.25
         },
         {
           "date": "2026-07-23",
-          "rs_gap_20d": 2.23,
-          "rs_gap_60d": -1.62,
-          "rs_vs_ma50": 0.27
+          "rs_gap_20d": 2.24,
+          "rs_gap_60d": -1.61,
+          "rs_vs_ma50": 0.29
         },
         {
           "date": "2026-07-24",
-          "rs_gap_20d": 3.21,
-          "rs_gap_60d": -1.43,
-          "rs_vs_ma50": 0.74
+          "rs_gap_20d": 3.22,
+          "rs_gap_60d": -1.42,
+          "rs_vs_ma50": 0.75
         },
         {
           "date": "2026-07-27",
-          "rs_gap_20d": 2.63,
-          "rs_gap_60d": -1.75,
-          "rs_vs_ma50": 0.55
+          "rs_gap_20d": 2.64,
+          "rs_gap_60d": -1.73,
+          "rs_vs_ma50": 0.57
         },
         {
           "date": "2026-07-28",
-          "rs_gap_20d": 2.68,
-          "rs_gap_60d": -1.01,
-          "rs_vs_ma50": 0.76
+          "rs_gap_20d": 2.7,
+          "rs_gap_60d": -0.99,
+          "rs_vs_ma50": 0.79
         },
         {
           "date": "2026-07-29",
-          "rs_gap_20d": 3.13,
-          "rs_gap_60d": -0.42,
-          "rs_vs_ma50": 1.25
+          "rs_gap_20d": 3.16,
+          "rs_gap_60d": -0.4,
+          "rs_vs_ma50": 1.27
         },
         {
           "date": "2026-07-30",
-          "rs_gap_20d": 2.32,
-          "rs_gap_60d": -1.05,
-          "rs_vs_ma50": 0.89
+          "rs_gap_20d": 2.33,
+          "rs_gap_60d": -1.04,
+          "rs_vs_ma50": 0.91
         },
         {
           "date": "2026-07-31",
-          "rs_gap_20d": 2.35,
-          "rs_gap_60d": -0.13,
-          "rs_vs_ma50": 1.37
+          "rs_gap_20d": 2.36,
+          "rs_gap_60d": -0.12,
+          "rs_vs_ma50": 1.38
         },
         {
           "date": "2026-08-03",
-          "rs_gap_20d": 2.23,
-          "rs_gap_60d": -0.09,
-          "rs_vs_ma50": 1.25
+          "rs_gap_20d": 2.24,
+          "rs_gap_60d": -0.08,
+          "rs_vs_ma50": 1.26
         },
         {
           "date": "2026-08-04",
           "rs_gap_20d": 1.12,
-          "rs_gap_60d": -1.05,
-          "rs_vs_ma50": 0.7
+          "rs_gap_60d": -1.04,
+          "rs_vs_ma50": 0.71
         },
         {
           "date": "2026-08-05",
           "rs_gap_20d": 1.06,
-          "rs_gap_60d": -0.55,
-          "rs_vs_ma50": 0.87
+          "rs_gap_60d": -0.53,
+          "rs_vs_ma50": 0.88
         },
         {
           "date": "2026-08-06",
           "rs_gap_20d": 1.73,
-          "rs_gap_60d": -0.02,
-          "rs_vs_ma50": 1.29
+          "rs_gap_60d": -0.0,
+          "rs_vs_ma50": 1.3
         },
         {
           "date": "2026-08-07",
-          "rs_gap_20d": 1.14,
-          "rs_gap_60d": -0.73,
-          "rs_vs_ma50": 1.04
+          "rs_gap_20d": 1.15,
+          "rs_gap_60d": -0.72,
+          "rs_vs_ma50": 1.05
         },
         {
           "date": "2026-08-10",
           "rs_gap_20d": 1.15,
-          "rs_gap_60d": -0.66,
+          "rs_gap_60d": -0.64,
           "rs_vs_ma50": 1.31
         },
         {
           "date": "2026-08-11",
-          "rs_gap_20d": 1.13,
-          "rs_gap_60d": -0.88,
-          "rs_vs_ma50": 1.12
+          "rs_gap_20d": 1.14,
+          "rs_gap_60d": -0.86,
+          "rs_vs_ma50": 1.13
         },
         {
           "date": "2026-08-12",
           "rs_gap_20d": 0.66,
-          "rs_gap_60d": -1.53,
+          "rs_gap_60d": -1.51,
           "rs_vs_ma50": 0.94
         },
         {
           "date": "2026-08-13",
-          "rs_gap_20d": 0.56,
-          "rs_gap_60d": -1.64,
+          "rs_gap_20d": 0.55,
+          "rs_gap_60d": -1.62,
           "rs_vs_ma50": 1.02
         },
         {
           "date": "2026-08-14",
-          "rs_gap_20d": 0.42,
-          "rs_gap_60d": -1.94,
-          "rs_vs_ma50": 0.81
+          "rs_gap_20d": 0.41,
+          "rs_gap_60d": -1.92,
+          "rs_vs_ma50": 0.82
         },
         {
           "date": "2026-08-17",
           "rs_gap_20d": 0.03,
-          "rs_gap_60d": -1.36,
+          "rs_gap_60d": -1.34,
           "rs_vs_ma50": 0.62
         },
         {
           "date": "2026-08-18",
           "rs_gap_20d": 1.0,
-          "rs_gap_60d": -0.56,
-          "rs_vs_ma50": 1.03
+          "rs_gap_60d": -0.53,
+          "rs_vs_ma50": 1.04
         },
         {
           "date": "2026-08-19",
           "rs_gap_20d": 0.73,
-          "rs_gap_60d": -0.23,
+          "rs_gap_60d": -0.21,
           "rs_vs_ma50": 1.1
         },
         {
           "date": "2026-08-20",
-          "rs_gap_20d": 0.95,
-          "rs_gap_60d": 0.54,
+          "rs_gap_20d": 0.94,
+          "rs_gap_60d": 0.56,
           "rs_vs_ma50": 1.32
         },
         {
           "date": "2026-08-21",
           "rs_gap_20d": 0.23,
-          "rs_gap_60d": 0.34,
+          "rs_gap_60d": 0.36,
           "rs_vs_ma50": 1.05
         },
         {
           "date": "2026-08-24",
-          "rs_gap_20d": 0.68,
-          "rs_gap_60d": 0.5,
-          "rs_vs_ma50": 1.24
+          "rs_gap_20d": 0.67,
+          "rs_gap_60d": 0.52,
+          "rs_vs_ma50": 1.25
         },
         {
           "date": "2026-08-25",
-          "rs_gap_20d": 0.31,
-          "rs_gap_60d": 0.31,
+          "rs_gap_20d": 0.3,
+          "rs_gap_60d": 0.34,
           "rs_vs_ma50": 1.04
         },
         {
           "date": "2026-08-26",
-          "rs_gap_20d": -0.09,
-          "rs_gap_60d": 0.25,
+          "rs_gap_20d": -0.1,
+          "rs_gap_60d": 0.28,
           "rs_vs_ma50": 1.07
         },
         {
           "date": "2026-08-27",
-          "rs_gap_20d": 0.34,
-          "rs_gap_60d": 0.75,
+          "rs_gap_20d": 0.33,
+          "rs_gap_60d": 0.77,
           "rs_vs_ma50": 1.07
         },
         {
           "date": "2026-08-28",
-          "rs_gap_20d": 0.33,
-          "rs_gap_60d": 1.05,
-          "rs_vs_ma50": 1.46
+          "rs_gap_20d": 0.32,
+          "rs_gap_60d": 1.08,
+          "rs_vs_ma50": 1.45
         },
         {
           "date": "2026-08-31",
-          "rs_gap_20d": 0.47,
-          "rs_gap_60d": 1.39,
-          "rs_vs_ma50": 1.42
+          "rs_gap_20d": 0.46,
+          "rs_gap_60d": 1.41,
+          "rs_vs_ma50": 1.41
         },
         {
           "date": "2026-09-01",
-          "rs_gap_20d": 1.4,
-          "rs_gap_60d": 1.12,
+          "rs_gap_20d": 1.39,
+          "rs_gap_60d": 1.13,
           "rs_vs_ma50": 1.74
         },
         {
           "date": "2026-09-02",
           "rs_gap_20d": 1.12,
-          "rs_gap_60d": 1.48,
+          "rs_gap_60d": 1.5,
           "rs_vs_ma50": 1.53
         },
         {
           "date": "2026-09-03",
-          "rs_gap_20d": 0.79,
+          "rs_gap_20d": 0.78,
           "rs_gap_60d": 1.57,
-          "rs_vs_ma50": 1.54
+          "rs_vs_ma50": 1.53
         },
         {
           "date": "2026-09-04",
           "rs_gap_20d": 0.66,
-          "rs_gap_60d": 1.12,
-          "rs_vs_ma50": 1.09
+          "rs_gap_60d": 1.13,
+          "rs_vs_ma50": 1.08
         },
         {
           "date": "2026-09-08",
-          "rs_gap_20d": 0.39,
+          "rs_gap_20d": 0.38,
           "rs_gap_60d": 2.1,
-          "rs_vs_ma50": 1.01
+          "rs_vs_ma50": 1.0
         },
         {
           "date": "2026-09-09",
-          "rs_gap_20d": 0.82,
-          "rs_gap_60d": 2.53,
-          "rs_vs_ma50": 1.19
+          "rs_gap_20d": 0.81,
+          "rs_gap_60d": 2.54,
+          "rs_vs_ma50": 1.18
         },
         {
           "date": "2026-09-10",
-          "rs_gap_20d": 1.31,
-          "rs_gap_60d": 2.85,
-          "rs_vs_ma50": 1.45
+          "rs_gap_20d": 1.3,
+          "rs_gap_60d": 2.86,
+          "rs_vs_ma50": 1.44
         },
         {
           "date": "2026-09-11",
-          "rs_gap_20d": 1.28,
+          "rs_gap_20d": 1.27,
           "rs_gap_60d": 2.72,
-          "rs_vs_ma50": 1.43
+          "rs_vs_ma50": 1.42
         },
         {
           "date": "2026-09-14",
-          "rs_gap_20d": 1.51,
-          "rs_gap_60d": 3.09,
-          "rs_vs_ma50": 1.41
+          "rs_gap_20d": 1.5,
+          "rs_gap_60d": 3.1,
+          "rs_vs_ma50": 1.4
         },
         {
           "date": "2026-09-15",
           "rs_gap_20d": 1.91,
-          "rs_gap_60d": 3.79,
-          "rs_vs_ma50": 1.56
-        },
-        {
-          "date": "2026-09-16",
-          "rs_gap_20d": 1.57,
-          "rs_gap_60d": 4.44,
+          "rs_gap_60d": 3.8,
           "rs_vs_ma50": 1.55
         },
         {
+          "date": "2026-09-16",
+          "rs_gap_20d": 1.56,
+          "rs_gap_60d": 4.44,
+          "rs_vs_ma50": 1.54
+        },
+        {
           "date": "2026-09-17",
-          "rs_gap_20d": 1.61,
-          "rs_gap_60d": 4.48,
-          "rs_vs_ma50": 1.6
+          "rs_gap_20d": 1.59,
+          "rs_gap_60d": 4.47,
+          "rs_vs_ma50": 1.58
         },
         {
           "date": "2026-09-18",
-          "rs_gap_20d": 1.5,
-          "rs_gap_60d": 4.75,
-          "rs_vs_ma50": 1.64
+          "rs_gap_20d": 1.48,
+          "rs_gap_60d": 4.73,
+          "rs_vs_ma50": 1.62
         },
         {
           "date": "2026-09-21",
-          "rs_gap_20d": 1.77,
-          "rs_gap_60d": 5.37,
-          "rs_vs_ma50": 1.57
+          "rs_gap_20d": 1.74,
+          "rs_gap_60d": 5.35,
+          "rs_vs_ma50": 1.55
         },
         {
           "date": "2026-09-22",
-          "rs_gap_20d": 1.19,
-          "rs_gap_60d": 4.63,
-          "rs_vs_ma50": 1.16
+          "rs_gap_20d": 1.16,
+          "rs_gap_60d": 4.6,
+          "rs_vs_ma50": 1.14
         },
         {
           "date": "2026-09-23",
-          "rs_gap_20d": 1.64,
-          "rs_gap_60d": 4.73,
-          "rs_vs_ma50": 1.41
+          "rs_gap_20d": 1.61,
+          "rs_gap_60d": 4.7,
+          "rs_vs_ma50": 1.38
         },
         {
           "date": "2026-09-24",
-          "rs_gap_20d": 1.67,
-          "rs_gap_60d": 4.87,
-          "rs_vs_ma50": 1.46
-        },
-        {
-          "date": "2026-09-25",
-          "rs_gap_20d": 1.66,
-          "rs_gap_60d": 4.42,
+          "rs_gap_20d": 1.63,
+          "rs_gap_60d": 4.84,
           "rs_vs_ma50": 1.43
         },
         {
+          "date": "2026-09-25",
+          "rs_gap_20d": 1.63,
+          "rs_gap_60d": 4.39,
+          "rs_vs_ma50": 1.4
+        },
+        {
           "date": "2026-09-28",
-          "rs_gap_20d": 1.3,
-          "rs_gap_60d": 4.03,
-          "rs_vs_ma50": 1.45
+          "rs_gap_20d": 1.27,
+          "rs_gap_60d": 4.0,
+          "rs_vs_ma50": 1.42
         },
         {
           "date": "2026-09-29",
-          "rs_gap_20d": 1.21,
-          "rs_gap_60d": 3.91,
-          "rs_vs_ma50": 1.33
+          "rs_gap_20d": 1.18,
+          "rs_gap_60d": 3.88,
+          "rs_vs_ma50": 1.3
         },
         {
           "date": "2026-09-30",
-          "rs_gap_20d": 0.86,
-          "rs_gap_60d": 3.39,
-          "rs_vs_ma50": 1.32
+          "rs_gap_20d": 0.83,
+          "rs_gap_60d": 3.35,
+          "rs_vs_ma50": 1.28
         },
         {
           "date": "2026-10-01",
-          "rs_gap_20d": 0.95,
-          "rs_gap_60d": 3.15,
-          "rs_vs_ma50": 1.23
+          "rs_gap_20d": 0.92,
+          "rs_gap_60d": 3.11,
+          "rs_vs_ma50": 1.2
         },
         {
           "date": "2026-10-02",
-          "rs_gap_20d": 0.78,
-          "rs_gap_60d": 3.31,
-          "rs_vs_ma50": 1.09
+          "rs_gap_20d": 0.75,
+          "rs_gap_60d": 3.27,
+          "rs_vs_ma50": 1.06
         },
         {
           "date": "2026-10-05",
-          "rs_gap_20d": 1.27,
-          "rs_gap_60d": 3.08,
-          "rs_vs_ma50": 1.16
+          "rs_gap_20d": 1.23,
+          "rs_gap_60d": 3.05,
+          "rs_vs_ma50": 1.13
         },
         {
           "date": "2026-10-06",
-          "rs_gap_20d": 1.68,
-          "rs_gap_60d": 3.25,
-          "rs_vs_ma50": 1.5
+          "rs_gap_20d": 1.64,
+          "rs_gap_60d": 3.21,
+          "rs_vs_ma50": 1.47
         },
         {
           "date": "2026-10-07",
-          "rs_gap_20d": 1.86,
-          "rs_gap_60d": 3.84,
-          "rs_vs_ma50": 1.88
+          "rs_gap_20d": 1.82,
+          "rs_gap_60d": 3.8,
+          "rs_vs_ma50": 1.85
         },
         {
           "date": "2026-10-08",
-          "rs_gap_20d": 1.59,
-          "rs_gap_60d": 3.59,
-          "rs_vs_ma50": 1.9
+          "rs_gap_20d": 1.56,
+          "rs_gap_60d": 3.55,
+          "rs_vs_ma50": 1.87
         },
         {
           "date": "2026-10-09",
-          "rs_gap_20d": 1.53,
-          "rs_gap_60d": 3.42,
-          "rs_vs_ma50": 1.84
+          "rs_gap_20d": 1.5,
+          "rs_gap_60d": 3.38,
+          "rs_vs_ma50": 1.81
         },
         {
           "date": "2026-10-12",
-          "rs_gap_20d": 1.73,
-          "rs_gap_60d": 3.76,
-          "rs_vs_ma50": 2.02
+          "rs_gap_20d": 1.7,
+          "rs_gap_60d": 3.72,
+          "rs_vs_ma50": 2.0
         },
         {
           "date": "2026-10-13",
-          "rs_gap_20d": 1.83,
-          "rs_gap_60d": 3.91,
-          "rs_vs_ma50": 2.29
+          "rs_gap_20d": 1.8,
+          "rs_gap_60d": 3.87,
+          "rs_vs_ma50": 2.26
         },
         {
           "date": "2026-10-14",
-          "rs_gap_20d": 2.05,
-          "rs_gap_60d": 4.63,
-          "rs_vs_ma50": 2.49
+          "rs_gap_20d": 2.02,
+          "rs_gap_60d": 4.6,
+          "rs_vs_ma50": 2.47
         },
         {
           "date": "2026-10-15",
-          "rs_gap_20d": 1.55,
-          "rs_gap_60d": 3.94,
-          "rs_vs_ma50": 2.03
+          "rs_gap_20d": 1.53,
+          "rs_gap_60d": 3.91,
+          "rs_vs_ma50": 2.01
         },
         {
           "date": "2026-10-16",
-          "rs_gap_20d": 1.9,
-          "rs_gap_60d": 4.4,
-          "rs_vs_ma50": 2.45
+          "rs_gap_20d": 1.89,
+          "rs_gap_60d": 4.37,
+          "rs_vs_ma50": 2.43
         },
         {
           "date": "2026-10-19",
           "rs_gap_20d": 1.78,
-          "rs_gap_60d": 3.87,
-          "rs_vs_ma50": 2.27
+          "rs_gap_60d": 3.83,
+          "rs_vs_ma50": 2.25
         },
         {
           "date": "2026-10-20",
           "rs_gap_20d": 1.7,
-          "rs_gap_60d": 3.64,
-          "rs_vs_ma50": 1.75
+          "rs_gap_60d": 3.61,
+          "rs_vs_ma50": 1.74
         },
         {
           "date": "2026-10-21",
           "rs_gap_20d": 1.26,
-          "rs_gap_60d": 3.3,
-          "rs_vs_ma50": 1.52
+          "rs_gap_60d": 3.25,
+          "rs_vs_ma50": 1.51
         },
         {
           "date": "2026-10-22",
-          "rs_gap_20d": 1.05,
-          "rs_gap_60d": 2.74,
+          "rs_gap_20d": 1.07,
+          "rs_gap_60d": 2.71,
           "rs_vs_ma50": 1.36
         },
         {
           "date": "2026-10-23",
-          "rs_gap_20d": 1.0,
-          "rs_gap_60d": 3.05,
+          "rs_gap_20d": 1.01,
+          "rs_gap_60d": 3.02,
           "rs_vs_ma50": 1.28
         },
         {
           "date": "2026-10-26",
-          "rs_gap_20d": 1.01,
-          "rs_gap_60d": 2.67,
+          "rs_gap_20d": 1.02,
+          "rs_gap_60d": 2.64,
           "rs_vs_ma50": 1.28
         },
         {
           "date": "2026-10-27",
-          "rs_gap_20d": 0.84,
-          "rs_gap_60d": 2.54,
-          "rs_vs_ma50": 0.98
+          "rs_gap_20d": 0.86,
+          "rs_gap_60d": 2.51,
+          "rs_vs_ma50": 0.97
         },
         {
           "date": "2026-10-28",
-          "rs_gap_20d": 0.69,
-          "rs_gap_60d": 2.94,
-          "rs_vs_ma50": 0.81
+          "rs_gap_20d": 0.71,
+          "rs_gap_60d": 2.91,
+          "rs_vs_ma50": 0.8
         },
         {
           "date": "2026-10-29",
-          "rs_gap_20d": 0.77,
-          "rs_gap_60d": 2.82,
+          "rs_gap_20d": 0.79,
+          "rs_gap_60d": 2.8,
           "rs_vs_ma50": 0.8
         },
         {
           "date": "2026-10-30",
-          "rs_gap_20d": 1.2,
-          "rs_gap_60d": 2.72,
-          "rs_vs_ma50": 1.12
+          "rs_gap_20d": 1.22,
+          "rs_gap_60d": 2.71,
+          "rs_vs_ma50": 1.13
         },
         {
           "date": "2026-11-02",
-          "rs_gap_20d": 1.03,
+          "rs_gap_20d": 1.06,
           "rs_gap_60d": 2.87,
-          "rs_vs_ma50": 1.01
+          "rs_vs_ma50": 1.03
         },
         {
           "date": "2026-11-03",
-          "rs_gap_20d": 0.81,
+          "rs_gap_20d": 0.84,
           "rs_gap_60d": 2.78,
-          "rs_vs_ma50": 1.12
+          "rs_vs_ma50": 1.13
         },
         {
           "date": "2026-11-04",
-          "rs_gap_20d": 0.18,
-          "rs_gap_60d": 2.8,
-          "rs_vs_ma50": 0.84
+          "rs_gap_20d": 0.22,
+          "rs_gap_60d": 2.79,
+          "rs_vs_ma50": 0.86
         },
         {
           "date": "2026-11-05",
-          "rs_gap_20d": 0.59,
-          "rs_gap_60d": 3.3,
-          "rs_vs_ma50": 1.29
+          "rs_gap_20d": 0.63,
+          "rs_gap_60d": 3.31,
+          "rs_vs_ma50": 1.31
         },
         {
           "date": "2026-11-06",
-          "rs_gap_20d": 0.32,
+          "rs_gap_20d": 0.36,
           "rs_gap_60d": 2.94,
-          "rs_vs_ma50": 0.94
+          "rs_vs_ma50": 0.96
         },
         {
           "date": "2026-11-09",
-          "rs_gap_20d": -0.43,
+          "rs_gap_20d": -0.39,
           "rs_gap_60d": 2.69,
-          "rs_vs_ma50": 0.35
+          "rs_vs_ma50": 0.37
         },
         {
           "date": "2026-11-10",
-          "rs_gap_20d": -0.61,
-          "rs_gap_60d": 3.0,
-          "rs_vs_ma50": 0.44
+          "rs_gap_20d": -0.57,
+          "rs_gap_60d": 3.01,
+          "rs_vs_ma50": 0.47
         },
         {
           "date": "2026-11-11",
-          "rs_gap_20d": -0.87,
+          "rs_gap_20d": -0.84,
           "rs_gap_60d": 2.69,
-          "rs_vs_ma50": 0.44
+          "rs_vs_ma50": 0.45
         },
         {
           "date": "2026-11-12",
-          "rs_gap_20d": -0.14,
-          "rs_gap_60d": 2.94,
-          "rs_vs_ma50": 0.75
+          "rs_gap_20d": -0.12,
+          "rs_gap_60d": 2.93,
+          "rs_vs_ma50": 0.76
         },
         {
           "date": "2026-11-13",
-          "rs_gap_20d": -0.5,
-          "rs_gap_60d": 2.85,
-          "rs_vs_ma50": 0.83
+          "rs_gap_20d": -0.48,
+          "rs_gap_60d": 2.84,
+          "rs_vs_ma50": 0.84
         },
         {
           "date": "2026-11-16",
-          "rs_gap_20d": -0.33,
-          "rs_gap_60d": 3.08,
-          "rs_vs_ma50": 0.83
+          "rs_gap_20d": -0.3,
+          "rs_gap_60d": 3.07,
+          "rs_vs_ma50": 0.85
         },
         {
           "date": "2026-11-17",
-          "rs_gap_20d": 0.31,
+          "rs_gap_20d": 0.34,
           "rs_gap_60d": 3.05,
-          "rs_vs_ma50": 1.01
+          "rs_vs_ma50": 1.02
         },
         {
           "date": "2026-11-18",
-          "rs_gap_20d": 0.33,
-          "rs_gap_60d": 3.05,
-          "rs_vs_ma50": 0.8
+          "rs_gap_20d": 0.35,
+          "rs_gap_60d": 3.04,
+          "rs_vs_ma50": 0.82
         },
         {
           "date": "2026-11-19",
-          "rs_gap_20d": 0.58,
+          "rs_gap_20d": 0.59,
           "rs_gap_60d": 3.09,
-          "rs_vs_ma50": 0.94
+          "rs_vs_ma50": 0.96
         },
         {
           "date": "2026-11-20",
-          "rs_gap_20d": 0.48,
+          "rs_gap_20d": 0.5,
           "rs_gap_60d": 2.83,
-          "rs_vs_ma50": 0.77
+          "rs_vs_ma50": 0.8
         },
         {
           "date": "2026-11-23",
-          "rs_gap_20d": 0.57,
+          "rs_gap_20d": 0.59,
           "rs_gap_60d": 2.71,
-          "rs_vs_ma50": 0.88
+          "rs_vs_ma50": 0.9
         },
         {
           "date": "2026-11-24",
-          "rs_gap_20d": 0.62,
+          "rs_gap_20d": 0.65,
           "rs_gap_60d": 2.53,
-          "rs_vs_ma50": 0.66
+          "rs_vs_ma50": 0.69
         },
         {
           "date": "2026-11-25",
-          "rs_gap_20d": 0.42,
-          "rs_gap_60d": 1.87,
-          "rs_vs_ma50": 0.3
+          "rs_gap_20d": 0.45,
+          "rs_gap_60d": 1.88,
+          "rs_vs_ma50": 0.33
         },
         {
           "date": "2026-11-27",
-          "rs_gap_20d": 0.14,
+          "rs_gap_20d": 0.16,
           "rs_gap_60d": 1.77,
-          "rs_vs_ma50": 0.02
+          "rs_vs_ma50": 0.04
         },
         {
           "date": "2026-11-30",
-          "rs_gap_20d": -0.09,
-          "rs_gap_60d": 1.8,
-          "rs_vs_ma50": 0.12
+          "rs_gap_20d": -0.08,
+          "rs_gap_60d": 1.81,
+          "rs_vs_ma50": 0.14
+        },
+        {
+          "date": "2026-12-01",
+          "rs_gap_20d": -0.11,
+          "rs_gap_60d": 2.11,
+          "rs_vs_ma50": 0.05
+        },
+        {
+          "date": "2026-12-02",
+          "rs_gap_20d": -0.44,
+          "rs_gap_60d": 1.96,
+          "rs_vs_ma50": -0.15
         }
       ],
       "signal_family_history": [
-        {
-          "date": "2025-11-28",
-          "regime_shift": null,
-          "breadth_thrust": 0.33,
-          "washout_reversal": 0.19,
-          "volatility_release": -0.36
-        },
-        {
-          "date": "2025-12-01",
-          "regime_shift": null,
-          "breadth_thrust": 0.16,
-          "washout_reversal": 0.19,
-          "volatility_release": -0.46
-        },
         {
           "date": "2025-12-02",
           "regime_shift": null,
@@ -7663,14 +7649,14 @@
         },
         {
           "date": "2025-12-29",
-          "regime_shift": 0.0,
+          "regime_shift": null,
           "breadth_thrust": 0.47,
           "washout_reversal": 0.51,
           "volatility_release": 0.59
         },
         {
           "date": "2025-12-30",
-          "regime_shift": 0.0,
+          "regime_shift": null,
           "breadth_thrust": 0.39,
           "washout_reversal": 0.45,
           "volatility_release": 0.57
@@ -9284,6 +9270,20 @@
           "breadth_thrust": 0.5,
           "washout_reversal": 0.19,
           "volatility_release": -0.81
+        },
+        {
+          "date": "2026-12-01",
+          "regime_shift": 2.0,
+          "breadth_thrust": 0.46,
+          "washout_reversal": -0.06,
+          "volatility_release": -1.05
+        },
+        {
+          "date": "2026-12-02",
+          "regime_shift": 2.0,
+          "breadth_thrust": 0.61,
+          "washout_reversal": 0.13,
+          "volatility_release": -1.02
         }
       ]
     },
@@ -9335,23 +9335,23 @@
       {
         "setup_key": "oversold_bounce_long",
         "direction": "LONG",
-        "trades": 19,
-        "win_rate": 0.3158,
-        "average_return": -0.006273,
-        "cumulative_return": -0.115045,
-        "max_drawdown": -0.098978,
-        "quality_score": 17.7,
+        "trades": 20,
+        "win_rate": 0.35,
+        "average_return": -0.005938,
+        "cumulative_return": -0.11544,
+        "max_drawdown": -0.101106,
+        "quality_score": 18.3,
         "verdict": "WEAK"
       },
       {
         "setup_key": "trend_failure_short",
         "direction": "SHORT",
-        "trades": 30,
-        "win_rate": 0.4,
-        "average_return": -0.006516,
-        "cumulative_return": -0.185749,
+        "trades": 31,
+        "win_rate": 0.3871,
+        "average_return": -0.006353,
+        "cumulative_return": -0.186948,
         "max_drawdown": -0.254277,
-        "quality_score": 16.9,
+        "quality_score": 17.5,
         "verdict": "WEAK"
       },
       {
@@ -9370,8 +9370,8 @@
         "direction": "SHORT",
         "trades": 12,
         "win_rate": 0.25,
-        "average_return": -0.013151,
-        "cumulative_return": -0.149066,
+        "average_return": -0.013059,
+        "cumulative_return": -0.148096,
         "max_drawdown": -0.117791,
         "quality_score": 11.1,
         "verdict": "WEAK"
