@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "market": "Russell 2000",
   "data_quality": {
-    "index_rows": 1255,
+    "index_rows": 1254,
     "index_empty": false,
     "constituent_rows": 0,
     "member_price_columns": 0,
     "member_coverage": null,
-    "generated_at_epoch": 1796231834
+    "generated_at_epoch": 1796332973
   },
   "regime": {
     "bias": "Mixed tactical",
     "posture": "Trade selectively",
-    "composite": -2.599,
+    "composite": -2.931,
     "trend_stack": "3/5",
     "vol_bucket": "High volatility",
     "tape": "Pullback",
     "participation": "Mixed participation",
-    "bull_probability": 33.8,
-    "bear_probability": 66.2
+    "bull_probability": 31.7,
+    "bear_probability": 68.3
   },
   "signal_scores": [
     {
@@ -31,15 +31,15 @@
     },
     {
       "key": "ma200_position",
-      "raw": "-1.22%",
-      "score": -0.3047,
+      "raw": "-1.34%",
+      "score": -0.3343,
       "label": "AT",
       "detail": "Distance from 200 day moving average.",
       "weight": 1.5
     },
     {
       "key": "trend_slope",
-      "raw": "-1.53%",
+      "raw": "-1.49%",
       "score": -1.0,
       "label": "FALLING",
       "detail": "Average slope of the 20 and 50 day moving averages.",
@@ -47,8 +47,8 @@
     },
     {
       "key": "trend_efficiency",
-      "raw": "0.04",
-      "score": -0.8944,
+      "raw": "0.10",
+      "score": -0.719,
       "label": "CHOPPY",
       "detail": "How efficiently price has moved over the last 20 sessions versus noisy back-and-fill.",
       "weight": 1.0
@@ -56,80 +56,80 @@
     {
       "key": "range_position",
       "raw": "0.56",
-      "score": 0.1537,
+      "score": 0.1432,
       "label": "MID",
       "detail": "52 week range position.",
       "weight": 1.0
     },
     {
       "key": "distance_52w_high",
-      "raw": "-9.35%",
-      "score": -0.2353,
+      "raw": "-9.44%",
+      "score": -0.2442,
       "label": "NEAR HIGHS",
       "detail": "Distance from the rolling 52 week high.",
       "weight": 0.75
     },
     {
       "key": "rsi_signal",
-      "raw": "53.2",
-      "score": 0.0966,
+      "raw": "52.9",
+      "score": 0.0863,
       "label": "NEUTRAL",
       "detail": "RSI14 signal state.",
       "weight": 1.0
     },
     {
       "key": "vol_regime",
-      "raw": "95%",
-      "score": -0.871,
+      "raw": "94%",
+      "score": -0.8462,
       "label": "ELEVATED",
       "detail": "20 day realized volatility percentile.",
       "weight": 1.0
     },
     {
       "key": "vol_term_structure",
-      "raw": "1.48x",
-      "score": -0.975,
+      "raw": "1.46x",
+      "score": -0.9491,
       "label": "STRESSED",
       "detail": "20 day volatility divided by 60 day volatility.",
       "weight": 0.75
     },
     {
       "key": "drawdown",
-      "raw": "-9.35%",
-      "score": -0.4281,
+      "raw": "-9.44%",
+      "score": -0.438,
       "label": "MODERATE",
       "detail": "Drawdown from prior peak.",
       "weight": 1.5
     },
     {
       "key": "momentum_5d",
-      "raw": "+3.59%",
-      "score": 0.9324,
+      "raw": "+2.76%",
+      "score": 0.7934,
       "label": "STRONG",
       "detail": "5 day rate of change.",
       "weight": 0.75
     },
     {
       "key": "momentum_20d",
-      "raw": "-1.10%",
-      "score": -0.2756,
+      "raw": "-2.74%",
+      "score": -0.5616,
       "label": "FLAT",
       "detail": "20 day rate of change.",
       "weight": 1.0
     },
     {
       "key": "momentum_60d",
-      "raw": "-6.04%",
-      "score": -0.5927,
-      "label": "WEAK",
+      "raw": "-4.88%",
+      "score": -0.54,
+      "label": "FLAT",
       "detail": "60 day rate of change.",
       "weight": 1.0
     },
     {
       "key": "regime_shift",
-      "raw": "stack \u039420 +0.0",
-      "score": -0.0965,
-      "label": "STABLE",
+      "raw": "stack \u039420 -1.0",
+      "score": -0.4216,
+      "label": "BREAKDOWN",
       "detail": "Change in trend structure, medium-term momentum, and breadth over the last month.",
       "weight": 1.25
     },
@@ -143,16 +143,16 @@
     },
     {
       "key": "volatility_release",
-      "raw": "95% / +3.59%",
-      "score": -0.3754,
+      "raw": "94% / +2.76%",
+      "score": -0.4011,
       "label": "BALANCED",
       "detail": "Whether compression is releasing higher or volatility is expanding lower.",
       "weight": 1.0
     },
     {
       "key": "relative_strength_market",
-      "raw": "20d +1.08pp / 60d -2.53pp",
-      "score": 0.1825,
+      "raw": "20d +0.94pp / 60d -1.86pp",
+      "score": 0.187,
       "label": "INLINE",
       "detail": "Relative performance of this market versus its benchmark basket.",
       "weight": 1.25
@@ -160,35 +160,74 @@
   ],
   "trade_ideas": [
     {
+      "setup_key": "oversold_bounce_long",
+      "name": "Oversold Bounce Long",
+      "direction": "LONG",
+      "conviction": 60.0,
+      "suitability": 0.566,
+      "thesis": "Capture tactical mean reversion after a controlled pullback rather than a full regime break.",
+      "signal_reasons": [
+        "RSI is stretched lower.",
+        "Drawdown is moderate rather than catastrophic.",
+        "Breadth momentum has room to stabilize.",
+        "Tape quality is choppy enough for reversal trades to matter."
+      ],
+      "entry": 2778.6965,
+      "stop": 2713.1136,
+      "target": 2827.8837,
+      "stretch_target": 2877.0709,
+      "time_horizon_days": 20,
+      "invalidation": "Fresh lows keep printing and breadth fails to stabilize.",
+      "confidence_inputs": {
+        "sample_score": 0.5167,
+        "edge_score": 0.6539,
+        "win_score": 0.9161,
+        "reward_risk_score": 0.25
+      },
+      "historical_context": {
+        "sample_size": 62.0,
+        "mean_return": 0.01735,
+        "win_rate": 0.629032,
+        "edge_mean": 0.012314
+      },
+      "backtest_rule": "oversold_bounce_long",
+      "status": "AVOID",
+      "backtest_trades": 13,
+      "backtest_win_rate": 0.3846,
+      "backtest_average_return": -0.002388,
+      "quality_score": 20.3,
+      "quality_verdict": "WEAK"
+    },
+    {
       "setup_key": "trend_pullback_long",
       "name": "Trend Pullback Long",
       "direction": "LONG",
-      "conviction": 56.2,
-      "suitability": 0.438,
+      "conviction": 55.5,
+      "suitability": 0.425,
       "thesis": "Use pullbacks inside an intact uptrend when price remains in the upper half of its long range.",
       "signal_reasons": [
         "Trend stack remains constructive.",
         "Price is close enough to support for a defined stop.",
-        "Composite backdrop is -2.6/10.",
-        "Relative strength backdrop is +1.08% over 20d."
+        "Composite backdrop is -2.9/10.",
+        "Relative strength backdrop is +0.94% over 20d."
       ],
-      "entry": 2763.4688,
-      "stop": 2709.5415,
-      "target": 2856.95,
-      "stretch_target": 2921.24,
+      "entry": 2762.3008,
+      "stop": 2713.1136,
+      "target": 2846.26,
+      "stretch_target": 2903.9399,
       "time_horizon_days": 20,
       "invalidation": "Price loses the 50 day moving average or medium-term momentum worsens.",
       "confidence_inputs": {
         "sample_score": 1.0,
-        "edge_score": 0.4702,
+        "edge_score": 0.4711,
         "win_score": 0.7507,
-        "reward_risk_score": 0.5778
+        "reward_risk_score": 0.569
       },
       "historical_context": {
         "sample_size": 211.0,
         "mean_return": 0.002724,
         "win_rate": 0.587678,
-        "edge_mean": -0.002387
+        "edge_mean": -0.002312
       },
       "backtest_rule": "trend_pullback_long",
       "status": "AVOID",
@@ -199,50 +238,11 @@
       "quality_verdict": "WEAK"
     },
     {
-      "setup_key": "oversold_bounce_long",
-      "name": "Oversold Bounce Long",
-      "direction": "LONG",
-      "conviction": 51.4,
-      "suitability": 0.569,
-      "thesis": "Capture tactical mean reversion after a controlled pullback rather than a full regime break.",
-      "signal_reasons": [
-        "RSI is stretched lower.",
-        "Drawdown is moderate rather than catastrophic.",
-        "Breadth momentum has room to stabilize.",
-        "Tape quality is choppy enough for reversal trades to matter."
-      ],
-      "entry": 2781.4446,
-      "stop": 2709.5415,
-      "target": 2835.3719,
-      "stretch_target": 2889.2992,
-      "time_horizon_days": 20,
-      "invalidation": "Fresh lows keep printing and breadth fails to stabilize.",
-      "confidence_inputs": {
-        "sample_score": 0.7333,
-        "edge_score": 0.464,
-        "win_score": 0.4455,
-        "reward_risk_score": 0.25
-      },
-      "historical_context": {
-        "sample_size": 88.0,
-        "mean_return": 0.002233,
-        "win_rate": 0.511364,
-        "edge_mean": -0.002878
-      },
-      "backtest_rule": "oversold_bounce_long",
-      "status": "AVOID",
-      "backtest_trades": 15,
-      "backtest_win_rate": 0.4667,
-      "backtest_average_return": 0.002515,
-      "quality_score": 36.0,
-      "quality_verdict": "WEAK"
-    },
-    {
       "setup_key": "trend_failure_short",
       "name": "Trend Failure Short",
       "direction": "SHORT",
-      "conviction": 41.4,
-      "suitability": 0.083,
+      "conviction": 42.1,
+      "suitability": 0.091,
       "thesis": "Short failed rallies when price is trapped below declining moving averages and range position is weak.",
       "signal_reasons": [
         "Trend stack is weak.",
@@ -250,38 +250,38 @@
         "Composite conditions do not support aggressive risk-taking.",
         "Relative strength is lagging rather than leading."
       ],
-      "entry": 2747.1347,
-      "stop": 2853.3477,
+      "entry": 2743.2118,
+      "stop": 2844.2794,
       "target": 2581.79,
       "stretch_target": 2581.79,
       "time_horizon_days": 20,
       "invalidation": "Price reclaims the 20 and 50 day moving averages with improving momentum.",
       "confidence_inputs": {
         "sample_score": 1.0,
-        "edge_score": 0.5933,
-        "win_score": 0.7091,
-        "reward_risk_score": 0.5189
+        "edge_score": 0.5957,
+        "win_score": 0.7165,
+        "reward_risk_score": 0.5324
       },
       "historical_context": {
-        "sample_size": 317.0,
-        "mean_return": 0.012575,
-        "win_rate": 0.577287,
-        "edge_mean": 0.007464
+        "sample_size": 316.0,
+        "mean_return": 0.012696,
+        "win_rate": 0.579114,
+        "edge_mean": 0.00766
       },
       "backtest_rule": "trend_failure_short",
       "status": "AVOID",
-      "backtest_trades": 43,
-      "backtest_win_rate": 0.4186,
-      "backtest_average_return": -0.003092,
-      "quality_score": 26.3,
+      "backtest_trades": 42,
+      "backtest_win_rate": 0.381,
+      "backtest_average_return": -0.005716,
+      "quality_score": 22.2,
       "quality_verdict": "WEAK"
     },
     {
       "setup_key": "exhaustion_reversal_short",
       "name": "Exhaustion Reversal Short",
       "direction": "SHORT",
-      "conviction": 28.5,
-      "suitability": 0.28,
+      "conviction": 28.2,
+      "suitability": 0.276,
       "thesis": "Fade stretched, stalling tape when momentum stops confirming new highs.",
       "signal_reasons": [
         "RSI is elevated.",
@@ -289,23 +289,23 @@
         "Price is extended toward the top of its range.",
         "Relative strength is no longer confirming the headline move."
       ],
-      "entry": 2741.6405,
-      "stop": 2856.95,
-      "target": 2716.7318,
+      "entry": 2737.7254,
+      "stop": 2846.26,
+      "target": 2719.6719,
       "stretch_target": 2581.79,
       "time_horizon_days": 20,
       "invalidation": "Momentum re-accelerates higher and price breaks out cleanly to fresh highs.",
       "confidence_inputs": {
         "sample_score": 0.0167,
-        "edge_score": 0.4512,
+        "edge_score": 0.4521,
         "win_score": 0.4,
-        "reward_risk_score": 0.072
+        "reward_risk_score": 0.0554
       },
       "historical_context": {
         "sample_size": 2.0,
         "mean_return": 0.001204,
         "win_rate": 0.5,
-        "edge_mean": -0.003906
+        "edge_mean": -0.003831
       },
       "backtest_rule": "exhaustion_reversal_short",
       "status": "AVOID",
@@ -319,8 +319,8 @@
       "setup_key": "breakout_continuation_long",
       "name": "Breakout Continuation Long",
       "direction": "LONG",
-      "conviction": 25.4,
-      "suitability": 0.063,
+      "conviction": 24.9,
+      "suitability": 0.053,
       "thesis": "Lean into compression near highs when volatility is still subdued and a breakout can expand.",
       "signal_reasons": [
         "Price is near highs.",
@@ -328,23 +328,23 @@
         "Trend efficiency says the tape is moving directionally.",
         "Relative strength is helping rather than fighting the move."
       ],
-      "entry": 2856.95,
-      "stop": 2747.1347,
-      "target": 2921.24,
-      "stretch_target": 3056.6045,
+      "entry": 2846.26,
+      "stop": 2743.2118,
+      "target": 2903.9399,
+      "stretch_target": 3043.1665,
       "time_horizon_days": 20,
       "invalidation": "Breakout fails back below the trigger zone and 20 day support.",
       "confidence_inputs": {
         "sample_score": 0.9417,
-        "edge_score": 0.4067,
+        "edge_score": 0.4076,
         "win_score": 0.2053,
-        "reward_risk_score": 0.1951
+        "reward_risk_score": 0.1866
       },
       "historical_context": {
         "sample_size": 113.0,
         "mean_return": -0.002356,
         "win_rate": 0.451327,
-        "edge_mean": -0.007467
+        "edge_mean": -0.007392
       },
       "backtest_rule": "breakout_continuation_long",
       "status": "AVOID",
@@ -358,8 +358,8 @@
       "setup_key": "breadth_weakness_short",
       "name": "Breadth Weakness Short",
       "direction": "SHORT",
-      "conviction": 23.0,
-      "suitability": 0.15,
+      "conviction": 24.1,
+      "suitability": 0.172,
       "thesis": "Use tactical short exposure when the index is masking internal weakness and participation keeps deteriorating.",
       "signal_reasons": [
         "Participation is narrow.",
@@ -367,8 +367,8 @@
         "Defensive setups fit the current backdrop.",
         "Relative strength is rolling over versus the benchmark."
       ],
-      "entry": 2747.1347,
-      "stop": 2835.3719,
+      "entry": 2743.2118,
+      "stop": 2827.8837,
       "target": 2581.79,
       "stretch_target": 2581.79,
       "time_horizon_days": 20,
@@ -377,7 +377,7 @@
         "sample_score": 0.0,
         "edge_score": 0.5,
         "win_score": 0.0,
-        "reward_risk_score": 0.6246
+        "reward_risk_score": 0.6355
       },
       "historical_context": {
         "sample_size": 0.0,
@@ -398,15 +398,15 @@
   "tripwires": [
     {
       "name": "Lose 200DMA",
-      "current_value": "2781.44",
-      "threshold": "2815.76",
+      "current_value": "2778.70",
+      "threshold": "2816.36",
       "status": "TRIGGERED",
       "risk": "Long-term regime deterioration",
       "response": "Shift from pro-risk to defense."
     },
     {
       "name": "Volatility shock",
-      "current_value": "95%",
+      "current_value": "94%",
       "threshold": ">= 80%",
       "status": "TRIGGERED",
       "risk": "Unstable tape",
@@ -414,15 +414,15 @@
     },
     {
       "name": "Lose 50DMA",
-      "current_value": "2781.44",
-      "threshold": "2779.05",
+      "current_value": "2778.70",
+      "threshold": "2777.84",
       "status": "NEAR",
       "risk": "Intermediate trend failure",
       "response": "Cut gross exposure and raise hedges."
     },
     {
       "name": "Composite collapse",
-      "current_value": "-2.6",
+      "current_value": "-2.9",
       "threshold": "<= -4.0",
       "status": "NEAR",
       "risk": "Broad bearish alignment",
@@ -438,51 +438,51 @@
     },
     {
       "name": "Lose 20DMA",
-      "current_value": "2781.44",
-      "threshold": "2747.13",
+      "current_value": "2778.70",
+      "threshold": "2743.21",
       "status": "CLEAR",
       "risk": "Short-term trend damage",
       "response": "Reduce chase risk and demand cleaner entries."
     }
   ],
   "risk_budget": {
-    "gross_target": 58.9,
-    "net_target": -25.6,
-    "long_target": 16.7,
-    "short_target": 42.3,
-    "cash_target": 41.1,
-    "hedge_target": 42.3,
+    "gross_target": 58.3,
+    "net_target": -27.6,
+    "long_target": 15.4,
+    "short_target": 42.9,
+    "cash_target": 41.7,
+    "hedge_target": 42.9,
     "action_board_depth": 0,
     "posture": "Trade selectively"
   },
   "entry_plans": [
     {
       "layer": "index",
-      "item": "Trend Pullback Long",
+      "item": "Oversold Bounce Long",
       "direction": "LONG",
-      "trigger_entry": 2763.4688,
-      "pullback_entry": 2745.6728,
-      "failure_level": 2709.5415,
-      "target": 2856.95,
-      "execution_note": "Prefer pullback fill"
+      "trigger_entry": 2778.6965,
+      "pullback_entry": 2757.0541,
+      "failure_level": 2713.1136,
+      "target": 2827.8837,
+      "execution_note": "Scale only if tape confirms"
     },
     {
       "layer": "index",
-      "item": "Oversold Bounce Long",
+      "item": "Trend Pullback Long",
       "direction": "LONG",
-      "trigger_entry": 2781.4446,
-      "pullback_entry": 2757.7166,
-      "failure_level": 2709.5415,
-      "target": 2835.3719,
-      "execution_note": "Scale only if tape confirms"
+      "trigger_entry": 2762.3008,
+      "pullback_entry": 2746.069,
+      "failure_level": 2713.1136,
+      "target": 2846.26,
+      "execution_note": "Prefer pullback fill"
     },
     {
       "layer": "index",
       "item": "Trend Failure Short",
       "direction": "SHORT",
-      "trigger_entry": 2747.1347,
-      "pullback_entry": 2782.185,
-      "failure_level": 2853.3477,
+      "trigger_entry": 2743.2118,
+      "pullback_entry": 2776.5641,
+      "failure_level": 2844.2794,
       "target": 2581.79,
       "execution_note": "Scale only if tape confirms"
     },
@@ -490,10 +490,10 @@
       "layer": "index",
       "item": "Exhaustion Reversal Short",
       "direction": "SHORT",
-      "trigger_entry": 2741.6405,
-      "pullback_entry": 2779.6926,
-      "failure_level": 2856.95,
-      "target": 2716.7318,
+      "trigger_entry": 2737.7254,
+      "pullback_entry": 2773.5418,
+      "failure_level": 2846.26,
+      "target": 2719.6719,
       "execution_note": "Scale only if tape confirms"
     }
   ],
@@ -502,7 +502,7 @@
     "benchmark": "S&P 500",
     "config_version": "2026-03-16",
     "strategy_version": "2026.03.16",
-    "generated_at": "2026-12-02T17:17:15Z",
+    "generated_at": "2026-12-03T21:22:54Z",
     "source_health": {
       "index_history_available": true,
       "member_universe_available": false,
@@ -512,14 +512,6 @@
   "research": {
     "chartbook": {
       "price_history": [
-        {
-          "date": "2025-12-02",
-          "close": 2464.98,
-          "ma20": 2419.67,
-          "ma50": 2448.63,
-          "ma200": 2222.41,
-          "drawdown_pct": -2.2
-        },
         {
           "date": "2025-12-03",
           "close": 2512.14,
@@ -2522,21 +2514,22 @@
         },
         {
           "date": "2026-12-02",
-          "close": 2781.44,
-          "ma20": 2747.13,
-          "ma50": 2779.05,
+          "close": 2781.24,
+          "ma20": 2747.12,
+          "ma50": 2779.04,
           "ma200": 2815.76,
-          "drawdown_pct": -9.35
+          "drawdown_pct": -9.36
+        },
+        {
+          "date": "2026-12-03",
+          "close": 2778.7,
+          "ma20": 2743.21,
+          "ma50": 2777.84,
+          "ma200": 2816.36,
+          "drawdown_pct": -9.44
         }
       ],
       "oscillator_history": [
-        {
-          "date": "2025-12-02",
-          "rsi14": 54.4,
-          "volatility_percentile": 77.8,
-          "range_position": 92.7,
-          "momentum_20d": -0.25
-        },
         {
           "date": "2025-12-03",
           "rsi14": 59.8,
@@ -4292,16 +4285,17 @@
           "rsi14": 53.2,
           "volatility_percentile": 94.8,
           "range_position": 56.1,
-          "momentum_20d": -1.1
+          "momentum_20d": -1.11
+        },
+        {
+          "date": "2026-12-03",
+          "rsi14": 52.9,
+          "volatility_percentile": 93.8,
+          "range_position": 55.7,
+          "momentum_20d": -2.74
         }
       ],
       "breadth_history": [
-        {
-          "date": "2025-12-02",
-          "pct_above_50": null,
-          "pct_above_200": null,
-          "breadth_momentum": null
-        },
         {
           "date": "2025-12-03",
           "pct_above_50": null,
@@ -5807,15 +5801,15 @@
           "pct_above_50": null,
           "pct_above_200": null,
           "breadth_momentum": null
+        },
+        {
+          "date": "2026-12-03",
+          "pct_above_50": null,
+          "pct_above_200": null,
+          "breadth_momentum": null
         }
       ],
       "relative_strength_history": [
-        {
-          "date": "2025-12-02",
-          "rs_gap_20d": 0.08,
-          "rs_gap_60d": -2.22,
-          "rs_vs_ma50": -0.79
-        },
         {
           "date": "2025-12-03",
           "rs_gap_20d": 2.34,
@@ -7318,19 +7312,18 @@
         },
         {
           "date": "2026-12-02",
-          "rs_gap_20d": 1.08,
-          "rs_gap_60d": -2.53,
-          "rs_vs_ma50": 2.37
+          "rs_gap_20d": 1.11,
+          "rs_gap_60d": -2.5,
+          "rs_vs_ma50": 2.4
+        },
+        {
+          "date": "2026-12-03",
+          "rs_gap_20d": 0.94,
+          "rs_gap_60d": -1.86,
+          "rs_vs_ma50": 2.2
         }
       ],
       "signal_family_history": [
-        {
-          "date": "2025-12-02",
-          "regime_shift": null,
-          "breadth_thrust": null,
-          "washout_reversal": null,
-          "volatility_release": -0.48
-        },
         {
           "date": "2025-12-03",
           "regime_shift": null,
@@ -7466,7 +7459,7 @@
         },
         {
           "date": "2025-12-31",
-          "regime_shift": -2.0,
+          "regime_shift": null,
           "breadth_thrust": null,
           "washout_reversal": null,
           "volatility_release": 0.4
@@ -9087,6 +9080,13 @@
           "breadth_thrust": null,
           "washout_reversal": null,
           "volatility_release": -0.87
+        },
+        {
+          "date": "2026-12-03",
+          "regime_shift": -1.0,
+          "breadth_thrust": null,
+          "washout_reversal": null,
+          "volatility_release": -0.89
         }
       ]
     },
@@ -9103,17 +9103,6 @@
         "verdict": "WEAK"
       },
       {
-        "setup_key": "oversold_bounce_long",
-        "direction": "LONG",
-        "trades": 15,
-        "win_rate": 0.4667,
-        "average_return": 0.002515,
-        "cumulative_return": 0.033912,
-        "max_drawdown": -0.082648,
-        "quality_score": 36.0,
-        "verdict": "WEAK"
-      },
-      {
         "setup_key": "trend_pullback_long",
         "direction": "LONG",
         "trades": 41,
@@ -9122,17 +9111,6 @@
         "cumulative_return": -0.109258,
         "max_drawdown": -0.150466,
         "quality_score": 29.4,
-        "verdict": "WEAK"
-      },
-      {
-        "setup_key": "trend_failure_short",
-        "direction": "SHORT",
-        "trades": 43,
-        "win_rate": 0.4186,
-        "average_return": -0.003092,
-        "cumulative_return": -0.138416,
-        "max_drawdown": -0.265053,
-        "quality_score": 26.3,
         "verdict": "WEAK"
       },
       {
@@ -9166,6 +9144,28 @@
         "cumulative_return": 0.0,
         "max_drawdown": 0.0,
         "quality_score": 22.3,
+        "verdict": "WEAK"
+      },
+      {
+        "setup_key": "trend_failure_short",
+        "direction": "SHORT",
+        "trades": 42,
+        "win_rate": 0.381,
+        "average_return": -0.005716,
+        "cumulative_return": -0.225089,
+        "max_drawdown": -0.266171,
+        "quality_score": 22.2,
+        "verdict": "WEAK"
+      },
+      {
+        "setup_key": "oversold_bounce_long",
+        "direction": "LONG",
+        "trades": 13,
+        "win_rate": 0.3846,
+        "average_return": -0.002388,
+        "cumulative_return": -0.034169,
+        "max_drawdown": -0.082648,
+        "quality_score": 20.3,
         "verdict": "WEAK"
       },
       {
