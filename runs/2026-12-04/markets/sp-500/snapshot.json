@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "market": "S&P 500",
   "data_quality": {
     "index_rows": 1254,
     "index_empty": false,
-    "constituent_rows": 77,
-    "member_price_columns": 77,
+    "constituent_rows": 76,
+    "member_price_columns": 76,
     "member_coverage": 1.0,
-    "generated_at_epoch": 1796332967
+    "generated_at_epoch": 1796381852
   },
   "regime": {
     "bias": "Mixed tactical",
     "posture": "Trade selectively",
-    "composite": -1.047,
+    "composite": -1.067,
     "trend_stack": "3/5",
     "vol_bucket": "High volatility",
     "tape": "Pullback",
     "participation": "Mixed participation",
-    "bull_probability": 43.5,
-    "bear_probability": 56.5
+    "bull_probability": 43.3,
+    "bear_probability": 56.7
   },
   "signal_scores": [
     {
@@ -127,16 +127,16 @@
     },
     {
       "key": "breadth_short_term",
-      "raw": "73%",
-      "score": 0.6932,
+      "raw": "72%",
+      "score": 0.6842,
       "label": "BROAD",
       "detail": "Percent of members above the 50 day moving average.",
       "weight": 1.0
     },
     {
       "key": "breadth",
-      "raw": "68%",
-      "score": 0.4177,
+      "raw": "67%",
+      "score": 0.4035,
       "label": "MIXED",
       "detail": "Percent of members above the 200 day moving average.",
       "weight": 2.0
@@ -144,7 +144,7 @@
     {
       "key": "breadth_momentum",
       "raw": "-3.9pp",
-      "score": -0.564,
+      "score": -0.5677,
       "label": "DETERIORATING",
       "detail": "20 day change in percent above the 200 day moving average.",
       "weight": 1.5
@@ -152,15 +152,15 @@
     {
       "key": "regime_shift",
       "raw": "stack \u039420 +0.0",
-      "score": -0.3367,
+      "score": -0.3374,
       "label": "STABLE",
       "detail": "Change in trend structure, medium-term momentum, and breadth over the last month.",
       "weight": 1.25
     },
     {
       "key": "breadth_event",
-      "raw": "73% / -3.9pp",
-      "score": 0.0323,
+      "raw": "72% / -3.9pp",
+      "score": 0.0291,
       "label": "NEUTRAL",
       "detail": "Breadth thrusts, washout reversals, and internal breakdowns across the member universe.",
       "weight": 1.25
@@ -188,12 +188,12 @@
       "name": "Trend Pullback Long",
       "direction": "LONG",
       "conviction": 66.0,
-      "suitability": 0.564,
+      "suitability": 0.563,
       "thesis": "Use pullbacks inside an intact uptrend when price remains in the upper half of its long range.",
       "signal_reasons": [
         "Trend stack remains constructive.",
         "Price is close enough to support for a defined stop.",
-        "Composite backdrop is -1.0/10.",
+        "Composite backdrop is -1.1/10.",
         "Relative strength backdrop is -0.42% over 20d."
       ],
       "entry": 7360.829,
@@ -227,7 +227,7 @@
       "name": "Breadth Weakness Short",
       "direction": "SHORT",
       "conviction": 57.4,
-      "suitability": 0.218,
+      "suitability": 0.219,
       "thesis": "Use tactical short exposure when the index is masking internal weakness and participation keeps deteriorating.",
       "signal_reasons": [
         "Participation is narrow.",
@@ -266,7 +266,7 @@
       "name": "Oversold Bounce Long",
       "direction": "LONG",
       "conviction": 54.3,
-      "suitability": 0.563,
+      "suitability": 0.562,
       "thesis": "Capture tactical mean reversion after a controlled pullback rather than a full regime break.",
       "signal_reasons": [
         "RSI is stretched lower.",
@@ -304,8 +304,8 @@
       "setup_key": "breadth_thrust_long",
       "name": "Breadth Thrust Long",
       "direction": "LONG",
-      "conviction": 52.6,
-      "suitability": 0.321,
+      "conviction": 52.4,
+      "suitability": 0.316,
       "thesis": "Press bullish exposure when participation broadens at the same time price is holding trend support.",
       "signal_reasons": [
         "Participation is improving across the universe.",
@@ -321,22 +321,22 @@
       "invalidation": "Breadth momentum rolls back over and price slips back below the 20 day moving average.",
       "confidence_inputs": {
         "sample_score": 1.0,
-        "edge_score": 0.5133,
+        "edge_score": 0.5122,
         "win_score": 1.0,
         "reward_risk_score": 0.2943
       },
       "historical_context": {
-        "sample_size": 277.0,
-        "mean_return": 0.009281,
-        "win_rate": 0.66787,
-        "edge_mean": 0.001062
+        "sample_size": 276.0,
+        "mean_return": 0.009192,
+        "win_rate": 0.666667,
+        "edge_mean": 0.000972
       },
       "backtest_rule": "breadth_thrust_long",
       "status": "AVOID",
-      "backtest_trades": 36,
-      "backtest_win_rate": 0.4722,
-      "backtest_average_return": -0.000648,
-      "quality_score": 38.8,
+      "backtest_trades": 37,
+      "backtest_win_rate": 0.4595,
+      "backtest_average_return": -0.001018,
+      "quality_score": 36.5,
       "quality_verdict": "WEAK"
     },
     {
@@ -559,7 +559,7 @@
     },
     {
       "name": "Composite collapse",
-      "current_value": "-1.0",
+      "current_value": "-1.1",
       "threshold": "<= -4.0",
       "status": "CLEAR",
       "risk": "Broad bearish alignment",
@@ -575,7 +575,7 @@
     },
     {
       "name": "Breadth breakdown",
-      "current_value": "68%",
+      "current_value": "67%",
       "threshold": "<= 40%",
       "status": "CLEAR",
       "risk": "Internal weakness",
@@ -583,11 +583,11 @@
     }
   ],
   "risk_budget": {
-    "gross_target": 64.5,
-    "net_target": -16.3,
-    "long_target": 24.1,
+    "gross_target": 64.4,
+    "net_target": -16.4,
+    "long_target": 24.0,
     "short_target": 40.4,
-    "cash_target": 35.5,
+    "cash_target": 35.6,
     "hedge_target": 40.4,
     "action_board_depth": 8,
     "posture": "Trade selectively"
@@ -699,11 +699,11 @@
     "benchmark": "Peer basket",
     "config_version": "2026-03-16",
     "strategy_version": "2026.03.16",
-    "generated_at": "2026-12-03T21:22:48Z",
+    "generated_at": "2026-12-04T10:57:33Z",
     "source_health": {
       "index_history_available": true,
       "member_universe_available": true,
-      "stale_warning": false
+      "stale_warning": true
     }
   },
   "research": {
@@ -4495,1514 +4495,1514 @@
       "breadth_history": [
         {
           "date": "2025-12-03",
-          "pct_above_50": 51.9,
-          "pct_above_200": 59.7,
-          "breadth_momentum": 9.1
+          "pct_above_50": 51.3,
+          "pct_above_200": 59.2,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2025-12-04",
-          "pct_above_50": 53.2,
-          "pct_above_200": 61.0,
-          "breadth_momentum": 11.7
+          "pct_above_50": 52.6,
+          "pct_above_200": 60.5,
+          "breadth_momentum": 11.8
         },
         {
           "date": "2025-12-05",
-          "pct_above_50": 55.8,
-          "pct_above_200": 62.3,
-          "breadth_momentum": 13.0
+          "pct_above_50": 55.3,
+          "pct_above_200": 61.8,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2025-12-08",
-          "pct_above_50": 44.2,
-          "pct_above_200": 51.9,
+          "pct_above_50": 44.7,
+          "pct_above_200": 51.3,
           "breadth_momentum": 0.0
         },
         {
           "date": "2025-12-09",
-          "pct_above_50": 41.6,
-          "pct_above_200": 53.2,
+          "pct_above_50": 42.1,
+          "pct_above_200": 52.6,
           "breadth_momentum": 1.3
         },
         {
           "date": "2025-12-10",
-          "pct_above_50": 46.8,
-          "pct_above_200": 63.6,
-          "breadth_momentum": 10.4
+          "pct_above_50": 47.4,
+          "pct_above_200": 63.2,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2025-12-11",
-          "pct_above_50": 54.5,
-          "pct_above_200": 67.5,
-          "breadth_momentum": 13.0
+          "pct_above_50": 55.3,
+          "pct_above_200": 67.1,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2025-12-12",
-          "pct_above_50": 50.6,
-          "pct_above_200": 67.5,
-          "breadth_momentum": 10.4
+          "pct_above_50": 51.3,
+          "pct_above_200": 67.1,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2025-12-15",
-          "pct_above_50": 57.1,
-          "pct_above_200": 66.2,
-          "breadth_momentum": 10.4
+          "pct_above_50": 57.9,
+          "pct_above_200": 65.8,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2025-12-16",
-          "pct_above_50": 46.8,
-          "pct_above_200": 66.2,
-          "breadth_momentum": 15.6
+          "pct_above_50": 47.4,
+          "pct_above_200": 65.8,
+          "breadth_momentum": 15.8
         },
         {
           "date": "2025-12-17",
-          "pct_above_50": 53.2,
-          "pct_above_200": 66.2,
-          "breadth_momentum": 15.6
+          "pct_above_50": 53.9,
+          "pct_above_200": 65.8,
+          "breadth_momentum": 15.8
         },
         {
           "date": "2025-12-18",
-          "pct_above_50": 48.1,
-          "pct_above_200": 66.2,
-          "breadth_momentum": 14.3
+          "pct_above_50": 48.7,
+          "pct_above_200": 65.8,
+          "breadth_momentum": 14.5
         },
         {
           "date": "2025-12-19",
-          "pct_above_50": 50.6,
-          "pct_above_200": 61.0,
-          "breadth_momentum": 13.0
+          "pct_above_50": 51.3,
+          "pct_above_200": 60.5,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2025-12-22",
-          "pct_above_50": 53.2,
-          "pct_above_200": 68.8,
-          "breadth_momentum": 16.9
+          "pct_above_50": 53.9,
+          "pct_above_200": 68.4,
+          "breadth_momentum": 17.1
         },
         {
           "date": "2025-12-23",
-          "pct_above_50": 54.5,
-          "pct_above_200": 64.9,
-          "breadth_momentum": 13.0
+          "pct_above_50": 55.3,
+          "pct_above_200": 64.5,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2025-12-24",
-          "pct_above_50": 54.5,
-          "pct_above_200": 66.2,
-          "breadth_momentum": 11.7
+          "pct_above_50": 55.3,
+          "pct_above_200": 65.8,
+          "breadth_momentum": 11.8
         },
         {
           "date": "2025-12-26",
-          "pct_above_50": 55.8,
-          "pct_above_200": 66.2,
-          "breadth_momentum": 9.1
+          "pct_above_50": 56.6,
+          "pct_above_200": 65.8,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2025-12-29",
-          "pct_above_50": 57.1,
-          "pct_above_200": 67.5,
-          "breadth_momentum": 10.4
+          "pct_above_50": 57.9,
+          "pct_above_200": 67.1,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2025-12-30",
-          "pct_above_50": 55.8,
-          "pct_above_200": 64.9,
-          "breadth_momentum": 9.1
+          "pct_above_50": 56.6,
+          "pct_above_200": 64.5,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2025-12-31",
-          "pct_above_50": 49.4,
-          "pct_above_200": 63.6,
-          "breadth_momentum": 7.8
+          "pct_above_50": 50.0,
+          "pct_above_200": 63.2,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-01-02",
-          "pct_above_50": 46.8,
-          "pct_above_200": 63.6,
+          "pct_above_50": 47.4,
+          "pct_above_200": 63.2,
           "breadth_momentum": 3.9
         },
         {
           "date": "2026-01-05",
-          "pct_above_50": 61.0,
-          "pct_above_200": 67.5,
-          "breadth_momentum": 6.5
+          "pct_above_50": 60.5,
+          "pct_above_200": 67.1,
+          "breadth_momentum": 6.6
         },
         {
           "date": "2026-01-06",
-          "pct_above_50": 67.5,
-          "pct_above_200": 70.1,
-          "breadth_momentum": 7.8
+          "pct_above_50": 67.1,
+          "pct_above_200": 69.7,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-01-07",
-          "pct_above_50": 62.3,
-          "pct_above_200": 63.6,
-          "breadth_momentum": 11.7
+          "pct_above_50": 61.8,
+          "pct_above_200": 63.2,
+          "breadth_momentum": 11.8
         },
         {
           "date": "2026-01-08",
-          "pct_above_50": 68.8,
-          "pct_above_200": 67.5,
-          "breadth_momentum": 14.3
+          "pct_above_50": 68.4,
+          "pct_above_200": 67.1,
+          "breadth_momentum": 14.5
         },
         {
           "date": "2026-01-09",
-          "pct_above_50": 64.9,
-          "pct_above_200": 70.1,
-          "breadth_momentum": 6.5
+          "pct_above_50": 64.5,
+          "pct_above_200": 69.7,
+          "breadth_momentum": 6.6
         },
         {
           "date": "2026-01-12",
-          "pct_above_50": 64.9,
-          "pct_above_200": 70.1,
+          "pct_above_50": 64.5,
+          "pct_above_200": 69.7,
           "breadth_momentum": 2.6
         },
         {
           "date": "2026-01-13",
-          "pct_above_50": 59.7,
-          "pct_above_200": 64.9,
+          "pct_above_50": 59.2,
+          "pct_above_200": 64.5,
           "breadth_momentum": -2.6
         },
         {
           "date": "2026-01-14",
-          "pct_above_50": 61.0,
-          "pct_above_200": 67.5,
+          "pct_above_50": 60.5,
+          "pct_above_200": 67.1,
           "breadth_momentum": 1.3
         },
         {
           "date": "2026-01-15",
-          "pct_above_50": 66.2,
-          "pct_above_200": 66.2,
+          "pct_above_50": 65.8,
+          "pct_above_200": 65.8,
           "breadth_momentum": 0.0
         },
         {
           "date": "2026-01-16",
-          "pct_above_50": 62.3,
-          "pct_above_200": 64.9,
+          "pct_above_50": 61.8,
+          "pct_above_200": 64.5,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-01-20",
-          "pct_above_50": 53.2,
-          "pct_above_200": 62.3,
+          "pct_above_50": 52.6,
+          "pct_above_200": 61.8,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-01-21",
-          "pct_above_50": 57.1,
-          "pct_above_200": 64.9,
+          "pct_above_50": 56.6,
+          "pct_above_200": 64.5,
           "breadth_momentum": 3.9
         },
         {
           "date": "2026-01-22",
-          "pct_above_50": 58.4,
-          "pct_above_200": 64.9,
+          "pct_above_50": 57.9,
+          "pct_above_200": 64.5,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-01-23",
-          "pct_above_50": 54.5,
-          "pct_above_200": 63.6,
+          "pct_above_50": 53.9,
+          "pct_above_200": 63.2,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-01-26",
-          "pct_above_50": 61.0,
-          "pct_above_200": 62.3,
+          "pct_above_50": 60.5,
+          "pct_above_200": 61.8,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-01-27",
-          "pct_above_50": 55.8,
-          "pct_above_200": 62.3,
+          "pct_above_50": 55.3,
+          "pct_above_200": 61.8,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-01-28",
-          "pct_above_50": 51.9,
-          "pct_above_200": 61.0,
-          "breadth_momentum": -6.5
+          "pct_above_50": 51.3,
+          "pct_above_200": 60.5,
+          "breadth_momentum": -6.6
         },
         {
           "date": "2026-01-29",
-          "pct_above_50": 58.4,
-          "pct_above_200": 59.7,
-          "breadth_momentum": -5.2
+          "pct_above_50": 57.9,
+          "pct_above_200": 59.2,
+          "breadth_momentum": -5.3
         },
         {
           "date": "2026-01-30",
-          "pct_above_50": 57.1,
-          "pct_above_200": 59.7,
+          "pct_above_50": 56.6,
+          "pct_above_200": 59.2,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-02-02",
-          "pct_above_50": 59.7,
-          "pct_above_200": 57.1,
-          "breadth_momentum": -6.5
+          "pct_above_50": 59.2,
+          "pct_above_200": 56.6,
+          "breadth_momentum": -6.6
         },
         {
           "date": "2026-02-03",
-          "pct_above_50": 57.1,
-          "pct_above_200": 58.4,
-          "breadth_momentum": -9.1
+          "pct_above_50": 56.6,
+          "pct_above_200": 57.9,
+          "breadth_momentum": -9.2
         },
         {
           "date": "2026-02-04",
-          "pct_above_50": 58.4,
-          "pct_above_200": 66.2,
+          "pct_above_50": 57.9,
+          "pct_above_200": 65.8,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-02-05",
-          "pct_above_50": 58.4,
-          "pct_above_200": 62.3,
+          "pct_above_50": 57.9,
+          "pct_above_200": 61.8,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-02-06",
-          "pct_above_50": 61.0,
-          "pct_above_200": 63.6,
+          "pct_above_50": 60.5,
+          "pct_above_200": 63.2,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-02-09",
-          "pct_above_50": 59.7,
-          "pct_above_200": 62.3,
-          "breadth_momentum": -7.8
+          "pct_above_50": 59.2,
+          "pct_above_200": 61.8,
+          "breadth_momentum": -7.9
         },
         {
           "date": "2026-02-10",
-          "pct_above_50": 58.4,
-          "pct_above_200": 63.6,
-          "breadth_momentum": -6.5
+          "pct_above_50": 57.9,
+          "pct_above_200": 63.2,
+          "breadth_momentum": -6.6
         },
         {
           "date": "2026-02-11",
-          "pct_above_50": 54.5,
-          "pct_above_200": 63.6,
+          "pct_above_50": 55.3,
+          "pct_above_200": 63.2,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-02-12",
-          "pct_above_50": 53.2,
-          "pct_above_200": 61.0,
-          "breadth_momentum": -6.5
+          "pct_above_50": 53.9,
+          "pct_above_200": 60.5,
+          "breadth_momentum": -6.6
         },
         {
           "date": "2026-02-13",
-          "pct_above_50": 55.8,
-          "pct_above_200": 61.0,
-          "breadth_momentum": -5.2
+          "pct_above_50": 56.6,
+          "pct_above_200": 60.5,
+          "breadth_momentum": -5.3
         },
         {
           "date": "2026-02-17",
-          "pct_above_50": 55.8,
-          "pct_above_200": 59.7,
-          "breadth_momentum": -5.2
+          "pct_above_50": 56.6,
+          "pct_above_200": 59.2,
+          "breadth_momentum": -5.3
         },
         {
           "date": "2026-02-18",
-          "pct_above_50": 55.8,
-          "pct_above_200": 61.0,
+          "pct_above_50": 56.6,
+          "pct_above_200": 60.5,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-02-19",
-          "pct_above_50": 53.2,
-          "pct_above_200": 59.7,
-          "breadth_momentum": -5.2
+          "pct_above_50": 53.9,
+          "pct_above_200": 59.2,
+          "breadth_momentum": -5.3
         },
         {
           "date": "2026-02-20",
-          "pct_above_50": 51.9,
-          "pct_above_200": 62.3,
+          "pct_above_50": 52.6,
+          "pct_above_200": 61.8,
           "breadth_momentum": -2.6
         },
         {
           "date": "2026-02-23",
-          "pct_above_50": 50.6,
-          "pct_above_200": 57.1,
-          "breadth_momentum": -6.5
+          "pct_above_50": 51.3,
+          "pct_above_200": 57.9,
+          "breadth_momentum": -5.3
         },
         {
           "date": "2026-02-24",
-          "pct_above_50": 51.9,
-          "pct_above_200": 57.1,
-          "breadth_momentum": -5.2
+          "pct_above_50": 52.6,
+          "pct_above_200": 56.6,
+          "breadth_momentum": -5.3
         },
         {
           "date": "2026-02-25",
-          "pct_above_50": 53.2,
-          "pct_above_200": 58.4,
+          "pct_above_50": 53.9,
+          "pct_above_200": 57.9,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-02-26",
-          "pct_above_50": 54.5,
-          "pct_above_200": 61.0,
+          "pct_above_50": 55.3,
+          "pct_above_200": 60.5,
           "breadth_momentum": 0.0
         },
         {
           "date": "2026-02-27",
-          "pct_above_50": 54.5,
-          "pct_above_200": 57.1,
+          "pct_above_50": 55.3,
+          "pct_above_200": 56.6,
           "breadth_momentum": -2.6
         },
         {
           "date": "2026-03-02",
-          "pct_above_50": 48.1,
-          "pct_above_200": 57.1,
+          "pct_above_50": 48.7,
+          "pct_above_200": 56.6,
           "breadth_momentum": -2.6
         },
         {
           "date": "2026-03-03",
-          "pct_above_50": 46.8,
-          "pct_above_200": 49.4,
-          "breadth_momentum": -7.8
+          "pct_above_50": 47.4,
+          "pct_above_200": 50.0,
+          "breadth_momentum": -6.6
         },
         {
           "date": "2026-03-04",
-          "pct_above_50": 48.1,
-          "pct_above_200": 51.9,
-          "breadth_momentum": -6.5
+          "pct_above_50": 48.7,
+          "pct_above_200": 51.3,
+          "breadth_momentum": -6.6
         },
         {
           "date": "2026-03-05",
-          "pct_above_50": 44.2,
-          "pct_above_200": 51.9,
-          "breadth_momentum": -14.3
+          "pct_above_50": 44.7,
+          "pct_above_200": 52.6,
+          "breadth_momentum": -13.2
         },
         {
           "date": "2026-03-06",
-          "pct_above_50": 42.9,
-          "pct_above_200": 50.6,
-          "breadth_momentum": -11.7
+          "pct_above_50": 43.4,
+          "pct_above_200": 51.3,
+          "breadth_momentum": -10.5
         },
         {
           "date": "2026-03-09",
-          "pct_above_50": 42.9,
-          "pct_above_200": 51.9,
-          "breadth_momentum": -11.7
+          "pct_above_50": 43.4,
+          "pct_above_200": 52.6,
+          "breadth_momentum": -10.5
         },
         {
           "date": "2026-03-10",
-          "pct_above_50": 37.7,
-          "pct_above_200": 46.8,
-          "breadth_momentum": -15.6
+          "pct_above_50": 38.2,
+          "pct_above_200": 47.4,
+          "breadth_momentum": -14.5
         },
         {
           "date": "2026-03-11",
-          "pct_above_50": 39.0,
-          "pct_above_200": 46.8,
-          "breadth_momentum": -16.9
+          "pct_above_50": 39.5,
+          "pct_above_200": 47.4,
+          "breadth_momentum": -15.8
         },
         {
           "date": "2026-03-12",
-          "pct_above_50": 26.0,
-          "pct_above_200": 45.5,
-          "breadth_momentum": -18.2
+          "pct_above_50": 26.3,
+          "pct_above_200": 46.1,
+          "breadth_momentum": -17.1
         },
         {
           "date": "2026-03-13",
-          "pct_above_50": 23.4,
-          "pct_above_200": 44.2,
-          "breadth_momentum": -16.9
+          "pct_above_50": 23.7,
+          "pct_above_200": 44.7,
+          "breadth_momentum": -15.8
         },
         {
           "date": "2026-03-16",
-          "pct_above_50": 24.7,
-          "pct_above_200": 46.8,
-          "breadth_momentum": -14.3
+          "pct_above_50": 25.0,
+          "pct_above_200": 47.4,
+          "breadth_momentum": -13.2
         },
         {
           "date": "2026-03-17",
-          "pct_above_50": 28.6,
-          "pct_above_200": 46.8,
-          "breadth_momentum": -13.0
+          "pct_above_50": 28.9,
+          "pct_above_200": 47.4,
+          "breadth_momentum": -11.8
         },
         {
           "date": "2026-03-18",
-          "pct_above_50": 22.1,
-          "pct_above_200": 41.6,
-          "breadth_momentum": -19.5
+          "pct_above_50": 22.4,
+          "pct_above_200": 42.1,
+          "breadth_momentum": -18.4
         },
         {
           "date": "2026-03-19",
-          "pct_above_50": 23.4,
-          "pct_above_200": 41.6,
-          "breadth_momentum": -18.2
+          "pct_above_50": 23.7,
+          "pct_above_200": 42.1,
+          "breadth_momentum": -17.1
         },
         {
           "date": "2026-03-20",
-          "pct_above_50": 14.3,
-          "pct_above_200": 39.0,
-          "breadth_momentum": -23.4
+          "pct_above_50": 14.5,
+          "pct_above_200": 39.5,
+          "breadth_momentum": -22.4
         },
         {
           "date": "2026-03-23",
-          "pct_above_50": 20.8,
-          "pct_above_200": 41.6,
-          "breadth_momentum": -15.6
+          "pct_above_50": 21.1,
+          "pct_above_200": 42.1,
+          "breadth_momentum": -15.8
         },
         {
           "date": "2026-03-24",
-          "pct_above_50": 22.1,
-          "pct_above_200": 41.6,
-          "breadth_momentum": -15.6
+          "pct_above_50": 22.4,
+          "pct_above_200": 42.1,
+          "breadth_momentum": -14.5
         },
         {
           "date": "2026-03-25",
-          "pct_above_50": 27.3,
-          "pct_above_200": 41.6,
-          "breadth_momentum": -16.9
+          "pct_above_50": 27.6,
+          "pct_above_200": 42.1,
+          "breadth_momentum": -15.8
         },
         {
           "date": "2026-03-26",
-          "pct_above_50": 23.4,
-          "pct_above_200": 40.3,
-          "breadth_momentum": -20.8
+          "pct_above_50": 23.7,
+          "pct_above_200": 40.8,
+          "breadth_momentum": -19.7
         },
         {
           "date": "2026-03-27",
-          "pct_above_50": 19.5,
-          "pct_above_200": 36.4,
-          "breadth_momentum": -20.8
+          "pct_above_50": 19.7,
+          "pct_above_200": 36.8,
+          "breadth_momentum": -19.7
         },
         {
           "date": "2026-03-30",
-          "pct_above_50": 22.1,
-          "pct_above_200": 36.4,
-          "breadth_momentum": -20.8
+          "pct_above_50": 22.4,
+          "pct_above_200": 36.8,
+          "breadth_momentum": -19.7
         },
         {
           "date": "2026-03-31",
-          "pct_above_50": 22.1,
-          "pct_above_200": 42.9,
-          "breadth_momentum": -6.5
+          "pct_above_50": 22.4,
+          "pct_above_200": 43.4,
+          "breadth_momentum": -6.6
         },
         {
           "date": "2026-04-01",
-          "pct_above_50": 20.8,
-          "pct_above_200": 40.3,
-          "breadth_momentum": -11.7
+          "pct_above_50": 21.1,
+          "pct_above_200": 40.8,
+          "breadth_momentum": -10.5
         },
         {
           "date": "2026-04-02",
-          "pct_above_50": 24.7,
-          "pct_above_200": 41.6,
-          "breadth_momentum": -10.4
+          "pct_above_50": 25.0,
+          "pct_above_200": 42.1,
+          "breadth_momentum": -10.5
         },
         {
           "date": "2026-04-06",
-          "pct_above_50": 28.6,
-          "pct_above_200": 40.3,
-          "breadth_momentum": -10.4
+          "pct_above_50": 28.9,
+          "pct_above_200": 40.8,
+          "breadth_momentum": -10.5
         },
         {
           "date": "2026-04-07",
-          "pct_above_50": 27.3,
-          "pct_above_200": 42.9,
-          "breadth_momentum": -9.1
+          "pct_above_50": 27.6,
+          "pct_above_200": 43.4,
+          "breadth_momentum": -9.2
         },
         {
           "date": "2026-04-08",
-          "pct_above_50": 40.3,
-          "pct_above_200": 46.8,
+          "pct_above_50": 40.8,
+          "pct_above_200": 47.4,
           "breadth_momentum": 0.0
         },
         {
           "date": "2026-04-09",
-          "pct_above_50": 42.9,
-          "pct_above_200": 49.4,
+          "pct_above_50": 43.4,
+          "pct_above_200": 50.0,
           "breadth_momentum": 2.6
         },
         {
           "date": "2026-04-10",
-          "pct_above_50": 36.4,
-          "pct_above_200": 48.1,
+          "pct_above_50": 36.8,
+          "pct_above_200": 48.7,
           "breadth_momentum": 2.6
         },
         {
           "date": "2026-04-13",
-          "pct_above_50": 51.9,
-          "pct_above_200": 48.1,
+          "pct_above_50": 51.3,
+          "pct_above_200": 48.7,
           "breadth_momentum": 3.9
         },
         {
           "date": "2026-04-14",
-          "pct_above_50": 48.1,
-          "pct_above_200": 49.4,
-          "breadth_momentum": 2.6
+          "pct_above_50": 47.4,
+          "pct_above_200": 48.7,
+          "breadth_momentum": 1.3
         },
         {
           "date": "2026-04-15",
-          "pct_above_50": 51.9,
-          "pct_above_200": 49.4,
-          "breadth_momentum": 2.6
+          "pct_above_50": 51.3,
+          "pct_above_200": 48.7,
+          "breadth_momentum": 1.3
         },
         {
           "date": "2026-04-16",
-          "pct_above_50": 57.1,
-          "pct_above_200": 48.1,
-          "breadth_momentum": 6.5
+          "pct_above_50": 56.6,
+          "pct_above_200": 48.7,
+          "breadth_momentum": 6.6
         },
         {
           "date": "2026-04-17",
-          "pct_above_50": 61.0,
-          "pct_above_200": 50.6,
-          "breadth_momentum": 9.1
+          "pct_above_50": 60.5,
+          "pct_above_200": 50.0,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-04-20",
-          "pct_above_50": 62.3,
-          "pct_above_200": 50.6,
-          "breadth_momentum": 11.7
+          "pct_above_50": 61.8,
+          "pct_above_200": 50.0,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2026-04-21",
-          "pct_above_50": 62.3,
-          "pct_above_200": 49.4,
-          "breadth_momentum": 7.8
+          "pct_above_50": 61.8,
+          "pct_above_200": 48.7,
+          "breadth_momentum": 6.6
         },
         {
           "date": "2026-04-22",
-          "pct_above_50": 57.1,
-          "pct_above_200": 50.6,
-          "breadth_momentum": 9.1
+          "pct_above_50": 56.6,
+          "pct_above_200": 50.0,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-04-23",
-          "pct_above_50": 61.0,
-          "pct_above_200": 49.4,
-          "breadth_momentum": 7.8
+          "pct_above_50": 61.8,
+          "pct_above_200": 50.0,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-04-24",
-          "pct_above_50": 50.6,
-          "pct_above_200": 48.1,
-          "breadth_momentum": 7.8
+          "pct_above_50": 51.3,
+          "pct_above_200": 48.7,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-04-27",
-          "pct_above_50": 51.9,
-          "pct_above_200": 46.8,
-          "breadth_momentum": 10.4
+          "pct_above_50": 52.6,
+          "pct_above_200": 47.4,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2026-04-28",
-          "pct_above_50": 51.9,
-          "pct_above_200": 46.8,
-          "breadth_momentum": 10.4
+          "pct_above_50": 52.6,
+          "pct_above_200": 47.4,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2026-04-29",
-          "pct_above_50": 50.6,
-          "pct_above_200": 45.5,
+          "pct_above_50": 51.3,
+          "pct_above_200": 46.1,
           "breadth_momentum": 2.6
         },
         {
           "date": "2026-04-30",
-          "pct_above_50": 55.8,
-          "pct_above_200": 46.8,
-          "breadth_momentum": 6.5
+          "pct_above_50": 55.3,
+          "pct_above_200": 47.4,
+          "breadth_momentum": 6.6
         },
         {
           "date": "2026-05-01",
-          "pct_above_50": 58.4,
-          "pct_above_200": 48.1,
-          "breadth_momentum": 6.5
+          "pct_above_50": 57.9,
+          "pct_above_200": 48.7,
+          "breadth_momentum": 6.6
         },
         {
           "date": "2026-05-04",
-          "pct_above_50": 58.4,
-          "pct_above_200": 45.5,
-          "breadth_momentum": 5.2
+          "pct_above_50": 57.9,
+          "pct_above_200": 46.1,
+          "breadth_momentum": 5.3
         },
         {
           "date": "2026-05-05",
-          "pct_above_50": 58.4,
-          "pct_above_200": 48.1,
-          "breadth_momentum": 5.2
+          "pct_above_50": 57.9,
+          "pct_above_200": 48.7,
+          "breadth_momentum": 5.3
         },
         {
           "date": "2026-05-06",
-          "pct_above_50": 55.8,
-          "pct_above_200": 46.8,
+          "pct_above_50": 56.6,
+          "pct_above_200": 47.4,
           "breadth_momentum": 0.0
         },
         {
           "date": "2026-05-07",
-          "pct_above_50": 50.6,
-          "pct_above_200": 46.8,
+          "pct_above_50": 51.3,
+          "pct_above_200": 47.4,
           "breadth_momentum": -2.6
         },
         {
           "date": "2026-05-08",
-          "pct_above_50": 48.1,
-          "pct_above_200": 46.8,
+          "pct_above_50": 48.7,
+          "pct_above_200": 47.4,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-05-11",
-          "pct_above_50": 48.1,
-          "pct_above_200": 45.5,
+          "pct_above_50": 48.7,
+          "pct_above_200": 46.1,
           "breadth_momentum": -2.6
         },
         {
           "date": "2026-05-12",
-          "pct_above_50": 48.1,
-          "pct_above_200": 46.8,
-          "breadth_momentum": -2.6
+          "pct_above_50": 48.7,
+          "pct_above_200": 47.4,
+          "breadth_momentum": -1.3
         },
         {
           "date": "2026-05-13",
-          "pct_above_50": 42.9,
-          "pct_above_200": 46.8,
-          "breadth_momentum": -2.6
+          "pct_above_50": 43.4,
+          "pct_above_200": 47.4,
+          "breadth_momentum": -1.3
         },
         {
           "date": "2026-05-14",
-          "pct_above_50": 45.5,
-          "pct_above_200": 46.8,
+          "pct_above_50": 46.1,
+          "pct_above_200": 47.4,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-05-15",
-          "pct_above_50": 44.2,
-          "pct_above_200": 46.8,
-          "breadth_momentum": -3.9
+          "pct_above_50": 44.7,
+          "pct_above_200": 47.4,
+          "breadth_momentum": -2.6
         },
         {
           "date": "2026-05-18",
-          "pct_above_50": 53.2,
-          "pct_above_200": 46.8,
-          "breadth_momentum": -3.9
+          "pct_above_50": 53.9,
+          "pct_above_200": 47.4,
+          "breadth_momentum": -2.6
         },
         {
           "date": "2026-05-19",
-          "pct_above_50": 48.1,
-          "pct_above_200": 41.6,
-          "breadth_momentum": -7.8
+          "pct_above_50": 48.7,
+          "pct_above_200": 42.1,
+          "breadth_momentum": -6.6
         },
         {
           "date": "2026-05-20",
-          "pct_above_50": 51.9,
-          "pct_above_200": 45.5,
-          "breadth_momentum": -5.2
+          "pct_above_50": 52.6,
+          "pct_above_200": 46.1,
+          "breadth_momentum": -3.9
         },
         {
           "date": "2026-05-21",
-          "pct_above_50": 53.2,
-          "pct_above_200": 46.8,
+          "pct_above_50": 53.9,
+          "pct_above_200": 47.4,
           "breadth_momentum": -2.6
         },
         {
           "date": "2026-05-22",
-          "pct_above_50": 54.5,
-          "pct_above_200": 44.2,
+          "pct_above_50": 55.3,
+          "pct_above_200": 44.7,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-05-26",
-          "pct_above_50": 50.6,
-          "pct_above_200": 48.1,
+          "pct_above_50": 51.3,
+          "pct_above_200": 48.7,
           "breadth_momentum": 1.3
         },
         {
           "date": "2026-05-27",
-          "pct_above_50": 49.4,
-          "pct_above_200": 48.1,
+          "pct_above_50": 50.0,
+          "pct_above_200": 48.7,
           "breadth_momentum": 1.3
         },
         {
           "date": "2026-05-28",
-          "pct_above_50": 49.4,
-          "pct_above_200": 48.1,
+          "pct_above_50": 50.0,
+          "pct_above_200": 48.7,
           "breadth_momentum": 2.6
         },
         {
           "date": "2026-05-29",
-          "pct_above_50": 48.1,
-          "pct_above_200": 45.5,
+          "pct_above_50": 48.7,
+          "pct_above_200": 46.1,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-06-01",
-          "pct_above_50": 49.4,
-          "pct_above_200": 45.5,
+          "pct_above_50": 50.0,
+          "pct_above_200": 46.1,
           "breadth_momentum": -2.6
         },
         {
           "date": "2026-06-02",
-          "pct_above_50": 48.1,
-          "pct_above_200": 45.5,
+          "pct_above_50": 48.7,
+          "pct_above_200": 46.1,
           "breadth_momentum": 0.0
         },
         {
           "date": "2026-06-03",
-          "pct_above_50": 46.8,
-          "pct_above_200": 46.8,
+          "pct_above_50": 47.4,
+          "pct_above_200": 47.4,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-06-04",
-          "pct_above_50": 53.2,
-          "pct_above_200": 48.1,
+          "pct_above_50": 52.6,
+          "pct_above_200": 48.7,
           "breadth_momentum": 1.3
         },
         {
           "date": "2026-06-05",
-          "pct_above_50": 49.4,
-          "pct_above_200": 48.1,
+          "pct_above_50": 50.0,
+          "pct_above_200": 48.7,
           "breadth_momentum": 1.3
         },
         {
           "date": "2026-06-08",
-          "pct_above_50": 49.4,
-          "pct_above_200": 48.1,
+          "pct_above_50": 48.7,
+          "pct_above_200": 48.7,
           "breadth_momentum": 1.3
         },
         {
           "date": "2026-06-09",
-          "pct_above_50": 53.2,
-          "pct_above_200": 50.6,
-          "breadth_momentum": 5.2
+          "pct_above_50": 52.6,
+          "pct_above_200": 51.3,
+          "breadth_momentum": 5.3
         },
         {
           "date": "2026-06-10",
-          "pct_above_50": 42.9,
-          "pct_above_200": 49.4,
+          "pct_above_50": 42.1,
+          "pct_above_200": 50.0,
           "breadth_momentum": 2.6
         },
         {
           "date": "2026-06-11",
-          "pct_above_50": 49.4,
-          "pct_above_200": 53.2,
-          "breadth_momentum": 6.5
+          "pct_above_50": 48.7,
+          "pct_above_200": 53.9,
+          "breadth_momentum": 6.6
         },
         {
           "date": "2026-06-12",
-          "pct_above_50": 54.5,
-          "pct_above_200": 53.2,
-          "breadth_momentum": 6.5
+          "pct_above_50": 53.9,
+          "pct_above_200": 53.9,
+          "breadth_momentum": 6.6
         },
         {
           "date": "2026-06-15",
-          "pct_above_50": 61.0,
-          "pct_above_200": 55.8,
-          "breadth_momentum": 9.1
+          "pct_above_50": 60.5,
+          "pct_above_200": 56.6,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2026-06-16",
-          "pct_above_50": 63.6,
-          "pct_above_200": 55.8,
-          "breadth_momentum": 9.1
+          "pct_above_50": 63.2,
+          "pct_above_200": 56.6,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2026-06-17",
-          "pct_above_50": 53.2,
-          "pct_above_200": 51.9,
-          "breadth_momentum": 10.4
+          "pct_above_50": 52.6,
+          "pct_above_200": 52.6,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2026-06-18",
-          "pct_above_50": 51.9,
-          "pct_above_200": 51.9,
-          "breadth_momentum": 6.5
+          "pct_above_50": 51.3,
+          "pct_above_200": 51.3,
+          "breadth_momentum": 5.3
         },
         {
           "date": "2026-06-22",
-          "pct_above_50": 46.8,
-          "pct_above_200": 50.6,
+          "pct_above_50": 46.1,
+          "pct_above_200": 51.3,
           "breadth_momentum": 3.9
         },
         {
           "date": "2026-06-23",
-          "pct_above_50": 53.2,
-          "pct_above_200": 53.2,
-          "breadth_momentum": 9.1
+          "pct_above_50": 52.6,
+          "pct_above_200": 53.9,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2026-06-24",
-          "pct_above_50": 58.4,
-          "pct_above_200": 58.4,
-          "breadth_momentum": 10.4
+          "pct_above_50": 57.9,
+          "pct_above_200": 57.9,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2026-06-25",
-          "pct_above_50": 59.7,
-          "pct_above_200": 54.5,
-          "breadth_momentum": 6.5
+          "pct_above_50": 59.2,
+          "pct_above_200": 53.9,
+          "breadth_momentum": 5.3
         },
         {
           "date": "2026-06-26",
-          "pct_above_50": 58.4,
-          "pct_above_200": 58.4,
-          "breadth_momentum": 10.4
+          "pct_above_50": 57.9,
+          "pct_above_200": 57.9,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2026-06-29",
-          "pct_above_50": 61.0,
-          "pct_above_200": 59.7,
-          "breadth_momentum": 14.3
+          "pct_above_50": 60.5,
+          "pct_above_200": 59.2,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2026-06-30",
-          "pct_above_50": 61.0,
-          "pct_above_200": 54.5,
-          "breadth_momentum": 9.1
+          "pct_above_50": 60.5,
+          "pct_above_200": 53.9,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-07-01",
-          "pct_above_50": 63.6,
-          "pct_above_200": 61.0,
-          "breadth_momentum": 15.6
+          "pct_above_50": 63.2,
+          "pct_above_200": 60.5,
+          "breadth_momentum": 14.5
         },
         {
           "date": "2026-07-02",
-          "pct_above_50": 68.8,
-          "pct_above_200": 64.9,
-          "breadth_momentum": 18.2
+          "pct_above_50": 68.4,
+          "pct_above_200": 64.5,
+          "breadth_momentum": 17.1
         },
         {
           "date": "2026-07-06",
-          "pct_above_50": 66.2,
-          "pct_above_200": 64.9,
-          "breadth_momentum": 16.9
+          "pct_above_50": 65.8,
+          "pct_above_200": 64.5,
+          "breadth_momentum": 15.8
         },
         {
           "date": "2026-07-07",
-          "pct_above_50": 71.4,
-          "pct_above_200": 66.2,
-          "breadth_momentum": 18.2
+          "pct_above_50": 71.1,
+          "pct_above_200": 65.8,
+          "breadth_momentum": 17.1
         },
         {
           "date": "2026-07-08",
-          "pct_above_50": 64.9,
-          "pct_above_200": 63.6,
-          "breadth_momentum": 15.6
+          "pct_above_50": 64.5,
+          "pct_above_200": 63.2,
+          "breadth_momentum": 14.5
         },
         {
           "date": "2026-07-09",
-          "pct_above_50": 62.3,
-          "pct_above_200": 63.6,
-          "breadth_momentum": 13.0
+          "pct_above_50": 61.8,
+          "pct_above_200": 63.2,
+          "breadth_momentum": 11.8
         },
         {
           "date": "2026-07-10",
-          "pct_above_50": 67.5,
-          "pct_above_200": 64.9,
-          "breadth_momentum": 15.6
+          "pct_above_50": 67.1,
+          "pct_above_200": 64.5,
+          "breadth_momentum": 14.5
         },
         {
           "date": "2026-07-13",
-          "pct_above_50": 64.9,
-          "pct_above_200": 63.6,
-          "breadth_momentum": 10.4
+          "pct_above_50": 64.5,
+          "pct_above_200": 63.2,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2026-07-14",
-          "pct_above_50": 59.7,
-          "pct_above_200": 63.6,
-          "breadth_momentum": 10.4
+          "pct_above_50": 59.2,
+          "pct_above_200": 63.2,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2026-07-15",
-          "pct_above_50": 67.5,
-          "pct_above_200": 63.6,
-          "breadth_momentum": 7.8
+          "pct_above_50": 67.1,
+          "pct_above_200": 63.2,
+          "breadth_momentum": 6.6
         },
         {
           "date": "2026-07-16",
-          "pct_above_50": 72.7,
-          "pct_above_200": 68.8,
-          "breadth_momentum": 13.0
+          "pct_above_50": 72.4,
+          "pct_above_200": 68.4,
+          "breadth_momentum": 11.8
         },
         {
           "date": "2026-07-17",
-          "pct_above_50": 68.8,
-          "pct_above_200": 66.2,
-          "breadth_momentum": 14.3
+          "pct_above_50": 68.4,
+          "pct_above_200": 65.8,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2026-07-20",
-          "pct_above_50": 67.5,
-          "pct_above_200": 63.6,
-          "breadth_momentum": 11.7
+          "pct_above_50": 67.1,
+          "pct_above_200": 63.2,
+          "breadth_momentum": 11.8
         },
         {
           "date": "2026-07-21",
-          "pct_above_50": 64.9,
-          "pct_above_200": 62.3,
-          "breadth_momentum": 11.7
+          "pct_above_50": 64.5,
+          "pct_above_200": 61.8,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2026-07-22",
-          "pct_above_50": 68.8,
-          "pct_above_200": 63.6,
-          "breadth_momentum": 10.4
+          "pct_above_50": 68.4,
+          "pct_above_200": 63.2,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2026-07-23",
-          "pct_above_50": 66.2,
-          "pct_above_200": 61.0,
+          "pct_above_50": 65.8,
+          "pct_above_200": 60.5,
           "breadth_momentum": 2.6
         },
         {
           "date": "2026-07-24",
-          "pct_above_50": 70.1,
-          "pct_above_200": 62.3,
-          "breadth_momentum": 7.8
+          "pct_above_50": 69.7,
+          "pct_above_200": 61.8,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-07-27",
-          "pct_above_50": 70.1,
-          "pct_above_200": 71.4,
-          "breadth_momentum": 13.0
+          "pct_above_50": 69.7,
+          "pct_above_200": 71.1,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2026-07-28",
-          "pct_above_50": 74.0,
-          "pct_above_200": 75.3,
-          "breadth_momentum": 15.6
+          "pct_above_50": 73.7,
+          "pct_above_200": 75.0,
+          "breadth_momentum": 15.8
         },
         {
           "date": "2026-07-29",
-          "pct_above_50": 70.1,
-          "pct_above_200": 72.7,
-          "breadth_momentum": 18.2
+          "pct_above_50": 69.7,
+          "pct_above_200": 72.4,
+          "breadth_momentum": 18.4
         },
         {
           "date": "2026-07-30",
-          "pct_above_50": 71.4,
-          "pct_above_200": 72.7,
-          "breadth_momentum": 11.7
+          "pct_above_50": 71.1,
+          "pct_above_200": 72.4,
+          "breadth_momentum": 11.8
         },
         {
           "date": "2026-07-31",
-          "pct_above_50": 70.1,
-          "pct_above_200": 68.8,
+          "pct_above_50": 69.7,
+          "pct_above_200": 68.4,
           "breadth_momentum": 3.9
         },
         {
           "date": "2026-08-03",
-          "pct_above_50": 74.0,
-          "pct_above_200": 77.9,
-          "breadth_momentum": 13.0
+          "pct_above_50": 73.7,
+          "pct_above_200": 77.6,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2026-08-04",
-          "pct_above_50": 75.3,
-          "pct_above_200": 77.9,
-          "breadth_momentum": 11.7
+          "pct_above_50": 75.0,
+          "pct_above_200": 77.6,
+          "breadth_momentum": 11.8
         },
         {
           "date": "2026-08-05",
-          "pct_above_50": 76.6,
-          "pct_above_200": 76.6,
-          "breadth_momentum": 13.0
+          "pct_above_50": 76.3,
+          "pct_above_200": 76.3,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2026-08-06",
-          "pct_above_50": 76.6,
-          "pct_above_200": 76.6,
-          "breadth_momentum": 13.0
+          "pct_above_50": 76.3,
+          "pct_above_200": 76.3,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2026-08-07",
-          "pct_above_50": 74.0,
-          "pct_above_200": 76.6,
-          "breadth_momentum": 11.7
+          "pct_above_50": 73.7,
+          "pct_above_200": 76.3,
+          "breadth_momentum": 11.8
         },
         {
           "date": "2026-08-10",
-          "pct_above_50": 77.9,
-          "pct_above_200": 75.3,
-          "breadth_momentum": 11.7
+          "pct_above_50": 77.6,
+          "pct_above_200": 75.0,
+          "breadth_momentum": 11.8
         },
         {
           "date": "2026-08-11",
-          "pct_above_50": 71.4,
-          "pct_above_200": 74.0,
-          "breadth_momentum": 10.4
+          "pct_above_50": 71.1,
+          "pct_above_200": 73.7,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2026-08-12",
-          "pct_above_50": 67.5,
-          "pct_above_200": 74.0,
-          "breadth_momentum": 10.4
+          "pct_above_50": 67.1,
+          "pct_above_200": 73.7,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2026-08-13",
-          "pct_above_50": 74.0,
-          "pct_above_200": 76.6,
-          "breadth_momentum": 7.8
+          "pct_above_50": 73.7,
+          "pct_above_200": 76.3,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-08-14",
-          "pct_above_50": 77.9,
-          "pct_above_200": 79.2,
-          "breadth_momentum": 13.0
+          "pct_above_50": 77.6,
+          "pct_above_200": 78.9,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2026-08-17",
-          "pct_above_50": 66.2,
-          "pct_above_200": 72.7,
-          "breadth_momentum": 9.1
+          "pct_above_50": 65.8,
+          "pct_above_200": 72.4,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2026-08-18",
-          "pct_above_50": 67.5,
-          "pct_above_200": 70.1,
-          "breadth_momentum": 7.8
+          "pct_above_50": 67.1,
+          "pct_above_200": 69.7,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-08-19",
-          "pct_above_50": 67.5,
-          "pct_above_200": 79.2,
-          "breadth_momentum": 15.6
+          "pct_above_50": 67.1,
+          "pct_above_200": 78.9,
+          "breadth_momentum": 15.8
         },
         {
           "date": "2026-08-20",
-          "pct_above_50": 67.5,
-          "pct_above_200": 76.6,
-          "breadth_momentum": 15.6
+          "pct_above_50": 67.1,
+          "pct_above_200": 76.3,
+          "breadth_momentum": 15.8
         },
         {
           "date": "2026-08-21",
-          "pct_above_50": 64.9,
-          "pct_above_200": 75.3,
-          "breadth_momentum": 13.0
+          "pct_above_50": 64.5,
+          "pct_above_200": 75.0,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2026-08-24",
-          "pct_above_50": 67.5,
-          "pct_above_200": 75.3,
+          "pct_above_50": 67.1,
+          "pct_above_200": 75.0,
           "breadth_momentum": 3.9
         },
         {
           "date": "2026-08-25",
-          "pct_above_50": 67.5,
-          "pct_above_200": 75.3,
+          "pct_above_50": 67.1,
+          "pct_above_200": 75.0,
           "breadth_momentum": 0.0
         },
         {
           "date": "2026-08-26",
-          "pct_above_50": 72.7,
-          "pct_above_200": 74.0,
+          "pct_above_50": 72.4,
+          "pct_above_200": 73.7,
           "breadth_momentum": 1.3
         },
         {
           "date": "2026-08-27",
-          "pct_above_50": 67.5,
-          "pct_above_200": 76.6,
+          "pct_above_50": 67.1,
+          "pct_above_200": 76.3,
           "breadth_momentum": 3.9
         },
         {
           "date": "2026-08-28",
-          "pct_above_50": 64.9,
-          "pct_above_200": 74.0,
-          "breadth_momentum": 5.2
+          "pct_above_50": 64.5,
+          "pct_above_200": 73.7,
+          "breadth_momentum": 5.3
         },
         {
           "date": "2026-08-31",
-          "pct_above_50": 62.3,
-          "pct_above_200": 74.0,
+          "pct_above_50": 61.8,
+          "pct_above_200": 73.7,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-09-01",
-          "pct_above_50": 58.4,
-          "pct_above_200": 68.8,
-          "breadth_momentum": -9.1
+          "pct_above_50": 57.9,
+          "pct_above_200": 68.4,
+          "breadth_momentum": -9.2
         },
         {
           "date": "2026-09-02",
-          "pct_above_50": 62.3,
-          "pct_above_200": 71.4,
-          "breadth_momentum": -5.2
+          "pct_above_50": 61.8,
+          "pct_above_200": 71.1,
+          "breadth_momentum": -5.3
         },
         {
           "date": "2026-09-03",
-          "pct_above_50": 63.6,
-          "pct_above_200": 72.7,
+          "pct_above_50": 63.2,
+          "pct_above_200": 72.4,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-09-04",
-          "pct_above_50": 55.8,
-          "pct_above_200": 68.8,
-          "breadth_momentum": -7.8
+          "pct_above_50": 55.3,
+          "pct_above_200": 68.4,
+          "breadth_momentum": -7.9
         },
         {
           "date": "2026-09-08",
-          "pct_above_50": 48.1,
-          "pct_above_200": 62.3,
-          "breadth_momentum": -13.0
+          "pct_above_50": 47.4,
+          "pct_above_200": 61.8,
+          "breadth_momentum": -13.2
         },
         {
           "date": "2026-09-09",
-          "pct_above_50": 35.1,
-          "pct_above_200": 58.4,
-          "breadth_momentum": -15.6
+          "pct_above_50": 34.2,
+          "pct_above_200": 57.9,
+          "breadth_momentum": -15.8
         },
         {
           "date": "2026-09-10",
-          "pct_above_50": 31.2,
-          "pct_above_200": 54.5,
-          "breadth_momentum": -19.5
+          "pct_above_50": 30.3,
+          "pct_above_200": 53.9,
+          "breadth_momentum": -19.7
         },
         {
           "date": "2026-09-11",
-          "pct_above_50": 39.0,
-          "pct_above_200": 57.1,
-          "breadth_momentum": -19.5
+          "pct_above_50": 38.2,
+          "pct_above_200": 56.6,
+          "breadth_momentum": -19.7
         },
         {
           "date": "2026-09-14",
-          "pct_above_50": 40.3,
-          "pct_above_200": 57.1,
-          "breadth_momentum": -22.1
+          "pct_above_50": 39.5,
+          "pct_above_200": 56.6,
+          "breadth_momentum": -22.4
         },
         {
           "date": "2026-09-15",
-          "pct_above_50": 36.4,
-          "pct_above_200": 55.8,
-          "breadth_momentum": -16.9
+          "pct_above_50": 35.5,
+          "pct_above_200": 55.3,
+          "breadth_momentum": -17.1
         },
         {
           "date": "2026-09-16",
-          "pct_above_50": 31.2,
-          "pct_above_200": 54.5,
-          "breadth_momentum": -15.6
+          "pct_above_50": 30.3,
+          "pct_above_200": 53.9,
+          "breadth_momentum": -15.8
         },
         {
           "date": "2026-09-17",
-          "pct_above_50": 28.6,
-          "pct_above_200": 54.5,
-          "breadth_momentum": -24.7
+          "pct_above_50": 27.6,
+          "pct_above_200": 53.9,
+          "breadth_momentum": -25.0
         },
         {
           "date": "2026-09-18",
-          "pct_above_50": 28.6,
-          "pct_above_200": 54.5,
-          "breadth_momentum": -22.1
+          "pct_above_50": 27.6,
+          "pct_above_200": 53.9,
+          "breadth_momentum": -22.4
         },
         {
           "date": "2026-09-21",
-          "pct_above_50": 28.6,
-          "pct_above_200": 54.5,
-          "breadth_momentum": -20.8
+          "pct_above_50": 27.6,
+          "pct_above_200": 53.9,
+          "breadth_momentum": -21.1
         },
         {
           "date": "2026-09-22",
-          "pct_above_50": 29.9,
-          "pct_above_200": 51.9,
-          "breadth_momentum": -23.4
+          "pct_above_50": 28.9,
+          "pct_above_200": 51.3,
+          "breadth_momentum": -23.7
         },
         {
           "date": "2026-09-23",
-          "pct_above_50": 26.0,
-          "pct_above_200": 48.1,
-          "breadth_momentum": -27.3
+          "pct_above_50": 25.0,
+          "pct_above_200": 47.4,
+          "breadth_momentum": -27.6
         },
         {
           "date": "2026-09-24",
-          "pct_above_50": 20.8,
-          "pct_above_200": 44.2,
-          "breadth_momentum": -29.9
+          "pct_above_50": 19.7,
+          "pct_above_200": 43.4,
+          "breadth_momentum": -30.3
         },
         {
           "date": "2026-09-25",
-          "pct_above_50": 22.1,
-          "pct_above_200": 45.5,
-          "breadth_momentum": -31.2
+          "pct_above_50": 21.1,
+          "pct_above_200": 44.7,
+          "breadth_momentum": -31.6
         },
         {
           "date": "2026-09-28",
-          "pct_above_50": 20.8,
-          "pct_above_200": 42.9,
-          "breadth_momentum": -31.2
+          "pct_above_50": 19.7,
+          "pct_above_200": 42.1,
+          "breadth_momentum": -31.6
         },
         {
           "date": "2026-09-29",
-          "pct_above_50": 20.8,
-          "pct_above_200": 41.6,
-          "breadth_momentum": -32.5
+          "pct_above_50": 19.7,
+          "pct_above_200": 40.8,
+          "breadth_momentum": -32.9
         },
         {
           "date": "2026-09-30",
-          "pct_above_50": 20.8,
-          "pct_above_200": 37.7,
-          "breadth_momentum": -31.2
+          "pct_above_50": 19.7,
+          "pct_above_200": 36.8,
+          "breadth_momentum": -31.6
         },
         {
           "date": "2026-10-01",
-          "pct_above_50": 18.2,
-          "pct_above_200": 37.7,
-          "breadth_momentum": -33.8
+          "pct_above_50": 17.1,
+          "pct_above_200": 36.8,
+          "breadth_momentum": -34.2
         },
         {
           "date": "2026-10-02",
-          "pct_above_50": 18.2,
-          "pct_above_200": 37.7,
-          "breadth_momentum": -35.1
+          "pct_above_50": 17.1,
+          "pct_above_200": 36.8,
+          "breadth_momentum": -35.5
         },
         {
           "date": "2026-10-05",
-          "pct_above_50": 22.1,
-          "pct_above_200": 39.0,
-          "breadth_momentum": -29.9
+          "pct_above_50": 21.1,
+          "pct_above_200": 38.2,
+          "breadth_momentum": -30.3
         },
         {
           "date": "2026-10-06",
-          "pct_above_50": 23.4,
-          "pct_above_200": 41.6,
-          "breadth_momentum": -20.8
+          "pct_above_50": 22.4,
+          "pct_above_200": 40.8,
+          "breadth_momentum": -21.1
         },
         {
           "date": "2026-10-07",
-          "pct_above_50": 26.0,
-          "pct_above_200": 40.3,
-          "breadth_momentum": -18.2
+          "pct_above_50": 25.0,
+          "pct_above_200": 39.5,
+          "breadth_momentum": -18.4
         },
         {
           "date": "2026-10-08",
-          "pct_above_50": 28.6,
-          "pct_above_200": 44.2,
-          "breadth_momentum": -10.4
+          "pct_above_50": 27.6,
+          "pct_above_200": 43.4,
+          "breadth_momentum": -10.5
         },
         {
           "date": "2026-10-09",
-          "pct_above_50": 29.9,
-          "pct_above_200": 44.2,
-          "breadth_momentum": -13.0
+          "pct_above_50": 28.9,
+          "pct_above_200": 43.4,
+          "breadth_momentum": -13.2
         },
         {
           "date": "2026-10-12",
-          "pct_above_50": 32.5,
-          "pct_above_200": 48.1,
-          "breadth_momentum": -9.1
+          "pct_above_50": 31.6,
+          "pct_above_200": 47.4,
+          "breadth_momentum": -9.2
         },
         {
           "date": "2026-10-13",
-          "pct_above_50": 32.5,
-          "pct_above_200": 50.6,
-          "breadth_momentum": -5.2
+          "pct_above_50": 31.6,
+          "pct_above_200": 50.0,
+          "breadth_momentum": -5.3
         },
         {
           "date": "2026-10-14",
-          "pct_above_50": 35.1,
-          "pct_above_200": 51.9,
+          "pct_above_50": 34.2,
+          "pct_above_200": 51.3,
           "breadth_momentum": -2.6
         },
         {
           "date": "2026-10-15",
-          "pct_above_50": 51.9,
-          "pct_above_200": 61.0,
-          "breadth_momentum": 6.5
+          "pct_above_50": 51.3,
+          "pct_above_200": 60.5,
+          "breadth_momentum": 6.6
         },
         {
           "date": "2026-10-16",
-          "pct_above_50": 50.6,
-          "pct_above_200": 58.4,
+          "pct_above_50": 50.0,
+          "pct_above_200": 57.9,
           "breadth_momentum": 3.9
         },
         {
           "date": "2026-10-19",
-          "pct_above_50": 46.8,
-          "pct_above_200": 58.4,
+          "pct_above_50": 46.1,
+          "pct_above_200": 57.9,
           "breadth_momentum": 3.9
         },
         {
           "date": "2026-10-20",
-          "pct_above_50": 55.8,
-          "pct_above_200": 57.1,
-          "breadth_momentum": 5.2
+          "pct_above_50": 55.3,
+          "pct_above_200": 56.6,
+          "breadth_momentum": 5.3
         },
         {
           "date": "2026-10-21",
-          "pct_above_50": 57.1,
-          "pct_above_200": 57.1,
-          "breadth_momentum": 9.1
+          "pct_above_50": 56.6,
+          "pct_above_200": 56.6,
+          "breadth_momentum": 9.2
         },
         {
           "date": "2026-10-22",
-          "pct_above_50": 59.7,
-          "pct_above_200": 62.3,
-          "breadth_momentum": 18.2
+          "pct_above_50": 59.2,
+          "pct_above_200": 61.8,
+          "breadth_momentum": 18.4
         },
         {
           "date": "2026-10-23",
-          "pct_above_50": 55.8,
-          "pct_above_200": 58.4,
-          "breadth_momentum": 13.0
+          "pct_above_50": 55.3,
+          "pct_above_200": 57.9,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2026-10-26",
-          "pct_above_50": 55.8,
-          "pct_above_200": 61.0,
-          "breadth_momentum": 18.2
+          "pct_above_50": 55.3,
+          "pct_above_200": 60.5,
+          "breadth_momentum": 18.4
         },
         {
           "date": "2026-10-27",
-          "pct_above_50": 57.1,
-          "pct_above_200": 59.7,
-          "breadth_momentum": 18.2
+          "pct_above_50": 56.6,
+          "pct_above_200": 59.2,
+          "breadth_momentum": 18.4
         },
         {
           "date": "2026-10-28",
-          "pct_above_50": 57.1,
-          "pct_above_200": 57.1,
-          "breadth_momentum": 19.5
+          "pct_above_50": 56.6,
+          "pct_above_200": 56.6,
+          "breadth_momentum": 19.7
         },
         {
           "date": "2026-10-29",
-          "pct_above_50": 62.3,
-          "pct_above_200": 64.9,
-          "breadth_momentum": 27.3
+          "pct_above_50": 61.8,
+          "pct_above_200": 64.5,
+          "breadth_momentum": 27.6
         },
         {
           "date": "2026-10-30",
-          "pct_above_50": 57.1,
-          "pct_above_200": 62.3,
-          "breadth_momentum": 24.7
+          "pct_above_50": 56.6,
+          "pct_above_200": 61.8,
+          "breadth_momentum": 25.0
         },
         {
           "date": "2026-11-02",
-          "pct_above_50": 62.3,
-          "pct_above_200": 68.8,
-          "breadth_momentum": 29.9
+          "pct_above_50": 61.8,
+          "pct_above_200": 68.4,
+          "breadth_momentum": 30.3
         },
         {
           "date": "2026-11-03",
-          "pct_above_50": 61.0,
-          "pct_above_200": 66.2,
-          "breadth_momentum": 24.7
+          "pct_above_50": 60.5,
+          "pct_above_200": 65.8,
+          "breadth_momentum": 25.0
         },
         {
           "date": "2026-11-04",
-          "pct_above_50": 71.4,
-          "pct_above_200": 71.4,
-          "breadth_momentum": 31.2
+          "pct_above_50": 71.1,
+          "pct_above_200": 71.1,
+          "breadth_momentum": 31.6
         },
         {
           "date": "2026-11-05",
-          "pct_above_50": 67.5,
-          "pct_above_200": 61.0,
-          "breadth_momentum": 16.9
+          "pct_above_50": 67.1,
+          "pct_above_200": 60.5,
+          "breadth_momentum": 17.1
         },
         {
           "date": "2026-11-06",
-          "pct_above_50": 63.6,
-          "pct_above_200": 61.0,
-          "breadth_momentum": 16.9
+          "pct_above_50": 63.2,
+          "pct_above_200": 60.5,
+          "breadth_momentum": 17.1
         },
         {
           "date": "2026-11-09",
-          "pct_above_50": 68.8,
-          "pct_above_200": 70.1,
-          "breadth_momentum": 22.1
+          "pct_above_50": 68.4,
+          "pct_above_200": 69.7,
+          "breadth_momentum": 22.4
         },
         {
           "date": "2026-11-10",
-          "pct_above_50": 71.4,
-          "pct_above_200": 68.8,
-          "breadth_momentum": 18.2
+          "pct_above_50": 71.1,
+          "pct_above_200": 68.4,
+          "breadth_momentum": 18.4
         },
         {
           "date": "2026-11-11",
-          "pct_above_50": 75.3,
-          "pct_above_200": 70.1,
-          "breadth_momentum": 18.2
+          "pct_above_50": 75.0,
+          "pct_above_200": 69.7,
+          "breadth_momentum": 18.4
         },
         {
           "date": "2026-11-12",
-          "pct_above_50": 74.0,
-          "pct_above_200": 68.8,
-          "breadth_momentum": 7.8
+          "pct_above_50": 73.7,
+          "pct_above_200": 68.4,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-11-13",
-          "pct_above_50": 74.0,
-          "pct_above_200": 71.4,
-          "breadth_momentum": 13.0
+          "pct_above_50": 73.7,
+          "pct_above_200": 71.1,
+          "breadth_momentum": 13.2
         },
         {
           "date": "2026-11-16",
-          "pct_above_50": 68.8,
-          "pct_above_200": 68.8,
-          "breadth_momentum": 10.4
+          "pct_above_50": 68.4,
+          "pct_above_200": 68.4,
+          "breadth_momentum": 10.5
         },
         {
           "date": "2026-11-17",
-          "pct_above_50": 62.3,
-          "pct_above_200": 64.9,
-          "breadth_momentum": 7.8
+          "pct_above_50": 61.8,
+          "pct_above_200": 64.5,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-11-18",
-          "pct_above_50": 64.9,
-          "pct_above_200": 64.9,
-          "breadth_momentum": 7.8
+          "pct_above_50": 64.5,
+          "pct_above_200": 64.5,
+          "breadth_momentum": 7.9
         },
         {
           "date": "2026-11-19",
-          "pct_above_50": 57.1,
-          "pct_above_200": 58.4,
+          "pct_above_50": 56.6,
+          "pct_above_200": 57.9,
           "breadth_momentum": -3.9
         },
         {
           "date": "2026-11-20",
-          "pct_above_50": 49.4,
-          "pct_above_200": 51.9,
-          "breadth_momentum": -6.5
+          "pct_above_50": 48.7,
+          "pct_above_200": 51.3,
+          "breadth_momentum": -6.6
         },
         {
           "date": "2026-11-23",
-          "pct_above_50": 54.5,
-          "pct_above_200": 62.3,
+          "pct_above_50": 53.9,
+          "pct_above_200": 61.8,
           "breadth_momentum": 1.3
         },
         {
           "date": "2026-11-24",
-          "pct_above_50": 64.9,
-          "pct_above_200": 59.7,
+          "pct_above_50": 64.5,
+          "pct_above_200": 59.2,
           "breadth_momentum": 0.0
         },
         {
           "date": "2026-11-25",
-          "pct_above_50": 66.2,
-          "pct_above_200": 58.4,
+          "pct_above_50": 65.8,
+          "pct_above_200": 57.9,
           "breadth_momentum": 1.3
         },
         {
           "date": "2026-11-27",
-          "pct_above_50": 67.5,
-          "pct_above_200": 63.6,
+          "pct_above_50": 67.1,
+          "pct_above_200": 63.2,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-11-30",
-          "pct_above_50": 70.1,
-          "pct_above_200": 66.2,
+          "pct_above_50": 69.7,
+          "pct_above_200": 65.8,
           "breadth_momentum": 3.9
         },
         {
           "date": "2026-12-01",
-          "pct_above_50": 77.9,
-          "pct_above_200": 67.5,
+          "pct_above_50": 77.6,
+          "pct_above_200": 67.1,
           "breadth_momentum": -1.3
         },
         {
           "date": "2026-12-02",
-          "pct_above_50": 77.9,
-          "pct_above_200": 68.8,
+          "pct_above_50": 77.6,
+          "pct_above_200": 68.4,
           "breadth_momentum": 2.6
         },
         {
           "date": "2026-12-03",
-          "pct_above_50": 72.7,
-          "pct_above_200": 67.5,
+          "pct_above_50": 72.4,
+          "pct_above_200": 67.1,
           "breadth_momentum": -3.9
         }
       ],
@@ -7524,1113 +7524,1113 @@
         {
           "date": "2025-12-03",
           "regime_shift": null,
-          "breadth_thrust": 0.3,
-          "washout_reversal": 0.45,
+          "breadth_thrust": 0.29,
+          "washout_reversal": 0.46,
           "volatility_release": -0.49
         },
         {
           "date": "2025-12-04",
           "regime_shift": null,
-          "breadth_thrust": 0.43,
-          "washout_reversal": 0.58,
+          "breadth_thrust": 0.42,
+          "washout_reversal": 0.59,
           "volatility_release": -0.51
         },
         {
           "date": "2025-12-05",
           "regime_shift": null,
-          "breadth_thrust": 0.54,
-          "washout_reversal": 0.65,
+          "breadth_thrust": 0.53,
+          "washout_reversal": 0.66,
           "volatility_release": -0.39
         },
         {
           "date": "2025-12-08",
           "regime_shift": null,
-          "breadth_thrust": -0.24,
+          "breadth_thrust": -0.23,
           "washout_reversal": 0.0,
           "volatility_release": -0.4
         },
         {
           "date": "2025-12-09",
           "regime_shift": null,
-          "breadth_thrust": -0.24,
-          "washout_reversal": 0.06,
+          "breadth_thrust": -0.23,
+          "washout_reversal": 0.07,
           "volatility_release": -0.24
         },
         {
           "date": "2025-12-10",
           "regime_shift": null,
-          "breadth_thrust": 0.23,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.25,
+          "washout_reversal": 0.53,
           "volatility_release": -0.25
         },
         {
           "date": "2025-12-11",
           "regime_shift": null,
-          "breadth_thrust": 0.51,
-          "washout_reversal": 0.65,
+          "breadth_thrust": 0.53,
+          "washout_reversal": 0.66,
           "volatility_release": -0.24
         },
         {
           "date": "2025-12-12",
           "regime_shift": null,
-          "breadth_thrust": 0.32,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.34,
+          "washout_reversal": 0.53,
           "volatility_release": -0.18
         },
         {
           "date": "2025-12-15",
           "regime_shift": null,
-          "breadth_thrust": 0.46,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.48,
+          "washout_reversal": 0.53,
           "volatility_release": -0.17
         },
         {
           "date": "2025-12-16",
           "regime_shift": null,
-          "breadth_thrust": 0.44,
-          "washout_reversal": 0.78,
+          "breadth_thrust": 0.46,
+          "washout_reversal": 0.79,
           "volatility_release": -0.06
         },
         {
           "date": "2025-12-17",
           "regime_shift": null,
-          "breadth_thrust": 0.58,
-          "washout_reversal": 0.78,
+          "breadth_thrust": 0.61,
+          "washout_reversal": 0.79,
           "volatility_release": -0.26
         },
         {
           "date": "2025-12-18",
           "regime_shift": null,
-          "breadth_thrust": 0.42,
-          "washout_reversal": 0.71,
+          "breadth_thrust": 0.44,
+          "washout_reversal": 0.72,
           "volatility_release": -0.25
         },
         {
           "date": "2025-12-19",
           "regime_shift": null,
-          "breadth_thrust": 0.42,
-          "washout_reversal": 0.65,
+          "breadth_thrust": 0.45,
+          "washout_reversal": 0.66,
           "volatility_release": 0.12
         },
         {
           "date": "2025-12-22",
           "regime_shift": null,
-          "breadth_thrust": 0.64,
-          "washout_reversal": 0.84,
+          "breadth_thrust": 0.66,
+          "washout_reversal": 0.86,
           "volatility_release": 0.22
         },
         {
           "date": "2025-12-23",
           "regime_shift": null,
-          "breadth_thrust": 0.51,
-          "washout_reversal": 0.65,
+          "breadth_thrust": 0.53,
+          "washout_reversal": 0.66,
           "volatility_release": 0.52
         },
         {
           "date": "2025-12-24",
           "regime_shift": null,
-          "breadth_thrust": 0.46,
-          "washout_reversal": 0.58,
+          "breadth_thrust": 0.48,
+          "washout_reversal": 0.59,
           "volatility_release": 0.67
         },
         {
           "date": "2025-12-26",
           "regime_shift": null,
-          "breadth_thrust": 0.38,
-          "washout_reversal": 0.45,
+          "breadth_thrust": 0.4,
+          "washout_reversal": 0.46,
           "volatility_release": 0.66
         },
         {
           "date": "2025-12-29",
           "regime_shift": null,
-          "breadth_thrust": 0.46,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.48,
+          "washout_reversal": 0.53,
           "volatility_release": 0.59
         },
         {
           "date": "2025-12-30",
           "regime_shift": null,
-          "breadth_thrust": 0.38,
-          "washout_reversal": 0.45,
+          "breadth_thrust": 0.4,
+          "washout_reversal": 0.46,
           "volatility_release": 0.57
         },
         {
           "date": "2025-12-31",
           "regime_shift": null,
-          "breadth_thrust": 0.19,
+          "breadth_thrust": 0.21,
           "washout_reversal": 0.39,
           "volatility_release": 0.45
         },
         {
           "date": "2026-01-02",
           "regime_shift": -1.0,
-          "breadth_thrust": -0.03,
-          "washout_reversal": 0.19,
+          "breadth_thrust": -0.01,
+          "washout_reversal": 0.2,
           "volatility_release": 0.44
         },
         {
           "date": "2026-01-05",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.39,
-          "washout_reversal": 0.32,
+          "breadth_thrust": 0.38,
+          "washout_reversal": 0.33,
           "volatility_release": 0.43
         },
         {
           "date": "2026-01-06",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.59,
+          "breadth_thrust": 0.58,
           "washout_reversal": 0.39,
           "volatility_release": 0.45
         },
         {
           "date": "2026-01-07",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.63,
-          "washout_reversal": 0.58,
+          "breadth_thrust": 0.62,
+          "washout_reversal": 0.59,
           "volatility_release": 0.36
         },
         {
           "date": "2026-01-08",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.88,
-          "washout_reversal": 0.71,
+          "breadth_thrust": 0.87,
+          "washout_reversal": 0.72,
           "volatility_release": 0.38
         },
         {
           "date": "2026-01-09",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.48,
-          "washout_reversal": 0.32,
+          "breadth_thrust": 0.47,
+          "washout_reversal": 0.33,
           "volatility_release": 0.41
         },
         {
           "date": "2026-01-12",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.32,
+          "breadth_thrust": 0.31,
           "washout_reversal": 0.13,
           "volatility_release": 0.38
         },
         {
           "date": "2026-01-13",
           "regime_shift": 1.0,
-          "breadth_thrust": 0.0,
+          "breadth_thrust": -0.01,
           "washout_reversal": -0.13,
           "volatility_release": 0.49
         },
         {
           "date": "2026-01-14",
           "regime_shift": 1.0,
-          "breadth_thrust": 0.18,
-          "washout_reversal": 0.06,
+          "breadth_thrust": 0.17,
+          "washout_reversal": 0.07,
           "volatility_release": 0.44
         },
         {
           "date": "2026-01-15",
           "regime_shift": 1.0,
-          "breadth_thrust": 0.25,
+          "breadth_thrust": 0.24,
           "washout_reversal": 0.0,
           "volatility_release": 0.45
         },
         {
           "date": "2026-01-16",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.11,
-          "washout_reversal": -0.06,
+          "breadth_thrust": 0.1,
+          "washout_reversal": -0.07,
           "volatility_release": 0.59
         },
         {
           "date": "2026-01-20",
           "regime_shift": -1.0,
-          "breadth_thrust": -0.19,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.21,
+          "washout_reversal": -0.2,
           "volatility_release": -0.01
         },
         {
           "date": "2026-01-21",
           "regime_shift": -2.0,
-          "breadth_thrust": 0.2,
-          "washout_reversal": 0.19,
+          "breadth_thrust": 0.19,
+          "washout_reversal": 0.2,
           "volatility_release": 0.01
         },
         {
           "date": "2026-01-22",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.08,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.09,
+          "washout_reversal": -0.2,
           "volatility_release": 0.08
         },
         {
           "date": "2026-01-23",
           "regime_shift": -1.0,
-          "breadth_thrust": -0.06,
-          "washout_reversal": -0.06,
+          "breadth_thrust": -0.08,
+          "washout_reversal": -0.07,
           "volatility_release": 0.07
         },
         {
           "date": "2026-01-26",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.02,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.04,
+          "washout_reversal": -0.2,
           "volatility_release": 0.09
         },
         {
           "date": "2026-01-27",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.14,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.15,
+          "washout_reversal": -0.2,
           "volatility_release": 0.23
         },
         {
           "date": "2026-01-28",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.33,
-          "washout_reversal": -0.32,
+          "breadth_thrust": -0.34,
+          "washout_reversal": -0.33,
           "volatility_release": 0.16
         },
         {
           "date": "2026-01-29",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.13,
+          "breadth_thrust": -0.15,
           "washout_reversal": -0.26,
           "volatility_release": 0.12
         },
         {
           "date": "2026-01-30",
           "regime_shift": 2.0,
-          "breadth_thrust": -0.11,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.12,
+          "washout_reversal": -0.2,
           "volatility_release": 0.16
         },
         {
           "date": "2026-02-02",
           "regime_shift": 1.0,
-          "breadth_thrust": -0.16,
-          "washout_reversal": -0.32,
+          "breadth_thrust": -0.17,
+          "washout_reversal": -0.33,
           "volatility_release": 0.11
         },
         {
           "date": "2026-02-03",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.32,
-          "washout_reversal": -0.45,
+          "breadth_thrust": -0.33,
+          "washout_reversal": -0.46,
           "volatility_release": -0.02
         },
         {
           "date": "2026-02-04",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.08,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.09,
+          "washout_reversal": -0.2,
           "volatility_release": -0.05
         },
         {
           "date": "2026-02-05",
           "regime_shift": -3.0,
-          "breadth_thrust": 0.02,
-          "washout_reversal": -0.06,
+          "breadth_thrust": 0.01,
+          "washout_reversal": -0.07,
           "volatility_release": -0.2
         },
         {
           "date": "2026-02-06",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.02,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.04,
+          "washout_reversal": -0.2,
           "volatility_release": -0.42
         },
         {
           "date": "2026-02-09",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.21,
+          "breadth_thrust": -0.22,
           "washout_reversal": -0.39,
           "volatility_release": -0.41
         },
         {
           "date": "2026-02-10",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.18,
-          "washout_reversal": -0.32,
+          "breadth_thrust": -0.2,
+          "washout_reversal": -0.33,
           "volatility_release": -0.38
         },
         {
           "date": "2026-02-11",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.06,
-          "washout_reversal": -0.06,
+          "breadth_thrust": -0.05,
+          "washout_reversal": -0.07,
           "volatility_release": -0.4
         },
         {
           "date": "2026-02-12",
           "regime_shift": -3.0,
-          "breadth_thrust": -0.3,
-          "washout_reversal": -0.32,
+          "breadth_thrust": -0.29,
+          "washout_reversal": -0.33,
           "volatility_release": -0.58
         },
         {
           "date": "2026-02-13",
           "regime_shift": -3.0,
-          "breadth_thrust": -0.19,
+          "breadth_thrust": -0.18,
           "washout_reversal": -0.26,
           "volatility_release": -0.7
         },
         {
           "date": "2026-02-17",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.19,
+          "breadth_thrust": -0.18,
           "washout_reversal": -0.26,
           "volatility_release": -0.74
         },
         {
           "date": "2026-02-18",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.03,
-          "washout_reversal": -0.06,
+          "breadth_thrust": -0.02,
+          "washout_reversal": -0.07,
           "volatility_release": -0.31
         },
         {
           "date": "2026-02-19",
           "regime_shift": -1.0,
-          "breadth_thrust": -0.25,
+          "breadth_thrust": -0.23,
           "washout_reversal": -0.26,
           "volatility_release": -0.26
         },
         {
           "date": "2026-02-20",
           "regime_shift": 1.0,
-          "breadth_thrust": -0.17,
+          "breadth_thrust": -0.16,
           "washout_reversal": -0.13,
           "volatility_release": -0.17
         },
         {
           "date": "2026-02-23",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.36,
-          "washout_reversal": -0.32,
+          "breadth_thrust": -0.29,
+          "washout_reversal": -0.26,
           "volatility_release": -0.33
         },
         {
           "date": "2026-02-24",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.27,
+          "breadth_thrust": -0.26,
           "washout_reversal": -0.26,
           "volatility_release": -0.33
         },
         {
           "date": "2026-02-25",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.19,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.18,
+          "washout_reversal": -0.2,
           "volatility_release": -0.35
         },
         {
           "date": "2026-02-26",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.01,
+          "breadth_thrust": 0.01,
           "washout_reversal": 0.0,
           "volatility_release": -0.4
         },
         {
           "date": "2026-02-27",
           "regime_shift": -3.0,
-          "breadth_thrust": -0.11,
+          "breadth_thrust": -0.1,
           "washout_reversal": -0.13,
           "volatility_release": -0.49
         },
         {
           "date": "2026-03-02",
           "regime_shift": -3.0,
-          "breadth_thrust": -0.26,
+          "breadth_thrust": -0.24,
           "washout_reversal": -0.13,
           "volatility_release": -0.41
         },
         {
           "date": "2026-03-03",
           "regime_shift": -4.0,
-          "breadth_thrust": -0.49,
-          "washout_reversal": -0.39,
+          "breadth_thrust": -0.43,
+          "washout_reversal": -0.33,
           "volatility_release": -0.53
         },
         {
           "date": "2026-03-04",
           "regime_shift": -1.0,
-          "breadth_thrust": -0.41,
-          "washout_reversal": -0.32,
+          "breadth_thrust": -0.4,
+          "washout_reversal": -0.33,
           "volatility_release": -0.53
         },
         {
           "date": "2026-03-05",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.81,
-          "washout_reversal": -0.71,
+          "breadth_thrust": -0.75,
+          "washout_reversal": -0.66,
           "volatility_release": -0.53
         },
         {
           "date": "2026-03-06",
           "regime_shift": -1.0,
-          "breadth_thrust": -0.73,
-          "washout_reversal": -0.58,
+          "breadth_thrust": -0.68,
+          "washout_reversal": -0.53,
           "volatility_release": -0.58
         },
         {
           "date": "2026-03-09",
           "regime_shift": -4.0,
-          "breadth_thrust": -0.73,
-          "washout_reversal": -0.58,
+          "breadth_thrust": -0.68,
+          "washout_reversal": -0.53,
           "volatility_release": -0.18
         },
         {
           "date": "2026-03-10",
           "regime_shift": -4.0,
-          "breadth_thrust": -1.0,
-          "washout_reversal": -0.78,
+          "breadth_thrust": -0.95,
+          "washout_reversal": -0.72,
           "volatility_release": -0.11
         },
         {
           "date": "2026-03-11",
           "regime_shift": -4.0,
-          "breadth_thrust": -1.03,
-          "washout_reversal": -0.84,
+          "breadth_thrust": -0.97,
+          "washout_reversal": -0.79,
           "volatility_release": -0.16
         },
         {
           "date": "2026-03-12",
           "regime_shift": -4.0,
-          "breadth_thrust": -1.37,
-          "washout_reversal": -0.81,
+          "breadth_thrust": -1.32,
+          "washout_reversal": -0.76,
           "volatility_release": -0.39
         },
         {
           "date": "2026-03-13",
           "regime_shift": -1.0,
-          "breadth_thrust": -1.37,
-          "washout_reversal": -0.68,
+          "breadth_thrust": -1.32,
+          "washout_reversal": -0.63,
           "volatility_release": -0.16
         },
         {
           "date": "2026-03-16",
           "regime_shift": -1.0,
-          "breadth_thrust": -1.24,
-          "washout_reversal": -0.58,
+          "breadth_thrust": -1.19,
+          "washout_reversal": -0.53,
           "volatility_release": -0.28
         },
         {
           "date": "2026-03-17",
           "regime_shift": -1.0,
-          "breadth_thrust": -1.1,
-          "washout_reversal": -0.61,
+          "breadth_thrust": -1.05,
+          "washout_reversal": -0.57,
           "volatility_release": -0.28
         },
         {
           "date": "2026-03-18",
           "regime_shift": -1.0,
-          "breadth_thrust": -1.5,
-          "washout_reversal": -0.78,
+          "breadth_thrust": -1.45,
+          "washout_reversal": -0.73,
           "volatility_release": -0.42
         },
         {
           "date": "2026-03-19",
           "regime_shift": -2.0,
-          "breadth_thrust": -1.42,
-          "washout_reversal": -0.74,
+          "breadth_thrust": -1.37,
+          "washout_reversal": -0.7,
           "volatility_release": -0.35
         },
         {
           "date": "2026-03-20",
           "regime_shift": -4.0,
-          "breadth_thrust": -1.83,
-          "washout_reversal": -0.78,
+          "breadth_thrust": -1.79,
+          "washout_reversal": -0.73,
           "volatility_release": -0.45
         },
         {
           "date": "2026-03-23",
           "regime_shift": -2.0,
           "breadth_thrust": -1.38,
-          "washout_reversal": -0.55,
+          "washout_reversal": -0.57,
           "volatility_release": -0.54
         },
         {
           "date": "2026-03-24",
           "regime_shift": -3.0,
-          "breadth_thrust": -1.35,
-          "washout_reversal": -0.58,
+          "breadth_thrust": -1.3,
+          "washout_reversal": -0.53,
           "volatility_release": -0.5
         },
         {
           "date": "2026-03-25",
           "regime_shift": -5.0,
-          "breadth_thrust": -1.29,
-          "washout_reversal": -0.78,
+          "breadth_thrust": -1.23,
+          "washout_reversal": -0.73,
           "volatility_release": -0.33
         },
         {
           "date": "2026-03-26",
           "regime_shift": -5.0,
-          "breadth_thrust": -1.53,
-          "washout_reversal": -0.87,
+          "breadth_thrust": -1.48,
+          "washout_reversal": -0.83,
           "volatility_release": -0.58
         },
         {
           "date": "2026-03-27",
           "regime_shift": -2.0,
-          "breadth_thrust": -1.61,
-          "washout_reversal": -0.78,
+          "breadth_thrust": -1.57,
+          "washout_reversal": -0.73,
           "volatility_release": -0.68
         },
         {
           "date": "2026-03-30",
           "regime_shift": -2.0,
-          "breadth_thrust": -1.56,
-          "washout_reversal": -0.84,
+          "breadth_thrust": -1.51,
+          "washout_reversal": -0.8,
           "volatility_release": -0.77
         },
         {
           "date": "2026-03-31",
           "regime_shift": 0.0,
           "breadth_thrust": -0.98,
-          "washout_reversal": -0.13,
+          "washout_reversal": -0.14,
           "volatility_release": -0.84
         },
         {
           "date": "2026-04-01",
           "regime_shift": -1.0,
-          "breadth_thrust": -1.22,
-          "washout_reversal": -0.35,
+          "breadth_thrust": -1.17,
+          "washout_reversal": -0.3,
           "volatility_release": -0.83
         },
         {
           "date": "2026-04-02",
           "regime_shift": 0.0,
           "breadth_thrust": -1.08,
-          "washout_reversal": -0.39,
+          "washout_reversal": -0.4,
           "volatility_release": -0.72
         },
         {
           "date": "2026-04-06",
           "regime_shift": 1.0,
-          "breadth_thrust": -1.0,
-          "washout_reversal": -0.48,
+          "breadth_thrust": -0.99,
+          "washout_reversal": -0.5,
           "volatility_release": -0.55
         },
         {
           "date": "2026-04-07",
           "regime_shift": 1.0,
           "breadth_thrust": -0.97,
-          "washout_reversal": -0.39,
+          "washout_reversal": -0.4,
           "volatility_release": -0.5
         },
         {
           "date": "2026-04-08",
           "regime_shift": 3.0,
-          "breadth_thrust": -0.32,
+          "breadth_thrust": -0.31,
           "washout_reversal": 0.0,
           "volatility_release": -0.64
         },
         {
           "date": "2026-04-09",
           "regime_shift": 4.0,
-          "breadth_thrust": -0.16,
+          "breadth_thrust": -0.15,
           "washout_reversal": 0.13,
           "volatility_release": -0.65
         },
         {
           "date": "2026-04-10",
           "regime_shift": 4.0,
-          "breadth_thrust": -0.31,
+          "breadth_thrust": -0.29,
           "washout_reversal": 0.13,
           "volatility_release": -0.59
         },
         {
           "date": "2026-04-13",
           "regime_shift": 4.0,
-          "breadth_thrust": 0.09,
-          "washout_reversal": 0.19,
+          "breadth_thrust": 0.08,
+          "washout_reversal": 0.2,
           "volatility_release": -0.55
         },
         {
           "date": "2026-04-14",
           "regime_shift": 4.0,
-          "breadth_thrust": -0.05,
-          "washout_reversal": 0.13,
+          "breadth_thrust": -0.12,
+          "washout_reversal": 0.07,
           "volatility_release": -0.47
         },
         {
           "date": "2026-04-15",
           "regime_shift": 4.0,
-          "breadth_thrust": 0.04,
-          "washout_reversal": 0.13,
+          "breadth_thrust": -0.03,
+          "washout_reversal": 0.07,
           "volatility_release": -0.58
         },
         {
           "date": "2026-04-16",
           "regime_shift": 4.0,
-          "breadth_thrust": 0.31,
-          "washout_reversal": 0.32,
+          "breadth_thrust": 0.3,
+          "washout_reversal": 0.33,
           "volatility_release": -0.57
         },
         {
           "date": "2026-04-17",
           "regime_shift": 5.0,
-          "breadth_thrust": 0.5,
-          "washout_reversal": 0.45,
+          "breadth_thrust": 0.44,
+          "washout_reversal": 0.39,
           "volatility_release": -0.49
         },
         {
           "date": "2026-04-20",
           "regime_shift": 5.0,
-          "breadth_thrust": 0.63,
-          "washout_reversal": 0.58,
+          "breadth_thrust": 0.57,
+          "washout_reversal": 0.53,
           "volatility_release": -0.48
         },
         {
           "date": "2026-04-21",
           "regime_shift": 5.0,
-          "breadth_thrust": 0.47,
-          "washout_reversal": 0.39,
+          "breadth_thrust": 0.41,
+          "washout_reversal": 0.33,
           "volatility_release": -0.6
         },
         {
           "date": "2026-04-22",
           "regime_shift": 5.0,
-          "breadth_thrust": 0.41,
-          "washout_reversal": 0.45,
+          "breadth_thrust": 0.35,
+          "washout_reversal": 0.39,
           "volatility_release": -0.57
         },
         {
           "date": "2026-04-23",
           "regime_shift": 5.0,
-          "breadth_thrust": 0.44,
+          "breadth_thrust": 0.47,
           "washout_reversal": 0.39,
           "volatility_release": -0.63
         },
         {
           "date": "2026-04-24",
           "regime_shift": 5.0,
-          "breadth_thrust": 0.22,
+          "breadth_thrust": 0.23,
           "washout_reversal": 0.39,
           "volatility_release": -0.5
         },
         {
           "date": "2026-04-27",
           "regime_shift": 5.0,
-          "breadth_thrust": 0.35,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.37,
+          "washout_reversal": 0.53,
           "volatility_release": -0.21
         },
         {
           "date": "2026-04-28",
           "regime_shift": 5.0,
-          "breadth_thrust": 0.35,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.37,
+          "washout_reversal": 0.53,
           "volatility_release": -0.24
         },
         {
           "date": "2026-04-29",
           "regime_shift": 4.0,
-          "breadth_thrust": 0.01,
+          "breadth_thrust": 0.02,
           "washout_reversal": 0.13,
           "volatility_release": 0.18
         },
         {
           "date": "2026-04-30",
           "regime_shift": 4.0,
-          "breadth_thrust": 0.28,
-          "washout_reversal": 0.32,
+          "breadth_thrust": 0.27,
+          "washout_reversal": 0.33,
           "volatility_release": 0.23
         },
         {
           "date": "2026-05-01",
           "regime_shift": 4.0,
-          "breadth_thrust": 0.34,
-          "washout_reversal": 0.32,
+          "breadth_thrust": 0.33,
+          "washout_reversal": 0.33,
           "volatility_release": 0.21
         },
         {
           "date": "2026-05-04",
           "regime_shift": 3.0,
-          "breadth_thrust": 0.28,
+          "breadth_thrust": 0.27,
           "washout_reversal": 0.26,
           "volatility_release": 0.1
         },
         {
           "date": "2026-05-05",
           "regime_shift": 3.0,
-          "breadth_thrust": 0.28,
+          "breadth_thrust": 0.27,
           "washout_reversal": 0.26,
           "volatility_release": 0.16
         },
         {
           "date": "2026-05-06",
           "regime_shift": 1.0,
-          "breadth_thrust": 0.02,
+          "breadth_thrust": 0.03,
           "washout_reversal": 0.0,
           "volatility_release": 0.56
         },
         {
           "date": "2026-05-07",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.2,
+          "breadth_thrust": -0.19,
           "washout_reversal": -0.13,
           "volatility_release": 0.39
         },
         {
           "date": "2026-05-08",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.2,
-          "washout_reversal": -0.06,
+          "breadth_thrust": -0.19,
+          "washout_reversal": -0.07,
           "volatility_release": 0.44
         },
         {
           "date": "2026-05-11",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.26,
+          "breadth_thrust": -0.24,
           "washout_reversal": -0.13,
           "volatility_release": 0.5
         },
         {
           "date": "2026-05-12",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.26,
-          "washout_reversal": -0.13,
+          "breadth_thrust": -0.19,
+          "washout_reversal": -0.07,
           "volatility_release": 0.49
         },
         {
           "date": "2026-05-13",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.37,
-          "washout_reversal": -0.13,
+          "breadth_thrust": -0.31,
+          "washout_reversal": -0.07,
           "volatility_release": 0.45
         },
         {
           "date": "2026-05-14",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.26,
-          "washout_reversal": -0.06,
+          "breadth_thrust": -0.25,
+          "washout_reversal": -0.07,
           "volatility_release": 0.51
         },
         {
           "date": "2026-05-15",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.39,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.33,
+          "washout_reversal": -0.13,
           "volatility_release": 0.24
         },
         {
           "date": "2026-05-18",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.19,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.13,
+          "washout_reversal": -0.13,
           "volatility_release": 0.23
         },
         {
           "date": "2026-05-19",
           "regime_shift": -1.0,
-          "breadth_thrust": -0.46,
-          "washout_reversal": -0.39,
+          "breadth_thrust": -0.4,
+          "washout_reversal": -0.33,
           "volatility_release": 0.19
         },
         {
           "date": "2026-05-20",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.27,
-          "washout_reversal": -0.26,
+          "breadth_thrust": -0.21,
+          "washout_reversal": -0.2,
           "volatility_release": 0.22
         },
         {
           "date": "2026-05-21",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.14,
+          "breadth_thrust": -0.13,
           "washout_reversal": -0.13,
           "volatility_release": 0.21
         },
         {
           "date": "2026-05-22",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.17,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.15,
+          "washout_reversal": -0.2,
           "volatility_release": 0.35
         },
         {
           "date": "2026-05-26",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.04,
-          "washout_reversal": 0.06,
+          "breadth_thrust": -0.03,
+          "washout_reversal": 0.07,
           "volatility_release": 0.36
         },
         {
           "date": "2026-05-27",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.07,
-          "washout_reversal": 0.06,
+          "breadth_thrust": -0.06,
+          "washout_reversal": 0.07,
           "volatility_release": 0.48
         },
         {
           "date": "2026-05-28",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.02,
+          "breadth_thrust": -0.0,
           "washout_reversal": 0.13,
           "volatility_release": 0.45
         },
         {
           "date": "2026-05-29",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.2,
-          "washout_reversal": -0.06,
+          "breadth_thrust": -0.19,
+          "washout_reversal": -0.07,
           "volatility_release": 0.5
         },
         {
           "date": "2026-06-01",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.23,
+          "breadth_thrust": -0.22,
           "washout_reversal": -0.13,
           "volatility_release": 0.49
         },
         {
           "date": "2026-06-02",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.15,
+          "breadth_thrust": -0.14,
           "washout_reversal": 0.0,
           "volatility_release": 0.49
         },
         {
           "date": "2026-06-03",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.23,
-          "washout_reversal": -0.06,
+          "breadth_thrust": -0.22,
+          "washout_reversal": -0.07,
           "volatility_release": 0.38
         },
         {
           "date": "2026-06-04",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.01,
-          "washout_reversal": 0.06,
+          "breadth_thrust": 0.0,
+          "washout_reversal": 0.07,
           "volatility_release": 0.55
         },
         {
           "date": "2026-06-05",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.07,
-          "washout_reversal": 0.06,
+          "breadth_thrust": -0.06,
+          "washout_reversal": 0.07,
           "volatility_release": -0.24
         },
         {
           "date": "2026-06-08",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.07,
-          "washout_reversal": 0.06,
+          "breadth_thrust": -0.09,
+          "washout_reversal": 0.07,
           "volatility_release": -0.21
         },
         {
           "date": "2026-06-09",
           "regime_shift": -2.0,
-          "breadth_thrust": 0.17,
+          "breadth_thrust": 0.16,
           "washout_reversal": 0.26,
           "volatility_release": -0.24
         },
         {
           "date": "2026-06-10",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.16,
+          "breadth_thrust": -0.18,
           "washout_reversal": 0.13,
           "volatility_release": -0.48
         },
         {
           "date": "2026-06-11",
           "regime_shift": -2.0,
-          "breadth_thrust": 0.14,
-          "washout_reversal": 0.32,
+          "breadth_thrust": 0.12,
+          "washout_reversal": 0.33,
           "volatility_release": -0.57
         },
         {
           "date": "2026-06-12",
           "regime_shift": -2.0,
-          "breadth_thrust": 0.25,
-          "washout_reversal": 0.32,
+          "breadth_thrust": 0.24,
+          "washout_reversal": 0.33,
           "volatility_release": -0.38
         },
         {
           "date": "2026-06-15",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.5,
-          "washout_reversal": 0.45,
+          "breadth_thrust": 0.49,
+          "washout_reversal": 0.46,
           "volatility_release": -0.33
         },
         {
           "date": "2026-06-16",
           "regime_shift": 0.0,
           "breadth_thrust": 0.55,
-          "washout_reversal": 0.45,
+          "washout_reversal": 0.46,
           "volatility_release": -0.39
         },
         {
           "date": "2026-06-17",
           "regime_shift": -1.0,
-          "breadth_thrust": 0.38,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.37,
+          "washout_reversal": 0.53,
           "volatility_release": -0.41
         },
         {
           "date": "2026-06-18",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.19,
-          "washout_reversal": 0.32,
+          "breadth_thrust": 0.13,
+          "washout_reversal": 0.26,
           "volatility_release": -0.44
         },
         {
           "date": "2026-06-22",
           "regime_shift": -1.0,
-          "breadth_thrust": -0.03,
-          "washout_reversal": 0.19,
+          "breadth_thrust": -0.04,
+          "washout_reversal": 0.2,
           "volatility_release": -0.5
         },
         {
           "date": "2026-06-23",
           "regime_shift": -2.0,
-          "breadth_thrust": 0.33,
-          "washout_reversal": 0.45,
+          "breadth_thrust": 0.32,
+          "washout_reversal": 0.46,
           "volatility_release": -0.75
         },
         {
           "date": "2026-06-24",
           "regime_shift": -2.0,
-          "breadth_thrust": 0.49,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.43,
+          "washout_reversal": 0.46,
           "volatility_release": -0.75
         },
         {
           "date": "2026-06-25",
           "regime_shift": -2.0,
-          "breadth_thrust": 0.36,
-          "washout_reversal": 0.32,
+          "breadth_thrust": 0.3,
+          "washout_reversal": 0.26,
           "volatility_release": -0.68
         },
         {
           "date": "2026-06-26",
           "regime_shift": -3.0,
-          "breadth_thrust": 0.49,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.43,
+          "washout_reversal": 0.46,
           "volatility_release": -0.81
         },
         {
           "date": "2026-06-29",
           "regime_shift": -1.0,
-          "breadth_thrust": 0.7,
-          "washout_reversal": 0.71,
+          "breadth_thrust": 0.65,
+          "washout_reversal": 0.66,
           "volatility_release": -0.77
         },
         {
           "date": "2026-06-30",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.5,
-          "washout_reversal": 0.45,
+          "breadth_thrust": 0.44,
+          "washout_reversal": 0.39,
           "volatility_release": -0.65
         },
         {
           "date": "2026-07-01",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.81,
-          "washout_reversal": 0.78,
+          "breadth_thrust": 0.76,
+          "washout_reversal": 0.72,
           "volatility_release": -0.65
         },
         {
           "date": "2026-07-02",
           "regime_shift": 0.0,
-          "breadth_thrust": 1.03,
-          "washout_reversal": 0.91,
+          "breadth_thrust": 0.98,
+          "washout_reversal": 0.86,
           "volatility_release": -0.63
         },
         {
           "date": "2026-07-06",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.92,
-          "washout_reversal": 0.84,
+          "breadth_thrust": 0.87,
+          "washout_reversal": 0.79,
           "volatility_release": -0.68
         },
         {
           "date": "2026-07-07",
           "regime_shift": 2.0,
-          "breadth_thrust": 1.09,
-          "washout_reversal": 0.91,
+          "breadth_thrust": 1.04,
+          "washout_reversal": 0.86,
           "volatility_release": -0.43
         },
         {
           "date": "2026-07-08",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.84,
-          "washout_reversal": 0.78,
+          "breadth_thrust": 0.79,
+          "washout_reversal": 0.72,
           "volatility_release": -0.49
         },
         {
           "date": "2026-07-09",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.68,
-          "washout_reversal": 0.65,
+          "breadth_thrust": 0.62,
+          "washout_reversal": 0.59,
           "volatility_release": -0.47
         },
         {
           "date": "2026-07-10",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.9,
-          "washout_reversal": 0.78,
+          "breadth_thrust": 0.85,
+          "washout_reversal": 0.72,
           "volatility_release": -0.19
         },
         {
           "date": "2026-07-13",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.63,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.58,
+          "washout_reversal": 0.46,
           "volatility_release": -0.11
         },
         {
           "date": "2026-07-14",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.52,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.46,
+          "washout_reversal": 0.46,
           "volatility_release": -0.05
         },
         {
           "date": "2026-07-15",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.59,
-          "washout_reversal": 0.39,
+          "breadth_thrust": 0.53,
+          "washout_reversal": 0.33,
           "volatility_release": 0.19
         },
         {
           "date": "2026-07-16",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.91,
-          "washout_reversal": 0.65,
+          "breadth_thrust": 0.86,
+          "washout_reversal": 0.59,
           "volatility_release": 0.12
         },
         {
           "date": "2026-07-17",
           "regime_shift": -1.0,
-          "breadth_thrust": 0.88,
-          "washout_reversal": 0.71,
+          "breadth_thrust": 0.82,
+          "washout_reversal": 0.66,
           "volatility_release": 0.08
         },
         {
           "date": "2026-07-20",
           "regime_shift": -3.0,
           "breadth_thrust": 0.74,
-          "washout_reversal": 0.58,
+          "washout_reversal": 0.59,
           "volatility_release": 0.25
         },
         {
           "date": "2026-07-21",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.69,
-          "washout_reversal": 0.58,
+          "breadth_thrust": 0.63,
+          "washout_reversal": 0.53,
           "volatility_release": 0.18
         },
         {
           "date": "2026-07-22",
           "regime_shift": 1.0,
-          "breadth_thrust": 0.72,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.66,
+          "washout_reversal": 0.46,
           "volatility_release": 0.44
         },
         {
           "date": "2026-07-23",
           "regime_shift": -1.0,
-          "breadth_thrust": 0.35,
+          "breadth_thrust": 0.34,
           "washout_reversal": 0.13,
           "volatility_release": 0.22
         },
@@ -8645,91 +8645,91 @@
           "date": "2026-07-27",
           "regime_shift": 0.0,
           "breadth_thrust": 0.85,
-          "washout_reversal": 0.65,
+          "washout_reversal": 0.66,
           "volatility_release": 0.3
         },
         {
           "date": "2026-07-28",
           "regime_shift": -2.0,
           "breadth_thrust": 1.04,
-          "washout_reversal": 0.78,
+          "washout_reversal": 0.79,
           "volatility_release": 0.4
         },
         {
           "date": "2026-07-29",
           "regime_shift": -3.0,
           "breadth_thrust": 1.06,
-          "washout_reversal": 0.91,
+          "washout_reversal": 0.92,
           "volatility_release": 0.17
         },
         {
           "date": "2026-07-30",
           "regime_shift": -2.0,
           "breadth_thrust": 0.83,
-          "washout_reversal": 0.58,
+          "washout_reversal": 0.59,
           "volatility_release": 0.06
         },
         {
           "date": "2026-07-31",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.49,
-          "washout_reversal": 0.19,
+          "breadth_thrust": 0.48,
+          "washout_reversal": 0.2,
           "volatility_release": 0.06
         },
         {
           "date": "2026-08-03",
           "regime_shift": 0.0,
           "breadth_thrust": 0.94,
-          "washout_reversal": 0.65,
+          "washout_reversal": 0.66,
           "volatility_release": 0.01
         },
         {
           "date": "2026-08-04",
           "regime_shift": 0.0,
           "breadth_thrust": 0.91,
-          "washout_reversal": 0.58,
+          "washout_reversal": 0.59,
           "volatility_release": -0.09
         },
         {
           "date": "2026-08-05",
           "regime_shift": 0.0,
           "breadth_thrust": 1.0,
-          "washout_reversal": 0.65,
+          "washout_reversal": 0.66,
           "volatility_release": -0.0
         },
         {
           "date": "2026-08-06",
           "regime_shift": 0.0,
           "breadth_thrust": 1.0,
-          "washout_reversal": 0.65,
+          "washout_reversal": 0.66,
           "volatility_release": -0.09
         },
         {
           "date": "2026-08-07",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.89,
-          "washout_reversal": 0.58,
+          "breadth_thrust": 0.88,
+          "washout_reversal": 0.59,
           "volatility_release": -0.1
         },
         {
           "date": "2026-08-10",
           "regime_shift": 0.0,
           "breadth_thrust": 0.97,
-          "washout_reversal": 0.58,
+          "washout_reversal": 0.59,
           "volatility_release": -0.12
         },
         {
           "date": "2026-08-11",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.78,
-          "washout_reversal": 0.52,
+          "breadth_thrust": 0.77,
+          "washout_reversal": 0.53,
           "volatility_release": -0.27
         },
         {
           "date": "2026-08-12",
           "regime_shift": 0.0,
           "breadth_thrust": 0.69,
-          "washout_reversal": 0.52,
+          "washout_reversal": 0.53,
           "volatility_release": -0.25
         },
         {
@@ -8743,20 +8743,20 @@
           "date": "2026-08-14",
           "regime_shift": 3.0,
           "breadth_thrust": 1.02,
-          "washout_reversal": 0.65,
+          "washout_reversal": 0.66,
           "volatility_release": -0.13
         },
         {
           "date": "2026-08-17",
           "regime_shift": 2.0,
           "breadth_thrust": 0.61,
-          "washout_reversal": 0.45,
+          "washout_reversal": 0.46,
           "volatility_release": -0.2
         },
         {
           "date": "2026-08-18",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.59,
+          "breadth_thrust": 0.58,
           "washout_reversal": 0.39,
           "volatility_release": -0.24
         },
@@ -8764,420 +8764,420 @@
           "date": "2026-08-19",
           "regime_shift": 0.0,
           "breadth_thrust": 0.9,
-          "washout_reversal": 0.78,
+          "washout_reversal": 0.79,
           "volatility_release": -0.24
         },
         {
           "date": "2026-08-20",
           "regime_shift": 2.0,
           "breadth_thrust": 0.9,
-          "washout_reversal": 0.78,
+          "washout_reversal": 0.79,
           "volatility_release": -0.24
         },
         {
           "date": "2026-08-21",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.74,
-          "washout_reversal": 0.65,
+          "breadth_thrust": 0.73,
+          "washout_reversal": 0.66,
           "volatility_release": -0.21
         },
         {
           "date": "2026-08-24",
           "regime_shift": 1.0,
-          "breadth_thrust": 0.43,
-          "washout_reversal": 0.19,
+          "breadth_thrust": 0.42,
+          "washout_reversal": 0.2,
           "volatility_release": -0.21
         },
         {
           "date": "2026-08-25",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.28,
+          "breadth_thrust": 0.27,
           "washout_reversal": 0.0,
           "volatility_release": -0.16
         },
         {
           "date": "2026-08-26",
           "regime_shift": 1.0,
-          "breadth_thrust": 0.44,
-          "washout_reversal": 0.06,
+          "breadth_thrust": 0.43,
+          "washout_reversal": 0.07,
           "volatility_release": 0.1
         },
         {
           "date": "2026-08-27",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.43,
-          "washout_reversal": 0.19,
+          "breadth_thrust": 0.42,
+          "washout_reversal": 0.2,
           "volatility_release": 0.35
         },
         {
           "date": "2026-08-28",
           "regime_shift": -1.0,
-          "breadth_thrust": 0.43,
+          "breadth_thrust": 0.42,
           "washout_reversal": 0.26,
           "volatility_release": 0.33
         },
         {
           "date": "2026-08-31",
           "regime_shift": -1.0,
-          "breadth_thrust": 0.01,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.01,
+          "washout_reversal": -0.2,
           "volatility_release": 0.54
         },
         {
           "date": "2026-09-01",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.29,
-          "washout_reversal": -0.45,
+          "breadth_thrust": -0.3,
+          "washout_reversal": -0.46,
           "volatility_release": 0.68
         },
         {
           "date": "2026-09-02",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.05,
+          "breadth_thrust": -0.06,
           "washout_reversal": -0.26,
           "volatility_release": 0.69
         },
         {
           "date": "2026-09-03",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.03,
-          "washout_reversal": -0.19,
+          "breadth_thrust": 0.02,
+          "washout_reversal": -0.2,
           "volatility_release": 0.62
         },
         {
           "date": "2026-09-04",
           "regime_shift": 0.0,
-          "breadth_thrust": -0.29,
+          "breadth_thrust": -0.31,
           "washout_reversal": -0.39,
           "volatility_release": 0.61
         },
         {
           "date": "2026-09-08",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.67,
-          "washout_reversal": -0.65,
+          "breadth_thrust": -0.69,
+          "washout_reversal": -0.66,
           "volatility_release": 0.54
         },
         {
           "date": "2026-09-09",
           "regime_shift": -2.0,
-          "breadth_thrust": -1.06,
-          "washout_reversal": -0.78,
+          "breadth_thrust": -1.09,
+          "washout_reversal": -0.79,
           "volatility_release": 0.54
         },
         {
           "date": "2026-09-10",
           "regime_shift": -3.0,
-          "breadth_thrust": -1.3,
-          "washout_reversal": -0.97,
+          "breadth_thrust": -1.33,
+          "washout_reversal": -0.99,
           "volatility_release": 0.43
         },
         {
           "date": "2026-09-11",
           "regime_shift": -2.0,
-          "breadth_thrust": -1.13,
-          "washout_reversal": -0.97,
+          "breadth_thrust": -1.16,
+          "washout_reversal": -0.99,
           "volatility_release": 0.39
         },
         {
           "date": "2026-09-14",
           "regime_shift": -2.0,
-          "breadth_thrust": -1.21,
-          "washout_reversal": -1.1,
+          "breadth_thrust": -1.24,
+          "washout_reversal": -1.12,
           "volatility_release": 0.33
         },
         {
           "date": "2026-09-15",
           "regime_shift": -2.0,
-          "breadth_thrust": -1.09,
-          "washout_reversal": -0.84,
+          "breadth_thrust": -1.11,
+          "washout_reversal": -0.86,
           "volatility_release": 0.34
         },
         {
           "date": "2026-09-16",
           "regime_shift": -2.0,
-          "breadth_thrust": -1.15,
-          "washout_reversal": -0.78,
+          "breadth_thrust": -1.18,
+          "washout_reversal": -0.79,
           "volatility_release": 0.38
         },
         {
           "date": "2026-09-17",
           "regime_shift": -1.0,
-          "breadth_thrust": -1.57,
-          "washout_reversal": -1.2,
+          "breadth_thrust": -1.6,
+          "washout_reversal": -1.19,
           "volatility_release": 0.29
         },
         {
           "date": "2026-09-18",
           "regime_shift": 0.0,
-          "breadth_thrust": -1.46,
-          "washout_reversal": -1.07,
+          "breadth_thrust": -1.5,
+          "washout_reversal": -1.06,
           "volatility_release": 0.34
         },
         {
           "date": "2026-09-21",
           "regime_shift": 1.0,
-          "breadth_thrust": -1.41,
-          "washout_reversal": -1.0,
+          "breadth_thrust": -1.44,
+          "washout_reversal": -0.99,
           "volatility_release": 0.2
         },
         {
           "date": "2026-09-22",
           "regime_shift": 2.0,
-          "breadth_thrust": -1.49,
-          "washout_reversal": -1.17,
+          "breadth_thrust": -1.52,
+          "washout_reversal": -1.16,
           "volatility_release": 0.25
         },
         {
           "date": "2026-09-23",
           "regime_shift": 1.0,
-          "breadth_thrust": -1.73,
+          "breadth_thrust": -1.77,
           "washout_reversal": -1.26,
           "volatility_release": 0.14
         },
         {
           "date": "2026-09-24",
           "regime_shift": 2.0,
-          "breadth_thrust": -1.95,
+          "breadth_thrust": -1.99,
           "washout_reversal": -1.26,
           "volatility_release": 0.06
         },
         {
           "date": "2026-09-25",
           "regime_shift": 0.0,
-          "breadth_thrust": -1.97,
+          "breadth_thrust": -2.01,
           "washout_reversal": -1.36,
           "volatility_release": 0.11
         },
         {
           "date": "2026-09-28",
           "regime_shift": 1.0,
-          "breadth_thrust": -2.0,
-          "washout_reversal": -1.33,
+          "breadth_thrust": -2.04,
+          "washout_reversal": -1.32,
           "volatility_release": -0.07
         },
         {
           "date": "2026-09-29",
           "regime_shift": 0.0,
-          "breadth_thrust": -2.05,
+          "breadth_thrust": -2.09,
           "washout_reversal": -1.39,
           "volatility_release": -0.08
         },
         {
           "date": "2026-09-30",
           "regime_shift": 0.0,
-          "breadth_thrust": -2.0,
-          "washout_reversal": -1.33,
+          "breadth_thrust": -2.04,
+          "washout_reversal": -1.32,
           "volatility_release": -0.01
         },
         {
           "date": "2026-10-01",
           "regime_shift": 0.0,
-          "breadth_thrust": -2.16,
+          "breadth_thrust": -2.2,
           "washout_reversal": -1.39,
           "volatility_release": 0.03
         },
         {
           "date": "2026-10-02",
           "regime_shift": 0.0,
-          "breadth_thrust": -2.21,
-          "washout_reversal": -1.46,
+          "breadth_thrust": -2.25,
+          "washout_reversal": -1.45,
           "volatility_release": 0.15
         },
         {
           "date": "2026-10-05",
           "regime_shift": 0.0,
-          "breadth_thrust": -1.92,
-          "washout_reversal": -1.3,
+          "breadth_thrust": -1.96,
+          "washout_reversal": -1.29,
           "volatility_release": 0.19
         },
         {
           "date": "2026-10-06",
           "regime_shift": 2.0,
-          "breadth_thrust": -1.53,
-          "washout_reversal": -0.87,
+          "breadth_thrust": -1.56,
+          "washout_reversal": -0.86,
           "volatility_release": 0.26
         },
         {
           "date": "2026-10-07",
           "regime_shift": 2.0,
-          "breadth_thrust": -1.37,
-          "washout_reversal": -0.81,
+          "breadth_thrust": -1.4,
+          "washout_reversal": -0.8,
           "volatility_release": 0.29
         },
         {
           "date": "2026-10-08",
           "regime_shift": 3.0,
-          "breadth_thrust": -1.0,
-          "washout_reversal": -0.48,
+          "breadth_thrust": -1.02,
+          "washout_reversal": -0.47,
           "volatility_release": 0.27
         },
         {
           "date": "2026-10-09",
           "regime_shift": 2.0,
-          "breadth_thrust": -1.07,
-          "washout_reversal": -0.65,
+          "breadth_thrust": -1.1,
+          "washout_reversal": -0.63,
           "volatility_release": 0.32
         },
         {
           "date": "2026-10-12",
           "regime_shift": 2.0,
-          "breadth_thrust": -0.86,
-          "washout_reversal": -0.45,
+          "breadth_thrust": -0.88,
+          "washout_reversal": -0.46,
           "volatility_release": 0.3
         },
         {
           "date": "2026-10-13",
           "regime_shift": 3.0,
-          "breadth_thrust": -0.7,
+          "breadth_thrust": -0.73,
           "washout_reversal": -0.26,
           "volatility_release": 0.29
         },
         {
           "date": "2026-10-14",
           "regime_shift": 1.0,
-          "breadth_thrust": -0.54,
+          "breadth_thrust": -0.56,
           "washout_reversal": -0.13,
           "volatility_release": 0.1
         },
         {
           "date": "2026-10-15",
           "regime_shift": 1.0,
-          "breadth_thrust": 0.19,
-          "washout_reversal": 0.32,
+          "breadth_thrust": 0.18,
+          "washout_reversal": 0.33,
           "volatility_release": 0.28
         },
         {
           "date": "2026-10-16",
           "regime_shift": -2.0,
-          "breadth_thrust": 0.06,
-          "washout_reversal": 0.19,
+          "breadth_thrust": 0.05,
+          "washout_reversal": 0.2,
           "volatility_release": -0.01
         },
         {
           "date": "2026-10-19",
           "regime_shift": -3.0,
-          "breadth_thrust": -0.03,
-          "washout_reversal": 0.19,
+          "breadth_thrust": -0.04,
+          "washout_reversal": 0.2,
           "volatility_release": 0.32
         },
         {
           "date": "2026-10-20",
           "regime_shift": -2.0,
-          "breadth_thrust": 0.23,
+          "breadth_thrust": 0.22,
           "washout_reversal": 0.26,
           "volatility_release": 0.31
         },
         {
           "date": "2026-10-21",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.41,
-          "washout_reversal": 0.45,
+          "breadth_thrust": 0.4,
+          "washout_reversal": 0.46,
           "volatility_release": 0.46
         },
         {
           "date": "2026-10-22",
           "regime_shift": -3.0,
           "breadth_thrust": 0.83,
-          "washout_reversal": 0.91,
+          "washout_reversal": 0.92,
           "volatility_release": 0.15
         },
         {
           "date": "2026-10-23",
           "regime_shift": -3.0,
-          "breadth_thrust": 0.54,
-          "washout_reversal": 0.65,
+          "breadth_thrust": 0.53,
+          "washout_reversal": 0.66,
           "volatility_release": 0.17
         },
         {
           "date": "2026-10-26",
           "regime_shift": -3.0,
-          "breadth_thrust": 0.75,
-          "washout_reversal": 0.91,
+          "breadth_thrust": 0.74,
+          "washout_reversal": 0.92,
           "volatility_release": 0.18
         },
         {
           "date": "2026-10-27",
           "regime_shift": 0.0,
           "breadth_thrust": 0.77,
-          "washout_reversal": 0.91,
+          "washout_reversal": 0.92,
           "volatility_release": 0.12
         },
         {
           "date": "2026-10-28",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.83,
-          "washout_reversal": 0.97,
+          "breadth_thrust": 0.82,
+          "washout_reversal": 0.99,
           "volatility_release": 0.04
         },
         {
           "date": "2026-10-29",
           "regime_shift": 1.0,
-          "breadth_thrust": 1.25,
-          "washout_reversal": 1.36,
+          "breadth_thrust": 1.26,
+          "washout_reversal": 1.38,
           "volatility_release": 0.07
         },
         {
           "date": "2026-10-30",
           "regime_shift": -4.0,
           "breadth_thrust": 1.03,
-          "washout_reversal": 1.23,
+          "washout_reversal": 1.25,
           "volatility_release": -0.26
         },
         {
           "date": "2026-11-02",
           "regime_shift": -4.0,
           "breadth_thrust": 1.36,
-          "washout_reversal": 1.49,
+          "washout_reversal": 1.51,
           "volatility_release": -0.29
         },
         {
           "date": "2026-11-03",
           "regime_shift": -4.0,
           "breadth_thrust": 1.12,
-          "washout_reversal": 1.23,
+          "washout_reversal": 1.25,
           "volatility_release": -0.27
         },
         {
           "date": "2026-11-04",
           "regime_shift": -2.0,
-          "breadth_thrust": 1.61,
-          "washout_reversal": 1.56,
+          "breadth_thrust": 1.62,
+          "washout_reversal": 1.58,
           "volatility_release": -0.43
         },
         {
           "date": "2026-11-05",
           "regime_shift": -4.0,
           "breadth_thrust": 0.95,
-          "washout_reversal": 0.84,
+          "washout_reversal": 0.86,
           "volatility_release": -1.29
         },
         {
           "date": "2026-11-06",
           "regime_shift": -4.0,
-          "breadth_thrust": 0.87,
-          "washout_reversal": 0.84,
+          "breadth_thrust": 0.86,
+          "washout_reversal": 0.86,
           "volatility_release": -1.15
         },
         {
           "date": "2026-11-09",
           "regime_shift": -4.0,
           "breadth_thrust": 1.19,
-          "washout_reversal": 1.1,
+          "washout_reversal": 1.12,
           "volatility_release": -1.08
         },
         {
           "date": "2026-11-10",
           "regime_shift": -4.0,
           "breadth_thrust": 1.09,
-          "washout_reversal": 0.91,
+          "washout_reversal": 0.92,
           "volatility_release": -1.13
         },
         {
           "date": "2026-11-11",
           "regime_shift": -1.0,
-          "breadth_thrust": 1.17,
-          "washout_reversal": 0.91,
+          "breadth_thrust": 1.18,
+          "washout_reversal": 0.92,
           "volatility_release": -1.15
         },
         {
@@ -9191,14 +9191,14 @@
           "date": "2026-11-13",
           "regime_shift": 0.0,
           "breadth_thrust": 0.94,
-          "washout_reversal": 0.65,
+          "washout_reversal": 0.66,
           "volatility_release": -0.93
         },
         {
           "date": "2026-11-16",
           "regime_shift": -1.0,
           "breadth_thrust": 0.72,
-          "washout_reversal": 0.52,
+          "washout_reversal": 0.53,
           "volatility_release": -1.2
         },
         {
@@ -9211,78 +9211,78 @@
         {
           "date": "2026-11-18",
           "regime_shift": -5.0,
-          "breadth_thrust": 0.53,
+          "breadth_thrust": 0.52,
           "washout_reversal": 0.39,
           "volatility_release": -1.31
         },
         {
           "date": "2026-11-19",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.11,
-          "washout_reversal": -0.19,
+          "breadth_thrust": -0.12,
+          "washout_reversal": -0.2,
           "volatility_release": -1.4
         },
         {
           "date": "2026-11-20",
           "regime_shift": -2.0,
-          "breadth_thrust": -0.38,
-          "washout_reversal": -0.32,
+          "breadth_thrust": -0.4,
+          "washout_reversal": -0.33,
           "volatility_release": -1.63
         },
         {
           "date": "2026-11-23",
           "regime_shift": -2.0,
-          "breadth_thrust": 0.04,
-          "washout_reversal": 0.06,
+          "breadth_thrust": 0.03,
+          "washout_reversal": 0.07,
           "volatility_release": -1.34
         },
         {
           "date": "2026-11-24",
           "regime_shift": -4.0,
-          "breadth_thrust": 0.22,
+          "breadth_thrust": 0.21,
           "washout_reversal": 0.0,
           "volatility_release": -1.3
         },
         {
           "date": "2026-11-25",
           "regime_shift": -5.0,
-          "breadth_thrust": 0.3,
-          "washout_reversal": 0.06,
+          "breadth_thrust": 0.29,
+          "washout_reversal": 0.07,
           "volatility_release": -1.3
         },
         {
           "date": "2026-11-27",
           "regime_shift": -3.0,
-          "breadth_thrust": 0.22,
-          "washout_reversal": -0.06,
+          "breadth_thrust": 0.21,
+          "washout_reversal": -0.07,
           "volatility_release": -1.1
         },
         {
           "date": "2026-11-30",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.49,
-          "washout_reversal": 0.19,
+          "breadth_thrust": 0.48,
+          "washout_reversal": 0.2,
           "volatility_release": -0.81
         },
         {
           "date": "2026-12-01",
           "regime_shift": 2.0,
           "breadth_thrust": 0.45,
-          "washout_reversal": -0.06,
+          "washout_reversal": -0.07,
           "volatility_release": -1.05
         },
         {
           "date": "2026-12-02",
           "regime_shift": 2.0,
-          "breadth_thrust": 0.61,
+          "breadth_thrust": 0.6,
           "washout_reversal": 0.13,
           "volatility_release": -1.02
         },
         {
           "date": "2026-12-03",
           "regime_shift": 0.0,
-          "breadth_thrust": 0.23,
-          "washout_reversal": -0.19,
+          "breadth_thrust": 0.22,
+          "washout_reversal": -0.2,
           "volatility_release": -0.96
         }
       ]
@@ -9313,12 +9313,12 @@
       {
         "setup_key": "breadth_thrust_long",
         "direction": "LONG",
-        "trades": 36,
-        "win_rate": 0.4722,
-        "average_return": -0.000648,
-        "cumulative_return": -0.027051,
-        "max_drawdown": -0.047906,
-        "quality_score": 38.8,
+        "trades": 37,
+        "win_rate": 0.4595,
+        "average_return": -0.001018,
+        "cumulative_return": -0.040853,
+        "max_drawdown": -0.057493,
+        "quality_score": 36.5,
         "verdict": "WEAK"
       },
       {
