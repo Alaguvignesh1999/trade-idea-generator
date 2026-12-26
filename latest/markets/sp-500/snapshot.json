@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "market": "S&P 500",
   "data_quality": {
     "index_rows": 1255,
@@ -7,18 +7,18 @@
     "constituent_rows": 76,
     "member_price_columns": 76,
     "member_coverage": 1.0,
-    "generated_at_epoch": 1798164781
+    "generated_at_epoch": 1798250670
   },
   "regime": {
     "bias": "Mixed tactical",
     "posture": "Trade selectively",
-    "composite": -0.046,
+    "composite": 1.293,
     "trend_stack": "4/5",
     "vol_bucket": "High volatility",
     "tape": "Near highs / stable",
     "participation": "Mixed participation",
-    "bull_probability": 49.7,
-    "bear_probability": 50.3
+    "bull_probability": 58.1,
+    "bear_probability": 41.9
   },
   "signal_scores": [
     {
@@ -127,40 +127,40 @@
     },
     {
       "key": "breadth_short_term",
-      "raw": "41%",
-      "score": -0.5842,
+      "raw": "43%",
+      "score": -0.5316,
       "label": "NARROW",
       "detail": "Percent of members above the 50 day moving average.",
       "weight": 1.0
     },
     {
       "key": "breadth",
-      "raw": "51%",
-      "score": -0.1228,
+      "raw": "61%",
+      "score": 0.1842,
       "label": "MIXED",
       "detail": "Percent of members above the 200 day moving average.",
       "weight": 2.0
     },
     {
       "key": "breadth_momentum",
-      "raw": "-6.6pp",
-      "score": -0.7556,
-      "label": "DETERIORATING",
+      "raw": "+2.6pp",
+      "score": 0.4386,
+      "label": "STABLE",
       "detail": "20 day change in percent above the 200 day moving average.",
       "weight": 1.5
     },
     {
       "key": "regime_shift",
       "raw": "stack \u039420 +4.0",
-      "score": 0.5163,
+      "score": 0.7552,
       "label": "RECOVERY",
       "detail": "Change in trend structure, medium-term momentum, and breadth over the last month.",
       "weight": 1.25
     },
     {
       "key": "breadth_event",
-      "raw": "41% / -6.6pp",
-      "score": -0.335,
+      "raw": "43% / +2.6pp",
+      "score": -0.0232,
       "label": "NEUTRAL",
       "detail": "Breadth thrusts, washout reversals, and internal breakdowns across the member universe.",
       "weight": 1.25
@@ -187,13 +187,13 @@
       "setup_key": "trend_pullback_long",
       "name": "Trend Pullback Long",
       "direction": "LONG",
-      "conviction": 64.5,
-      "suitability": 0.547,
+      "conviction": 65.6,
+      "suitability": 0.573,
       "thesis": "Use pullbacks inside an intact uptrend when price remains in the upper half of its long range.",
       "signal_reasons": [
         "Trend stack remains constructive.",
         "Price is close enough to support for a defined stop.",
-        "Composite backdrop is -0.0/10.",
+        "Composite backdrop is +1.3/10.",
         "Relative strength backdrop is +0.40% over 20d."
       ],
       "entry": 7389.5437,
@@ -221,6 +221,45 @@
       "backtest_average_return": 0.000577,
       "quality_score": 54.7,
       "quality_verdict": "FAVORABLE"
+    },
+    {
+      "setup_key": "breadth_thrust_long",
+      "name": "Breadth Thrust Long",
+      "direction": "LONG",
+      "conviction": 58.3,
+      "suitability": 0.291,
+      "thesis": "Press bullish exposure when participation broadens at the same time price is holding trend support.",
+      "signal_reasons": [
+        "Participation is improving across the universe.",
+        "Breadth momentum is positive rather than merely less bad.",
+        "Price is not fighting the short-term trend.",
+        "Relative strength is confirming the thrust."
+      ],
+      "entry": 7430.9302,
+      "stop": 7331.6027,
+      "target": 7818.9302,
+      "stretch_target": 7818.9302,
+      "time_horizon_days": 20,
+      "invalidation": "Breadth momentum rolls back over and price slips back below the 20 day moving average.",
+      "confidence_inputs": {
+        "sample_score": 1.0,
+        "edge_score": 0.5097,
+        "win_score": 1.0,
+        "reward_risk_score": 1.0
+      },
+      "historical_context": {
+        "sample_size": 272.0,
+        "mean_return": 0.008843,
+        "win_rate": 0.661765,
+        "edge_mean": 0.000778
+      },
+      "backtest_rule": "breadth_thrust_long",
+      "status": "AVOID",
+      "backtest_trades": 37,
+      "backtest_win_rate": 0.4865,
+      "backtest_average_return": -4.3e-05,
+      "quality_score": 42.2,
+      "quality_verdict": "WEAK"
     },
     {
       "setup_key": "volatility_compression_long",
@@ -262,89 +301,11 @@
       "quality_verdict": "WEAK"
     },
     {
-      "setup_key": "breadth_weakness_short",
-      "name": "Breadth Weakness Short",
-      "direction": "SHORT",
-      "conviction": 54.8,
-      "suitability": 0.24,
-      "thesis": "Use tactical short exposure when the index is masking internal weakness and participation keeps deteriorating.",
-      "signal_reasons": [
-        "Participation is narrow.",
-        "Breadth momentum is deteriorating.",
-        "Defensive setups fit the current backdrop.",
-        "Relative strength is rolling over versus the benchmark."
-      ],
-      "entry": 7241.3905,
-      "stop": 7555.0896,
-      "target": 6893.46,
-      "stretch_target": 6893.46,
-      "time_horizon_days": 20,
-      "invalidation": "Breadth expands back above trend-confirming levels.",
-      "confidence_inputs": {
-        "sample_score": 0.5333,
-        "edge_score": 1.0,
-        "win_score": 1.0,
-        "reward_risk_score": 0.3697
-      },
-      "historical_context": {
-        "sample_size": 64.0,
-        "mean_return": 0.052904,
-        "win_rate": 0.796875,
-        "edge_mean": 0.044839
-      },
-      "backtest_rule": "breadth_weakness_short",
-      "status": "AVOID",
-      "backtest_trades": 11,
-      "backtest_win_rate": 0.2727,
-      "backtest_average_return": -0.010707,
-      "quality_score": 11.5,
-      "quality_verdict": "WEAK"
-    },
-    {
-      "setup_key": "breadth_thrust_long",
-      "name": "Breadth Thrust Long",
-      "direction": "LONG",
-      "conviction": 52.3,
-      "suitability": 0.159,
-      "thesis": "Press bullish exposure when participation broadens at the same time price is holding trend support.",
-      "signal_reasons": [
-        "Participation is improving across the universe.",
-        "Breadth momentum is positive rather than merely less bad.",
-        "Price is not fighting the short-term trend.",
-        "Relative strength is confirming the thrust."
-      ],
-      "entry": 7430.9302,
-      "stop": 7331.6027,
-      "target": 7818.9302,
-      "stretch_target": 7818.9302,
-      "time_horizon_days": 20,
-      "invalidation": "Breadth momentum rolls back over and price slips back below the 20 day moving average.",
-      "confidence_inputs": {
-        "sample_score": 1.0,
-        "edge_score": 0.5097,
-        "win_score": 1.0,
-        "reward_risk_score": 1.0
-      },
-      "historical_context": {
-        "sample_size": 272.0,
-        "mean_return": 0.008843,
-        "win_rate": 0.661765,
-        "edge_mean": 0.000778
-      },
-      "backtest_rule": "breadth_thrust_long",
-      "status": "AVOID",
-      "backtest_trades": 37,
-      "backtest_win_rate": 0.4865,
-      "backtest_average_return": -4.3e-05,
-      "quality_score": 42.2,
-      "quality_verdict": "WEAK"
-    },
-    {
       "setup_key": "breakout_continuation_long",
       "name": "Breakout Continuation Long",
       "direction": "LONG",
-      "conviction": 51.6,
-      "suitability": 0.164,
+      "conviction": 53.1,
+      "suitability": 0.198,
       "thesis": "Lean into compression near highs when volatility is still subdued and a breakout can expand.",
       "signal_reasons": [
         "Price is near highs.",
@@ -382,8 +343,8 @@
       "setup_key": "oversold_bounce_long",
       "name": "Oversold Bounce Long",
       "direction": "LONG",
-      "conviction": 49.1,
-      "suitability": 0.538,
+      "conviction": 53.0,
+      "suitability": 0.625,
       "thesis": "Capture tactical mean reversion after a controlled pullback rather than a full regime break.",
       "signal_reasons": [
         "RSI is stretched lower.",
@@ -416,34 +377,86 @@
       "backtest_average_return": -0.009927,
       "quality_score": 14.2,
       "quality_verdict": "WEAK"
+    },
+    {
+      "setup_key": "breadth_weakness_short",
+      "name": "Breadth Weakness Short",
+      "direction": "SHORT",
+      "conviction": 44.9,
+      "suitability": 0.02,
+      "thesis": "Use tactical short exposure when the index is masking internal weakness and participation keeps deteriorating.",
+      "signal_reasons": [
+        "Participation is narrow.",
+        "Breadth momentum is deteriorating.",
+        "Defensive setups fit the current backdrop.",
+        "Relative strength is rolling over versus the benchmark."
+      ],
+      "entry": 7241.3905,
+      "stop": 7555.0896,
+      "target": 6893.46,
+      "stretch_target": 6893.46,
+      "time_horizon_days": 20,
+      "invalidation": "Breadth expands back above trend-confirming levels.",
+      "confidence_inputs": {
+        "sample_score": 0.5333,
+        "edge_score": 1.0,
+        "win_score": 1.0,
+        "reward_risk_score": 0.3697
+      },
+      "historical_context": {
+        "sample_size": 64.0,
+        "mean_return": 0.052904,
+        "win_rate": 0.796875,
+        "edge_mean": 0.044839
+      },
+      "backtest_rule": "breadth_weakness_short",
+      "status": "AVOID",
+      "backtest_trades": 11,
+      "backtest_win_rate": 0.2727,
+      "backtest_average_return": -0.010707,
+      "quality_score": 11.5,
+      "quality_verdict": "WEAK"
     }
   ],
   "action_board": [
-    {
-      "symbol": "ANET",
-      "name": "Arista Networks",
-      "sector": "Information Technology",
-      "direction": "LONG",
-      "conviction": 97.0,
-      "diversified_score": 97.0,
-      "setup_key": "constituent_trend_long",
-      "rationale": "Long score 0.97 with ROC20 +41.37%.",
-      "entry": 231.83,
-      "stop": 220.6694,
-      "target": 242.9906
-    },
     {
       "symbol": "BIIB",
       "name": "Biogen",
       "sector": "Health Care",
       "direction": "LONG",
       "conviction": 96.8,
+      "diversified_score": 96.8,
+      "setup_key": "constituent_trend_long",
+      "rationale": "Long score 0.97 with ROC20 +16.44%.",
+      "entry": 304.43,
+      "stop": 298.6431,
+      "target": 310.2169
+    },
+    {
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "sector": "Information Technology",
+      "direction": "LONG",
+      "conviction": 96.8,
       "diversified_score": 93.8,
       "setup_key": "constituent_trend_long",
-      "rationale": "Long score 0.97 with ROC20 +14.99%.",
-      "entry": 300.63,
-      "stop": 295.4582,
-      "target": 305.8018
+      "rationale": "Long score 0.97 with ROC20 +43.02%.",
+      "entry": 234.54,
+      "stop": 222.8573,
+      "target": 246.2227
+    },
+    {
+      "symbol": "AMT",
+      "name": "American Tower",
+      "sector": "Real Estate",
+      "direction": "LONG",
+      "conviction": 95.9,
+      "diversified_score": 89.9,
+      "setup_key": "constituent_trend_long",
+      "rationale": "Long score 0.96 with ROC20 +10.67%.",
+      "entry": 204.29,
+      "stop": 200.3559,
+      "target": 208.224
     },
     {
       "symbol": "BLDR",
@@ -453,75 +466,62 @@
       "conviction": 89.9,
       "diversified_score": 89.9,
       "setup_key": "constituent_weak_short",
-      "rationale": "Short score 0.90 with ROC20 -23.24%.",
-      "entry": 46.9,
-      "stop": 49.3587,
-      "target": 44.4413
+      "rationale": "Short score 0.90 with ROC20 -23.13%.",
+      "entry": 46.97,
+      "stop": 49.4424,
+      "target": 44.4976
     },
     {
-      "symbol": "AMT",
-      "name": "American Tower",
-      "sector": "Real Estate",
+      "symbol": "ABNB",
+      "name": "Airbnb",
+      "sector": "Consumer Discretionary",
       "direction": "LONG",
-      "conviction": 95.6,
-      "diversified_score": 89.6,
+      "conviction": 95.4,
+      "diversified_score": 86.4,
       "setup_key": "constituent_trend_long",
-      "rationale": "Long score 0.96 with ROC20 +8.99%.",
-      "entry": 201.18,
-      "stop": 197.7501,
-      "target": 204.6099
+      "rationale": "Long score 0.95 with ROC20 +7.24%.",
+      "entry": 184.62,
+      "stop": 179.3049,
+      "target": 189.9351
     },
     {
       "symbol": "ADBE",
       "name": "Adobe Inc.",
       "sector": "Information Technology",
       "direction": "SHORT",
-      "conviction": 89.2,
-      "diversified_score": 86.2,
+      "conviction": 89.4,
+      "diversified_score": 86.4,
       "setup_key": "constituent_weak_short",
-      "rationale": "Short score 0.89 with ROC20 -11.93%.",
-      "entry": 205.06,
-      "stop": 212.4715,
-      "target": 197.6485
-    },
-    {
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "sector": "Consumer Discretionary",
-      "direction": "LONG",
-      "conviction": 94.9,
-      "diversified_score": 85.9,
-      "setup_key": "constituent_trend_long",
-      "rationale": "Long score 0.95 with ROC20 +11.79%.",
-      "entry": 273.24,
-      "stop": 266.5879,
-      "target": 279.8921
+      "rationale": "Short score 0.89 with ROC20 -10.11%.",
+      "entry": 209.3,
+      "stop": 217.483,
+      "target": 201.117
     },
     {
       "symbol": "ALGN",
       "name": "Align Technology",
       "sector": "Health Care",
       "direction": "SHORT",
-      "conviction": 88.8,
-      "diversified_score": 82.8,
+      "conviction": 88.7,
+      "diversified_score": 82.7,
       "setup_key": "constituent_weak_short",
-      "rationale": "Short score 0.89 with ROC20 -11.46%.",
-      "entry": 146.45,
-      "stop": 150.4708,
-      "target": 142.4292
+      "rationale": "Short score 0.89 with ROC20 -10.99%.",
+      "entry": 147.23,
+      "stop": 151.3842,
+      "target": 143.0758
     },
     {
-      "symbol": "ARE",
-      "name": "Alexandria Real Estate Equities",
-      "sector": "Real Estate",
+      "symbol": "ADM",
+      "name": "Archer Daniels Midland",
+      "sector": "Consumer Staples",
       "direction": "SHORT",
-      "conviction": 88.5,
-      "diversified_score": 79.5,
+      "conviction": 84.3,
+      "diversified_score": 75.3,
       "setup_key": "constituent_weak_short",
-      "rationale": "Short score 0.89 with ROC20 -8.56%.",
-      "entry": 39.4,
-      "stop": 40.697,
-      "target": 38.103
+      "rationale": "Short score 0.84 with ROC20 -7.16%.",
+      "entry": 61.89,
+      "stop": 62.9961,
+      "target": 60.7839
     }
   ],
   "tripwires": [
@@ -559,7 +559,7 @@
     },
     {
       "name": "Composite collapse",
-      "current_value": "-0.0",
+      "current_value": "+1.3",
       "threshold": "<= -4.0",
       "status": "CLEAR",
       "risk": "Broad bearish alignment",
@@ -575,7 +575,7 @@
     },
     {
       "name": "Breadth breakdown",
-      "current_value": "51%",
+      "current_value": "61%",
       "threshold": "<= 40%",
       "status": "CLEAR",
       "risk": "Internal weakness",
@@ -583,12 +583,12 @@
     }
   ],
   "risk_budget": {
-    "gross_target": 73.6,
-    "net_target": -5.3,
-    "long_target": 34.1,
-    "short_target": 39.4,
-    "cash_target": 26.4,
-    "hedge_target": 39.4,
+    "gross_target": 76.0,
+    "net_target": 2.8,
+    "long_target": 39.4,
+    "short_target": 36.6,
+    "cash_target": 24.0,
+    "hedge_target": 36.6,
     "action_board_depth": 8,
     "posture": "Trade selectively"
   },
@@ -605,6 +605,16 @@
     },
     {
       "layer": "index",
+      "item": "Breadth Thrust Long",
+      "direction": "LONG",
+      "trigger_entry": 7430.9302,
+      "pullback_entry": 7398.1521,
+      "failure_level": 7331.6027,
+      "target": 7818.9302,
+      "execution_note": "Scale only if tape confirms"
+    },
+    {
+      "layer": "index",
       "item": "Volatility Compression Long",
       "direction": "LONG",
       "trigger_entry": 7438.3611,
@@ -615,82 +625,72 @@
     },
     {
       "layer": "index",
-      "item": "Breadth Weakness Short",
-      "direction": "SHORT",
-      "trigger_entry": 7241.3905,
-      "pullback_entry": 7344.9112,
-      "failure_level": 7555.0896,
-      "target": 6893.46,
-      "execution_note": "Scale only if tape confirms"
-    },
-    {
-      "layer": "index",
-      "item": "Breadth Thrust Long",
+      "item": "Breakout Continuation Long",
       "direction": "LONG",
-      "trigger_entry": 7430.9302,
-      "pullback_entry": 7398.1521,
-      "failure_level": 7331.6027,
+      "trigger_entry": 7445.792,
+      "pullback_entry": 7399.915,
+      "failure_level": 7306.7708,
       "target": 7818.9302,
-      "execution_note": "Scale only if tape confirms"
-    },
-    {
-      "layer": "constituent",
-      "item": "ANET",
-      "direction": "LONG",
-      "trigger_entry": 231.83,
-      "pullback_entry": 228.147,
-      "failure_level": 220.6694,
-      "target": 242.9906,
-      "execution_note": "Best in sector"
+      "execution_note": "Use breakout trigger"
     },
     {
       "layer": "constituent",
       "item": "BIIB",
       "direction": "LONG",
-      "trigger_entry": 300.63,
-      "pullback_entry": 298.9233,
-      "failure_level": 295.4582,
-      "target": 305.8018,
+      "trigger_entry": 304.43,
+      "pullback_entry": 302.5203,
+      "failure_level": 298.6431,
+      "target": 310.2169,
       "execution_note": "Best in sector"
     },
     {
       "layer": "constituent",
-      "item": "BLDR",
-      "direction": "SHORT",
-      "trigger_entry": 46.9,
-      "pullback_entry": 47.7114,
-      "failure_level": 49.3587,
-      "target": 44.4413,
+      "item": "ANET",
+      "direction": "LONG",
+      "trigger_entry": 234.54,
+      "pullback_entry": 230.6847,
+      "failure_level": 222.8573,
+      "target": 246.2227,
       "execution_note": "Best in sector"
     },
     {
       "layer": "constituent",
       "item": "AMT",
       "direction": "LONG",
-      "trigger_entry": 201.18,
-      "pullback_entry": 200.0481,
-      "failure_level": 197.7501,
-      "target": 204.6099,
+      "trigger_entry": 204.29,
+      "pullback_entry": 202.9917,
+      "failure_level": 200.3559,
+      "target": 208.224,
+      "execution_note": "Best in sector"
+    },
+    {
+      "layer": "constituent",
+      "item": "BLDR",
+      "direction": "SHORT",
+      "trigger_entry": 46.97,
+      "pullback_entry": 47.7859,
+      "failure_level": 49.4424,
+      "target": 44.4976,
+      "execution_note": "Best in sector"
+    },
+    {
+      "layer": "constituent",
+      "item": "ABNB",
+      "direction": "LONG",
+      "trigger_entry": 184.62,
+      "pullback_entry": 182.866,
+      "failure_level": 179.3049,
+      "target": 189.9351,
       "execution_note": "Best in sector"
     },
     {
       "layer": "constituent",
       "item": "ADBE",
       "direction": "SHORT",
-      "trigger_entry": 205.06,
-      "pullback_entry": 207.5058,
-      "failure_level": 212.4715,
-      "target": 197.6485,
-      "execution_note": "Best in sector"
-    },
-    {
-      "layer": "constituent",
-      "item": "AMZN",
-      "direction": "LONG",
-      "trigger_entry": 273.24,
-      "pullback_entry": 271.0448,
-      "failure_level": 266.5879,
-      "target": 279.8921,
+      "trigger_entry": 209.3,
+      "pullback_entry": 212.0004,
+      "failure_level": 217.483,
+      "target": 201.117,
       "execution_note": "Best in sector"
     }
   ],
@@ -699,7 +699,7 @@
     "benchmark": "Peer basket",
     "config_version": "2026-03-16",
     "strategy_version": "2026.03.16",
-    "generated_at": "2026-12-25T02:13:02Z",
+    "generated_at": "2026-12-26T02:04:30Z",
     "source_health": {
       "index_history_available": true,
       "member_universe_available": true,
@@ -6001,9 +6001,9 @@
         },
         {
           "date": "2026-12-24",
-          "pct_above_50": 40.8,
-          "pct_above_200": 51.3,
-          "breadth_momentum": -6.6
+          "pct_above_50": 43.4,
+          "pct_above_200": 60.5,
+          "breadth_momentum": 2.6
         }
       ],
       "relative_strength_history": [
@@ -9281,8 +9281,8 @@
         {
           "date": "2026-12-24",
           "regime_shift": 4.0,
-          "breadth_thrust": -0.58,
-          "washout_reversal": -0.33,
+          "breadth_thrust": -0.15,
+          "washout_reversal": 0.13,
           "volatility_release": -0.26
         }
       ]
